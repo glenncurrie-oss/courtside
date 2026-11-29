@@ -1,7 +1,7 @@
 {
   "league": "WNBL",
   "season": "2026-27",
-  "updatedAt": "2026-11-28T14:57:46Z",
+  "updatedAt": "2026-11-29T02:58:32Z",
   "source": "https://fixturedownload.azurewebsites.net/feed/json/wnbl-2026",
   "statsSource": "https://schedule.wnbl.com.au/api/calendar/schedule?league=wnbl&limit=500&offset=0&year=2026",
   "games": [
@@ -627,44 +627,6 @@
     }
   ],
   "upcoming": [
-    {
-      "player": "Isobel Borlase",
-      "league": "WNBL",
-      "team": "Bendigo Spirit",
-      "opponent": "Southside Melbourne Flyers",
-      "home": false,
-      "date": "2026-11-29T02:00:00Z",
-      "status": "Scheduled",
-      "venue": "State Sport Centres, Parkville",
-      "round": 7,
-      "matchNumber": 87,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
-    {
-      "player": "Jade Melbourne",
-      "league": "WNBL",
-      "team": "Bendigo Spirit",
-      "opponent": "Southside Melbourne Flyers",
-      "home": false,
-      "date": "2026-11-29T02:00:00Z",
-      "status": "Scheduled",
-      "venue": "State Sport Centres, Parkville",
-      "round": 7,
-      "matchNumber": 87,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
     {
       "player": "Nyadiew Puoch",
       "league": "WNBL",
