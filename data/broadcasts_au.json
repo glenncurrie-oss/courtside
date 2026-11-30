@@ -1,111 +1,9 @@
 {
   "market": "AU",
   "league": "NBA",
-  "updatedAt": "2026-11-29T20:10:32Z",
+  "updatedAt": "2026-11-30T20:14:43Z",
   "verified": [],
   "candidates": [
-    {
-      "espnEventId": "401910054",
-      "date": "2026-11-29T20:30Z",
-      "homeTeam": "Cleveland Cavaliers",
-      "awayTeam": "Miami Heat",
-      "usBroadcastHints": [
-        "DAZN CLE"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910051",
-      "date": "2026-11-29T21:00Z",
-      "homeTeam": "Memphis Grizzlies",
-      "awayTeam": "Los Angeles Lakers",
-      "usBroadcastHints": [
-        "DAZN MEM",
-        "Spectrum Sports Net",
-        "Spectrum Sports Net +"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910052",
-      "date": "2026-11-29T21:00Z",
-      "homeTeam": "San Antonio Spurs",
-      "awayTeam": "Boston Celtics",
-      "usBroadcastHints": [
-        "DAZN SAS",
-        "NBA TV"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910053",
-      "date": "2026-11-29T22:00Z",
-      "homeTeam": "Utah Jazz",
-      "awayTeam": "Phoenix Suns",
-      "usBroadcastHints": [
-        "Arizona's Family 3TV",
-        "Jazz+",
-        "KJZZ-TV",
-        "Suns Live"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910055",
-      "date": "2026-11-29T23:00Z",
-      "homeTeam": "Detroit Pistons",
-      "awayTeam": "Orlando Magic",
-      "usBroadcastHints": [],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910056",
-      "date": "2026-11-29T23:00Z",
-      "homeTeam": "New York Knicks",
-      "awayTeam": "Atlanta Hawks",
-      "usBroadcastHints": [],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910057",
-      "date": "2026-11-29T23:00Z",
-      "homeTeam": "Toronto Raptors",
-      "awayTeam": "Denver Nuggets",
-      "usBroadcastHints": [],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910058",
-      "date": "2026-11-29T23:00Z",
-      "homeTeam": "Portland Trail Blazers",
-      "awayTeam": "New Orleans Pelicans",
-      "usBroadcastHints": [
-        "BlazerVision",
-        "GCSEN",
-        "Pelicans.com"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910059",
-      "date": "2026-11-30T01:30Z",
-      "homeTeam": "Golden State Warriors",
-      "awayTeam": "LA Clippers",
-      "usBroadcastHints": [
-        "ClipperVision"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910060",
-      "date": "2026-11-30T02:00Z",
-      "homeTeam": "Sacramento Kings",
-      "awayTeam": "Minnesota Timberwolves",
-      "usBroadcastHints": [
-        "DAZN MIN"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
     {
       "espnEventId": "401910061",
       "date": "2026-12-01T00:00Z",
@@ -521,12 +419,47 @@
       "awayTeam": "Sacramento Kings",
       "usBroadcastHints": [],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937103",
+      "date": "2026-12-08T00:00Z",
+      "homeTeam": "Indiana Pacers",
+      "awayTeam": "Miami Heat",
+      "usBroadcastHints": [
+        "DAZN IND",
+        "NBCSN",
+        "Peacock"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937104",
+      "date": "2026-12-08T00:30Z",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "Charlotte Hornets",
+      "usBroadcastHints": [],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937105",
+      "date": "2026-12-08T01:00Z",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Brooklyn Nets",
+      "usBroadcastHints": [],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937106",
+      "date": "2026-12-08T01:00Z",
+      "homeTeam": "New Orleans Pelicans",
+      "awayTeam": "Golden State Warriors",
+      "usBroadcastHints": [],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
     }
   ],
   "primeCandidates": [],
   "errors": [
-    "Foxtel ESPN 2026-11-30: The read operation timed out",
-    "Foxtel ESPN2 2026-11-30: The read operation timed out",
+    "Prime Video AU tournament: HTTP Error 503: Service Temporarily Unavailable",
     "Foxtel ESPN 2026-12-01: The read operation timed out",
     "Foxtel ESPN2 2026-12-01: The read operation timed out",
     "Foxtel ESPN 2026-12-02: The read operation timed out",
@@ -540,7 +473,9 @@
     "Foxtel ESPN 2026-12-06: The read operation timed out",
     "Foxtel ESPN2 2026-12-06: The read operation timed out",
     "Foxtel ESPN 2026-12-07: The read operation timed out",
-    "Foxtel ESPN2 2026-12-07: The read operation timed out"
+    "Foxtel ESPN2 2026-12-07: The read operation timed out",
+    "Foxtel ESPN 2026-12-08: The read operation timed out",
+    "Foxtel ESPN2 2026-12-08: The read operation timed out"
   ],
   "primeStats": {
     "publishedListings": 60,
@@ -548,24 +483,19 @@
     "verifiedAustralianGames": 0
   },
   "primeAuStats": {
-    "eventCards": 26,
-    "matchedFixtures": 9,
+    "eventCards": 0,
+    "matchedFixtures": 0,
     "verifiedAustralianGames": 0,
     "primeIncluded": 0,
     "leaguePass": 0,
-    "unclassified": 9,
+    "unclassified": 0,
     "ambiguousFixtures": 0,
-    "noFixture": 13,
-    "undatedMatches": 9,
-    "providerEvidenceMissing": 9
+    "noFixture": 0,
+    "undatedMatches": 0,
+    "providerEvidenceMissing": 0
   },
   "primeApiStats": {
-    "requestedIds": 52,
-    "returnedIds": 0,
-    "mappedCards": 0,
-    "primeLabels": 0,
-    "leaguePassLabels": 0,
-    "status": "unavailable (HTTPError: HTTP Error 307: Temporary Redirect)"
+    "status": "not attempted"
   },
   "foxtelStats": {
     "programsFetched": 0,
