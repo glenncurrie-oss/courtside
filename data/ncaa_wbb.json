@@ -1,11 +1,40 @@
 {
   "source": "ESPN NCAA endpoints (unofficial)",
-  "updatedAt": "2026-11-30T06:56:29.748752+00:00",
+  "updatedAt": "2026-12-01T07:51:10.064328+00:00",
   "players": [
     "Monique Bobongie",
     "Dallas Loughridge"
   ],
   "games": [
+    {
+      "id": "401927071",
+      "player": "Dallas Loughridge",
+      "league": "NCAA WBB",
+      "date": "2026-12-01T00:00Z",
+      "team": "Michigan Wolverines",
+      "opponent": "Southern Indiana Screaming Eagles",
+      "teamScore": "96",
+      "opponentScore": "48",
+      "home": true,
+      "status": "post",
+      "stats": {
+        "MIN": "30",
+        "PTS": "16",
+        "FG": "5-8",
+        "3PT": "1-4",
+        "FT": "5-6",
+        "REB": "3",
+        "AST": "4",
+        "TO": "3",
+        "STL": "2",
+        "BLK": "0",
+        "OREB": "1",
+        "DREB": "2",
+        "PF": "1"
+      },
+      "athleteId": "5455230",
+      "headshot": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5455230.png"
+    },
     {
       "id": "401927077",
       "player": "Monique Bobongie",
@@ -545,22 +574,22 @@
     },
     {
       "id": "401921857",
-      "player": "Dallas Loughridge",
-      "league": "NCAA WBB",
-      "date": "2026-12-29T23:00Z",
-      "team": "Michigan Wolverines",
-      "opponent": "Michigan State Spartans",
-      "home": true,
-      "status": "pre"
-    },
-    {
-      "id": "401921857",
       "player": "Monique Bobongie",
       "league": "NCAA WBB",
       "date": "2026-12-29T23:00Z",
       "team": "Michigan State Spartans",
       "opponent": "Michigan Wolverines",
       "home": false,
+      "status": "pre"
+    },
+    {
+      "id": "401921857",
+      "player": "Dallas Loughridge",
+      "league": "NCAA WBB",
+      "date": "2026-12-29T23:00Z",
+      "team": "Michigan Wolverines",
+      "opponent": "Michigan State Spartans",
+      "home": true,
       "status": "pre"
     },
     {
