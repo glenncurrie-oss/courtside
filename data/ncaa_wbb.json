@@ -1,6 +1,6 @@
 {
   "source": "ESPN NCAA endpoints (unofficial)",
-  "updatedAt": "2026-12-01T07:51:10.064328+00:00",
+  "updatedAt": "2026-12-02T07:51:16.882917+00:00",
   "players": [
     "Monique Bobongie",
     "Dallas Loughridge"
@@ -473,16 +473,6 @@
   ],
   "upcoming": [
     {
-      "id": "401927071",
-      "player": "Dallas Loughridge",
-      "league": "NCAA WBB",
-      "date": "2026-12-01T00:00Z",
-      "team": "Michigan Wolverines",
-      "opponent": "Southern Indiana Screaming Eagles",
-      "home": true,
-      "status": "pre"
-    },
-    {
       "id": "401927078",
       "player": "Monique Bobongie",
       "league": "NCAA WBB",
@@ -574,22 +564,22 @@
     },
     {
       "id": "401921857",
-      "player": "Monique Bobongie",
-      "league": "NCAA WBB",
-      "date": "2026-12-29T23:00Z",
-      "team": "Michigan State Spartans",
-      "opponent": "Michigan Wolverines",
-      "home": false,
-      "status": "pre"
-    },
-    {
-      "id": "401921857",
       "player": "Dallas Loughridge",
       "league": "NCAA WBB",
       "date": "2026-12-29T23:00Z",
       "team": "Michigan Wolverines",
       "opponent": "Michigan State Spartans",
       "home": true,
+      "status": "pre"
+    },
+    {
+      "id": "401921857",
+      "player": "Monique Bobongie",
+      "league": "NCAA WBB",
+      "date": "2026-12-29T23:00Z",
+      "team": "Michigan State Spartans",
+      "opponent": "Michigan Wolverines",
+      "home": false,
       "status": "pre"
     },
     {
