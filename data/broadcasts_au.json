@@ -1,92 +1,9 @@
 {
   "market": "AU",
   "league": "NBA",
-  "updatedAt": "2026-12-01T21:18:01Z",
+  "updatedAt": "2026-12-02T21:20:56Z",
   "verified": [],
   "candidates": [
-    {
-      "espnEventId": "401910068",
-      "date": "2026-12-02T00:00Z",
-      "homeTeam": "Cleveland Cavaliers",
-      "awayTeam": "Indiana Pacers",
-      "usBroadcastHints": [
-        "DAZN CLE",
-        "DAZN IND"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910069",
-      "date": "2026-12-02T00:00Z",
-      "homeTeam": "Philadelphia 76ers",
-      "awayTeam": "Memphis Grizzlies",
-      "usBroadcastHints": [
-        "DAZN MEM"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910070",
-      "date": "2026-12-02T00:30Z",
-      "homeTeam": "Miami Heat",
-      "awayTeam": "Atlanta Hawks",
-      "usBroadcastHints": [],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910071",
-      "date": "2026-12-02T01:00Z",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "New York Knicks",
-      "usBroadcastHints": [
-        "NBC"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910072",
-      "date": "2026-12-02T01:30Z",
-      "homeTeam": "Houston Rockets",
-      "awayTeam": "Toronto Raptors",
-      "usBroadcastHints": [],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910073",
-      "date": "2026-12-02T02:00Z",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "LA Clippers",
-      "usBroadcastHints": [
-        "Arizona's Family 3TV",
-        "ClipperVision",
-        "Suns Live"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910075",
-      "date": "2026-12-02T03:00Z",
-      "homeTeam": "Golden State Warriors",
-      "awayTeam": "Utah Jazz",
-      "usBroadcastHints": [
-        "Jazz+",
-        "KJZZ-TV"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910074",
-      "date": "2026-12-02T04:00Z",
-      "homeTeam": "Portland Trail Blazers",
-      "awayTeam": "Minnesota Timberwolves",
-      "usBroadcastHints": [
-        "BlazerVision",
-        "DAZN MIN",
-        "KUNP 16",
-        "NBC"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
     {
       "espnEventId": "401910076",
       "date": "2026-12-03T00:00Z",
@@ -293,8 +210,10 @@
       "homeTeam": "Utah Jazz",
       "awayTeam": "Milwaukee Bucks",
       "usBroadcastHints": [
+        "Bucks App",
         "Jazz+",
-        "KJZZ-TV"
+        "KJZZ-TV",
+        "MyMi"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
     },
@@ -414,8 +333,6 @@
   ],
   "primeCandidates": [],
   "errors": [
-    "Foxtel ESPN 2026-12-02: The read operation timed out",
-    "Foxtel ESPN2 2026-12-02: The read operation timed out",
     "Foxtel ESPN 2026-12-03: The read operation timed out",
     "Foxtel ESPN2 2026-12-03: The read operation timed out",
     "Foxtel ESPN 2026-12-04: The read operation timed out",
@@ -429,7 +346,9 @@
     "Foxtel ESPN 2026-12-08: The read operation timed out",
     "Foxtel ESPN2 2026-12-08: The read operation timed out",
     "Foxtel ESPN 2026-12-09: The read operation timed out",
-    "Foxtel ESPN2 2026-12-09: The read operation timed out"
+    "Foxtel ESPN2 2026-12-09: The read operation timed out",
+    "Foxtel ESPN 2026-12-10: The read operation timed out",
+    "Foxtel ESPN2 2026-12-10: The read operation timed out"
   ],
   "primeStats": {
     "publishedListings": 60,
@@ -438,15 +357,15 @@
   },
   "primeAuStats": {
     "eventCards": 26,
-    "matchedFixtures": 11,
+    "matchedFixtures": 10,
     "verifiedAustralianGames": 0,
     "primeIncluded": 0,
     "leaguePass": 0,
-    "unclassified": 11,
-    "ambiguousFixtures": 0,
-    "noFixture": 6,
-    "undatedMatches": 11,
-    "providerEvidenceMissing": 11
+    "unclassified": 10,
+    "ambiguousFixtures": 1,
+    "noFixture": 8,
+    "undatedMatches": 10,
+    "providerEvidenceMissing": 10
   },
   "primeApiStats": {
     "requestedIds": 52,
