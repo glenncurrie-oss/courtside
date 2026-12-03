@@ -1,123 +1,9 @@
 {
   "market": "AU",
   "league": "NBA",
-  "updatedAt": "2026-12-02T21:20:56Z",
+  "updatedAt": "2026-12-03T21:17:42Z",
   "verified": [],
   "candidates": [
-    {
-      "espnEventId": "401910076",
-      "date": "2026-12-03T00:00Z",
-      "homeTeam": "Detroit Pistons",
-      "awayTeam": "Memphis Grizzlies",
-      "usBroadcastHints": [
-        "DAZN MEM"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910077",
-      "date": "2026-12-03T00:00Z",
-      "homeTeam": "Philadelphia 76ers",
-      "awayTeam": "Denver Nuggets",
-      "usBroadcastHints": [
-        "NBA TV"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910078",
-      "date": "2026-12-03T00:30Z",
-      "homeTeam": "Boston Celtics",
-      "awayTeam": "Charlotte Hornets",
-      "usBroadcastHints": [],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910079",
-      "date": "2026-12-03T01:00Z",
-      "homeTeam": "Dallas Mavericks",
-      "awayTeam": "Orlando Magic",
-      "usBroadcastHints": [
-        "KFAA-TV",
-        "MavsTV"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910080",
-      "date": "2026-12-03T01:00Z",
-      "homeTeam": "Milwaukee Bucks",
-      "awayTeam": "New York Knicks",
-      "usBroadcastHints": [
-        "Bucks App",
-        "MyMi"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910081",
-      "date": "2026-12-03T01:00Z",
-      "homeTeam": "New Orleans Pelicans",
-      "awayTeam": "Los Angeles Lakers",
-      "usBroadcastHints": [
-        "GCSEN",
-        "Pelicans.com",
-        "Spectrum Sports Net",
-        "Spectrum Sports Net +"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910082",
-      "date": "2026-12-03T01:00Z",
-      "homeTeam": "Oklahoma City Thunder",
-      "awayTeam": "Brooklyn Nets",
-      "usBroadcastHints": [
-        "DAZN (YES)",
-        "KSBI",
-        "Thunder App"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910085",
-      "date": "2026-12-03T01:00Z",
-      "homeTeam": "Atlanta Hawks",
-      "awayTeam": "Indiana Pacers",
-      "usBroadcastHints": [],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910088",
-      "date": "2026-12-03T01:00Z",
-      "homeTeam": "San Antonio Spurs",
-      "awayTeam": "Toronto Raptors",
-      "usBroadcastHints": [],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910083",
-      "date": "2026-12-03T02:00Z",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "Sacramento Kings",
-      "usBroadcastHints": [
-        "Arizona's Family 3TV",
-        "Suns Live"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910084",
-      "date": "2026-12-03T03:30Z",
-      "homeTeam": "LA Clippers",
-      "awayTeam": "Minnesota Timberwolves",
-      "usBroadcastHints": [
-        "ClipperVision",
-        "DAZN MIN",
-        "NBA TV"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
     {
       "espnEventId": "401910086",
       "date": "2026-12-04T00:30Z",
@@ -329,12 +215,124 @@
         "Prime Video"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937107",
+      "date": "2026-12-11T00:00Z",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "New York Knicks",
+      "usBroadcastHints": [],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937108",
+      "date": "2026-12-11T00:00Z",
+      "homeTeam": "Orlando Magic",
+      "awayTeam": "Chicago Bulls",
+      "usBroadcastHints": [],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937109",
+      "date": "2026-12-11T00:00Z",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "Indiana Pacers",
+      "usBroadcastHints": [
+        "DAZN IND",
+        "MNMT"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937110",
+      "date": "2026-12-11T00:30Z",
+      "homeTeam": "Brooklyn Nets",
+      "awayTeam": "New Orleans Pelicans",
+      "usBroadcastHints": [
+        "DAZN (YES)",
+        "GCSEN",
+        "Pelicans.com"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937111",
+      "date": "2026-12-11T00:30Z",
+      "homeTeam": "Miami Heat",
+      "awayTeam": "Cleveland Cavaliers",
+      "usBroadcastHints": [
+        "DAZN CLE"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937112",
+      "date": "2026-12-11T01:00Z",
+      "homeTeam": "Milwaukee Bucks",
+      "awayTeam": "Toronto Raptors",
+      "usBroadcastHints": [
+        "Bucks App",
+        "MyMi"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937113",
+      "date": "2026-12-11T02:00Z",
+      "homeTeam": "Phoenix Suns",
+      "awayTeam": "Oklahoma City Thunder",
+      "usBroadcastHints": [
+        "Arizona's Family 3TV",
+        "KSBI",
+        "Suns Live",
+        "Thunder App"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937114",
+      "date": "2026-12-11T03:00Z",
+      "homeTeam": "Golden State Warriors",
+      "awayTeam": "Denver Nuggets",
+      "usBroadcastHints": [],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937115",
+      "date": "2026-12-11T03:00Z",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Utah Jazz",
+      "usBroadcastHints": [
+        "Jazz+",
+        "KJZZ-TV",
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937116",
+      "date": "2026-12-11T03:00Z",
+      "homeTeam": "Sacramento Kings",
+      "awayTeam": "Minnesota Timberwolves",
+      "usBroadcastHints": [
+        "DAZN MIN"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401937117",
+      "date": "2026-12-11T03:30Z",
+      "homeTeam": "LA Clippers",
+      "awayTeam": "Houston Rockets",
+      "usBroadcastHints": [
+        "ClipperVision"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
     }
   ],
   "primeCandidates": [],
   "errors": [
-    "Foxtel ESPN 2026-12-03: The read operation timed out",
-    "Foxtel ESPN2 2026-12-03: The read operation timed out",
     "Foxtel ESPN 2026-12-04: The read operation timed out",
     "Foxtel ESPN2 2026-12-04: The read operation timed out",
     "Foxtel ESPN 2026-12-05: The read operation timed out",
@@ -348,7 +346,9 @@
     "Foxtel ESPN 2026-12-09: The read operation timed out",
     "Foxtel ESPN2 2026-12-09: The read operation timed out",
     "Foxtel ESPN 2026-12-10: The read operation timed out",
-    "Foxtel ESPN2 2026-12-10: The read operation timed out"
+    "Foxtel ESPN2 2026-12-10: The read operation timed out",
+    "Foxtel ESPN 2026-12-11: The read operation timed out",
+    "Foxtel ESPN2 2026-12-11: The read operation timed out"
   ],
   "primeStats": {
     "publishedListings": 60,
@@ -357,15 +357,15 @@
   },
   "primeAuStats": {
     "eventCards": 26,
-    "matchedFixtures": 10,
+    "matchedFixtures": 11,
     "verifiedAustralianGames": 0,
     "primeIncluded": 0,
     "leaguePass": 0,
-    "unclassified": 10,
-    "ambiguousFixtures": 1,
-    "noFixture": 8,
-    "undatedMatches": 10,
-    "providerEvidenceMissing": 10
+    "unclassified": 11,
+    "ambiguousFixtures": 0,
+    "noFixture": 6,
+    "undatedMatches": 11,
+    "providerEvidenceMissing": 11
   },
   "primeApiStats": {
     "requestedIds": 52,
