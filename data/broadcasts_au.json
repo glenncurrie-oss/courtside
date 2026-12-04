@@ -1,43 +1,9 @@
 {
   "market": "AU",
   "league": "NBA",
-  "updatedAt": "2026-12-03T21:17:42Z",
+  "updatedAt": "2026-12-04T20:19:18Z",
   "verified": [],
   "candidates": [
-    {
-      "espnEventId": "401910086",
-      "date": "2026-12-04T00:30Z",
-      "homeTeam": "Miami Heat",
-      "awayTeam": "Washington Wizards",
-      "usBroadcastHints": [
-        "MNMT"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910087",
-      "date": "2026-12-04T01:00Z",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Cleveland Cavaliers",
-      "usBroadcastHints": [
-        "DAZN CLE",
-        "NBA TV"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910089",
-      "date": "2026-12-04T03:00Z",
-      "homeTeam": "Portland Trail Blazers",
-      "awayTeam": "Utah Jazz",
-      "usBroadcastHints": [
-        "BlazerVision",
-        "Jazz+",
-        "KJZZ-TV",
-        "KUNP 16"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
     {
       "espnEventId": "401909450",
       "date": "2026-12-05T00:00Z",
@@ -162,8 +128,7 @@
       "awayTeam": "Miami Heat",
       "usBroadcastHints": [
         "DAZN IND",
-        "NBCSN",
-        "Peacock"
+        "NBCSN"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
     },
@@ -329,12 +294,20 @@
         "ClipperVision"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401909456",
+      "date": "2026-12-12T01:00Z",
+      "homeTeam": "TBD",
+      "awayTeam": "TBD",
+      "usBroadcastHints": [
+        "Prime Video"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
     }
   ],
   "primeCandidates": [],
   "errors": [
-    "Foxtel ESPN 2026-12-04: The read operation timed out",
-    "Foxtel ESPN2 2026-12-04: The read operation timed out",
     "Foxtel ESPN 2026-12-05: The read operation timed out",
     "Foxtel ESPN2 2026-12-05: The read operation timed out",
     "Foxtel ESPN 2026-12-06: The read operation timed out",
@@ -348,7 +321,9 @@
     "Foxtel ESPN 2026-12-10: The read operation timed out",
     "Foxtel ESPN2 2026-12-10: The read operation timed out",
     "Foxtel ESPN 2026-12-11: The read operation timed out",
-    "Foxtel ESPN2 2026-12-11: The read operation timed out"
+    "Foxtel ESPN2 2026-12-11: The read operation timed out",
+    "Foxtel ESPN 2026-12-12: The read operation timed out",
+    "Foxtel ESPN2 2026-12-12: The read operation timed out"
   ],
   "primeStats": {
     "publishedListings": 60,
@@ -357,15 +332,15 @@
   },
   "primeAuStats": {
     "eventCards": 26,
-    "matchedFixtures": 11,
+    "matchedFixtures": 12,
     "verifiedAustralianGames": 0,
     "primeIncluded": 0,
     "leaguePass": 0,
-    "unclassified": 11,
+    "unclassified": 12,
     "ambiguousFixtures": 0,
-    "noFixture": 6,
-    "undatedMatches": 11,
-    "providerEvidenceMissing": 11
+    "noFixture": 7,
+    "undatedMatches": 12,
+    "providerEvidenceMissing": 12
   },
   "primeApiStats": {
     "requestedIds": 52,
