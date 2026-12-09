@@ -1,6 +1,6 @@
 {
   "source": "ESPN NCAA endpoints (unofficial)",
-  "updatedAt": "2026-12-08T06:38:45.900869+00:00",
+  "updatedAt": "2026-12-09T07:19:06.109337+00:00",
   "players": [
     "Monique Bobongie",
     "Dallas Loughridge"
@@ -589,16 +589,6 @@
   ],
   "upcoming": [
     {
-      "id": "401927073",
-      "player": "Dallas Loughridge",
-      "league": "NCAA WBB",
-      "date": "2026-12-08T00:00Z",
-      "team": "Michigan Wolverines",
-      "opponent": "Kent State Golden Flashes",
-      "home": true,
-      "status": "pre"
-    },
-    {
       "id": "401927079",
       "player": "Monique Bobongie",
       "league": "NCAA WBB",
@@ -650,22 +640,22 @@
     },
     {
       "id": "401921857",
-      "player": "Monique Bobongie",
-      "league": "NCAA WBB",
-      "date": "2026-12-29T23:00Z",
-      "team": "Michigan State Spartans",
-      "opponent": "Michigan Wolverines",
-      "home": false,
-      "status": "pre"
-    },
-    {
-      "id": "401921857",
       "player": "Dallas Loughridge",
       "league": "NCAA WBB",
       "date": "2026-12-29T23:00Z",
       "team": "Michigan Wolverines",
       "opponent": "Michigan State Spartans",
       "home": true,
+      "status": "pre"
+    },
+    {
+      "id": "401921857",
+      "player": "Monique Bobongie",
+      "league": "NCAA WBB",
+      "date": "2026-12-29T23:00Z",
+      "team": "Michigan State Spartans",
+      "opponent": "Michigan Wolverines",
+      "home": false,
       "status": "pre"
     },
     {
@@ -724,6 +714,26 @@
       "league": "NCAA WBB",
       "date": "2027-01-10T21:30Z",
       "team": "Michigan State Spartans",
+      "opponent": "Nebraska Cornhuskers",
+      "home": false,
+      "status": "pre"
+    },
+    {
+      "id": "401922098",
+      "player": "Monique Bobongie",
+      "league": "NCAA WBB",
+      "date": "2027-01-13T23:30Z",
+      "team": "Michigan State Spartans",
+      "opponent": "Oregon Ducks",
+      "home": true,
+      "status": "pre"
+    },
+    {
+      "id": "401922097",
+      "player": "Dallas Loughridge",
+      "league": "NCAA WBB",
+      "date": "2027-01-14T00:00Z",
+      "team": "Michigan Wolverines",
       "opponent": "Nebraska Cornhuskers",
       "home": false,
       "status": "pre"
