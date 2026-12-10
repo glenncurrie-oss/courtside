@@ -1,11 +1,40 @@
 {
   "source": "ESPN NCAA endpoints (unofficial)",
-  "updatedAt": "2026-12-09T07:19:06.109337+00:00",
+  "updatedAt": "2026-12-10T07:21:54.135170+00:00",
   "players": [
     "Monique Bobongie",
     "Dallas Loughridge"
   ],
   "games": [
+    {
+      "id": "401927079",
+      "player": "Monique Bobongie",
+      "league": "NCAA WBB",
+      "date": "2026-12-09T23:30Z",
+      "team": "Michigan State Spartans",
+      "opponent": "Milwaukee Panthers",
+      "teamScore": "86",
+      "opponentScore": "28",
+      "home": true,
+      "status": "post",
+      "stats": {
+        "MIN": "22",
+        "PTS": "11",
+        "FG": "4-12",
+        "3PT": "2-9",
+        "FT": "1-1",
+        "REB": "5",
+        "AST": "3",
+        "TO": "0",
+        "STL": "3",
+        "BLK": "1",
+        "OREB": "2",
+        "DREB": "3",
+        "PF": "1"
+      },
+      "athleteId": "5456282",
+      "headshot": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5456282.png"
+    },
     {
       "id": "401927073",
       "player": "Dallas Loughridge",
@@ -588,16 +617,6 @@
     }
   ],
   "upcoming": [
-    {
-      "id": "401927079",
-      "player": "Monique Bobongie",
-      "league": "NCAA WBB",
-      "date": "2026-12-09T23:30Z",
-      "team": "Michigan State Spartans",
-      "opponent": "Milwaukee Panthers",
-      "home": true,
-      "status": "pre"
-    },
     {
       "id": "401921855",
       "player": "Dallas Loughridge",
