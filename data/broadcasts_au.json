@@ -1,7 +1,7 @@
 {
   "market": "AU",
   "league": "NBA",
-  "updatedAt": "2026-12-09T20:37:48Z",
+  "updatedAt": "2026-12-10T20:43:19Z",
   "verified": [],
   "candidates": [
     {
@@ -564,12 +564,40 @@
         "Spectrum Sports Net +"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910130",
+      "date": "2026-12-18T00:00Z",
+      "homeTeam": "Indiana Pacers",
+      "awayTeam": "Portland Trail Blazers",
+      "usBroadcastHints": [
+        "BlazerVision"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910131",
+      "date": "2026-12-18T00:00Z",
+      "homeTeam": "Philadelphia 76ers",
+      "awayTeam": "Dallas Mavericks",
+      "usBroadcastHints": [
+        "KFAA-TV",
+        "MavsTV",
+        "NBA TV"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910132",
+      "date": "2026-12-18T02:00Z",
+      "homeTeam": "Denver Nuggets",
+      "awayTeam": "Atlanta Hawks",
+      "usBroadcastHints": [],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
     }
   ],
   "primeCandidates": [],
   "errors": [
-    "Foxtel ESPN 2026-12-10: The read operation timed out",
-    "Foxtel ESPN2 2026-12-10: The read operation timed out",
     "Foxtel ESPN 2026-12-11: The read operation timed out",
     "Foxtel ESPN2 2026-12-11: The read operation timed out",
     "Foxtel ESPN 2026-12-12: The read operation timed out",
@@ -583,7 +611,9 @@
     "Foxtel ESPN 2026-12-16: The read operation timed out",
     "Foxtel ESPN2 2026-12-16: The read operation timed out",
     "Foxtel ESPN 2026-12-17: The read operation timed out",
-    "Foxtel ESPN2 2026-12-17: The read operation timed out"
+    "Foxtel ESPN2 2026-12-17: The read operation timed out",
+    "Foxtel ESPN 2026-12-18: The read operation timed out",
+    "Foxtel ESPN2 2026-12-18: The read operation timed out"
   ],
   "primeStats": {
     "publishedListings": 60,
@@ -598,7 +628,7 @@
     "leaguePass": 0,
     "unclassified": 11,
     "ambiguousFixtures": 0,
-    "noFixture": 5,
+    "noFixture": 4,
     "undatedMatches": 11,
     "providerEvidenceMissing": 11
   },
