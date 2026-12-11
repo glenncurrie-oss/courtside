@@ -2,8 +2,37 @@
   "source": "ESPN public NBA endpoints (unofficial)",
   "player": "Josh Giddey",
   "team": "Chicago Bulls",
-  "updatedAt": "2026-12-11T02:00:08.440183+00:00",
+  "updatedAt": "2026-12-11T23:39:33.307704+00:00",
   "games": [
+    {
+      "id": "401937108",
+      "date": "2026-12-11T00:00Z",
+      "opponent": "Orlando Magic",
+      "home": false,
+      "team": "Chicago Bulls",
+      "league": "NBA",
+      "status": "post",
+      "teamScore": "106",
+      "opponentScore": "101",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
+      "athleteId": "4871145",
+      "stats": {
+        "MIN": "32",
+        "PTS": "18",
+        "FG": "7-16",
+        "3PT": "3-7",
+        "FT": "1-1",
+        "REB": "8",
+        "AST": "4",
+        "TO": "2",
+        "STL": "1",
+        "BLK": "0",
+        "OREB": "2",
+        "DREB": "6",
+        "PF": "0",
+        "+/-": "0"
+      }
+    },
     {
       "id": "401937105",
       "date": "2026-12-08T01:00Z",
