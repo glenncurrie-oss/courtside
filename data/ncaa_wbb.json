@@ -1,6 +1,6 @@
 {
   "source": "ESPN NCAA endpoints (unofficial)",
-  "updatedAt": "2026-12-10T07:21:54.135170+00:00",
+  "updatedAt": "2026-12-11T07:17:32.515733+00:00",
   "players": [
     "Monique Bobongie",
     "Dallas Loughridge"
@@ -659,22 +659,22 @@
     },
     {
       "id": "401921857",
-      "player": "Dallas Loughridge",
-      "league": "NCAA WBB",
-      "date": "2026-12-29T23:00Z",
-      "team": "Michigan Wolverines",
-      "opponent": "Michigan State Spartans",
-      "home": true,
-      "status": "pre"
-    },
-    {
-      "id": "401921857",
       "player": "Monique Bobongie",
       "league": "NCAA WBB",
       "date": "2026-12-29T23:00Z",
       "team": "Michigan State Spartans",
       "opponent": "Michigan Wolverines",
       "home": false,
+      "status": "pre"
+    },
+    {
+      "id": "401921857",
+      "player": "Dallas Loughridge",
+      "league": "NCAA WBB",
+      "date": "2026-12-29T23:00Z",
+      "team": "Michigan Wolverines",
+      "opponent": "Michigan State Spartans",
+      "home": true,
       "status": "pre"
     },
     {
