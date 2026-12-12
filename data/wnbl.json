@@ -1,10 +1,72 @@
 {
   "league": "WNBL",
   "season": "2026-27",
-  "updatedAt": "2026-12-11T03:49:14Z",
+  "updatedAt": "2026-12-12T07:04:13Z",
   "source": "https://fixturedownload.azurewebsites.net/feed/json/wnbl-2026",
   "statsSource": "https://schedule.wnbl.com.au/api/calendar/schedule?league=wnbl&limit=500&offset=0&year=2026",
   "games": [
+    {
+      "player": "Jade Melbourne",
+      "league": "WNBL",
+      "team": "Bendigo Spirit",
+      "opponent": "Geelong Venom",
+      "home": true,
+      "date": "2026-12-12T04:00:00Z",
+      "status": "Final",
+      "venue": "Red Energy Arena",
+      "round": "9",
+      "matchId": "69f43fcf-7351-11f1-b73b-0b8369d93cc9",
+      "id": "wnbl:69f43fcf-7351-11f1-b73b-0b8369d93cc9:jade-melbourne",
+      "homeScore": 99,
+      "awayScore": 91,
+      "teamScore": 99,
+      "opponentScore": 91,
+      "source": "https://schedule.wnbl.com.au/api/calendar/match?match=69f43fcf-7351-11f1-b73b-0b8369d93cc9&league=wnbl",
+      "points": 10,
+      "rebounds": 1,
+      "assists": 5,
+      "steals": 0,
+      "blocks": 0,
+      "turnovers": 3,
+      "minutes": "32:04",
+      "fieldGoalsMade": 2,
+      "fieldGoalsAttempted": 9,
+      "threePointsMade": 2,
+      "threePointsAttempted": 3,
+      "freeThrowsMade": 4,
+      "freeThrowsAttempted": 6
+    },
+    {
+      "player": "Isobel Borlase",
+      "league": "WNBL",
+      "team": "Bendigo Spirit",
+      "opponent": "Geelong Venom",
+      "home": true,
+      "date": "2026-12-12T04:00:00Z",
+      "status": "Final",
+      "venue": "Red Energy Arena",
+      "round": "9",
+      "matchId": "69f43fcf-7351-11f1-b73b-0b8369d93cc9",
+      "id": "wnbl:69f43fcf-7351-11f1-b73b-0b8369d93cc9:isobel-borlase",
+      "homeScore": 99,
+      "awayScore": 91,
+      "teamScore": 99,
+      "opponentScore": 91,
+      "source": "https://schedule.wnbl.com.au/api/calendar/match?match=69f43fcf-7351-11f1-b73b-0b8369d93cc9&league=wnbl",
+      "points": 29,
+      "rebounds": 14,
+      "assists": 10,
+      "steals": 1,
+      "blocks": 1,
+      "turnovers": 2,
+      "minutes": "37:43",
+      "fieldGoalsMade": 9,
+      "fieldGoalsAttempted": 22,
+      "threePointsMade": 3,
+      "threePointsAttempted": 5,
+      "freeThrowsMade": 8,
+      "freeThrowsAttempted": 8
+    },
     {
       "player": "Jade Melbourne",
       "league": "WNBL",
@@ -875,63 +937,6 @@
     }
   ],
   "upcoming": [
-    {
-      "player": "Nyadiew Puoch",
-      "league": "WNBL",
-      "team": "UC Capitals",
-      "opponent": "Adelaide Lightning",
-      "home": true,
-      "date": "2026-12-11T06:00:00Z",
-      "status": "Scheduled",
-      "venue": "AIS Arena",
-      "round": 9,
-      "matchNumber": 97,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
-    {
-      "player": "Isobel Borlase",
-      "league": "WNBL",
-      "team": "Bendigo Spirit",
-      "opponent": "Geelong Venom",
-      "home": true,
-      "date": "2026-12-12T04:00:00Z",
-      "status": "Scheduled",
-      "venue": "Red Energy Arena",
-      "round": 9,
-      "matchNumber": 99,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
-    {
-      "player": "Jade Melbourne",
-      "league": "WNBL",
-      "team": "Bendigo Spirit",
-      "opponent": "Geelong Venom",
-      "home": true,
-      "date": "2026-12-12T04:00:00Z",
-      "status": "Scheduled",
-      "venue": "Red Energy Arena",
-      "round": 9,
-      "matchNumber": 99,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
     {
       "player": "Nyadiew Puoch",
       "league": "WNBL",
