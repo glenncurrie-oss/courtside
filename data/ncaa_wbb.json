@@ -1,11 +1,40 @@
 {
   "source": "ESPN NCAA endpoints (unofficial)",
-  "updatedAt": "2026-12-13T20:22:28.081134+00:00",
+  "updatedAt": "2026-12-14T23:26:11.170404+00:00",
   "players": [
     "Monique Bobongie",
     "Dallas Loughridge"
   ],
   "games": [
+    {
+      "id": "401913052",
+      "player": "Monique Bobongie",
+      "league": "NCAA WBB",
+      "date": "2026-12-13T19:00Z",
+      "team": "Michigan State Spartans",
+      "opponent": "DePaul Blue Demons",
+      "teamScore": "94",
+      "opponentScore": "74",
+      "home": true,
+      "status": "post",
+      "stats": {
+        "MIN": "17",
+        "PTS": "4",
+        "FG": "1-8",
+        "3PT": "1-6",
+        "FT": "1-2",
+        "REB": "3",
+        "AST": "0",
+        "TO": "4",
+        "STL": "1",
+        "BLK": "0",
+        "OREB": "1",
+        "DREB": "2",
+        "PF": "1"
+      },
+      "athleteId": "5456282",
+      "headshot": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5456282.png"
+    },
     {
       "id": "401927079",
       "player": "Monique Bobongie",
@@ -617,16 +646,6 @@
     }
   ],
   "upcoming": [
-    {
-      "id": "401913052",
-      "player": "Monique Bobongie",
-      "league": "NCAA WBB",
-      "date": "2026-12-13T19:00Z",
-      "team": "Michigan State Spartans",
-      "opponent": "DePaul Blue Demons",
-      "home": true,
-      "status": "pre"
-    },
     {
       "id": "401927080",
       "player": "Monique Bobongie",
