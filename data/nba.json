@@ -2,7 +2,7 @@
   "source": "ESPN public NBA endpoints (unofficial)",
   "player": "Josh Giddey",
   "team": "Chicago Bulls",
-  "updatedAt": "2026-12-14T03:49:35.543091+00:00",
+  "updatedAt": "2026-12-15T01:58:34.658409+00:00",
   "games": [
     {
       "id": "401910101",
@@ -580,17 +580,6 @@
   ],
   "upcoming": [
     {
-      "id": "401910108",
-      "date": "2026-12-15T01:00Z",
-      "opponent": "Miami Heat",
-      "home": true,
-      "team": "Chicago Bulls",
-      "league": "NBA",
-      "status": "pre",
-      "teamScore": null,
-      "opponentScore": null
-    },
-    {
       "id": "401910124",
       "date": "2026-12-17T01:00Z",
       "opponent": "Utah Jazz",
@@ -661,6 +650,17 @@
       "date": "2026-12-30T00:00Z",
       "opponent": "Atlanta Hawks",
       "home": false,
+      "team": "Chicago Bulls",
+      "league": "NBA",
+      "status": "pre",
+      "teamScore": null,
+      "opponentScore": null
+    },
+    {
+      "id": "401910222",
+      "date": "2026-12-31T01:00Z",
+      "opponent": "Boston Celtics",
+      "home": true,
       "team": "Chicago Bulls",
       "league": "NBA",
       "status": "pre",
