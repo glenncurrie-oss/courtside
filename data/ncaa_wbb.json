@@ -1,6 +1,6 @@
 {
   "source": "ESPN NCAA endpoints (unofficial)",
-  "updatedAt": "2026-12-14T23:26:11.170404+00:00",
+  "updatedAt": "2026-12-16T01:34:17.948572+00:00",
   "players": [
     "Monique Bobongie",
     "Dallas Loughridge"
@@ -784,6 +784,26 @@
       "team": "Michigan Wolverines",
       "opponent": "Rutgers Scarlet Knights",
       "home": true,
+      "status": "pre"
+    },
+    {
+      "id": "401922115",
+      "player": "Monique Bobongie",
+      "league": "NCAA WBB",
+      "date": "2027-01-20T23:30Z",
+      "team": "Michigan State Spartans",
+      "opponent": "Washington Huskies",
+      "home": true,
+      "status": "pre"
+    },
+    {
+      "id": "401922112",
+      "player": "Dallas Loughridge",
+      "league": "NCAA WBB",
+      "date": "2027-01-21T01:00Z",
+      "team": "Michigan Wolverines",
+      "opponent": "Illinois Fighting Illini",
+      "home": false,
       "status": "pre"
     }
   ],
