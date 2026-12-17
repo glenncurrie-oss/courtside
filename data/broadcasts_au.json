@@ -1,7 +1,7 @@
 {
   "market": "AU",
   "league": "NBA",
-  "updatedAt": "2026-12-17T00:57:46Z",
+  "updatedAt": "2026-12-17T22:52:27Z",
   "verified": [
     {
       "espnEventId": "401910132",
@@ -13,7 +13,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1797512400000&endDate=1797598799999&regionId=8336",
-      "checkedAt": "2026-12-17T00:57:46Z",
+      "checkedAt": "2026-12-17T22:52:27Z",
       "programTitle": "Live: NBA Thursday: Nuggets vs. Hawks",
       "episodeTitle": "Nuggets vs. Hawks",
       "broadcastStart": "2026-12-18T02:00:00Z",
@@ -32,7 +32,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1797685200000&endDate=1797771599999&regionId=8336",
-      "checkedAt": "2026-12-17T00:57:46Z",
+      "checkedAt": "2026-12-17T22:52:27Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Mavericks vs. Bulls",
       "broadcastStart": "2026-12-20T01:00:00Z",
@@ -51,7 +51,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1797771600000&endDate=1797857999999&regionId=8336",
-      "checkedAt": "2026-12-17T00:57:46Z",
+      "checkedAt": "2026-12-17T22:52:27Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Hawks vs. Thunder",
       "broadcastStart": "2026-12-21T00:00:00Z",
@@ -70,7 +70,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1797771600000&endDate=1797857999999&regionId=8336",
-      "checkedAt": "2026-12-17T00:57:46Z",
+      "checkedAt": "2026-12-17T22:52:27Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Clippers vs. Pacers",
       "broadcastStart": "2026-12-21T03:00:00Z",
@@ -89,7 +89,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1797858000000&endDate=1797944399999&regionId=8336",
-      "checkedAt": "2026-12-17T00:57:46Z",
+      "checkedAt": "2026-12-17T22:52:27Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Cavaliers vs. Knicks",
       "broadcastStart": "2026-12-22T00:00:00Z",
@@ -108,7 +108,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1797858000000&endDate=1797944399999&regionId=8336",
-      "checkedAt": "2026-12-17T00:57:46Z",
+      "checkedAt": "2026-12-17T22:52:27Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Lakers vs. Pacers",
       "broadcastStart": "2026-12-22T03:00:00Z",
@@ -127,7 +127,7 @@
       ],
       "channel": "ESPN",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1797944400000&endDate=1798030799999&regionId=8336",
-      "checkedAt": "2026-12-17T00:57:46Z",
+      "checkedAt": "2026-12-17T22:52:27Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Thunder vs. Pistons",
       "broadcastStart": "2026-12-23T01:00:00Z",
@@ -146,7 +146,7 @@
       ],
       "channel": "ESPN",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1797944400000&endDate=1798030799999&regionId=8336",
-      "checkedAt": "2026-12-17T00:57:46Z",
+      "checkedAt": "2026-12-17T22:52:27Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Warriors vs. Mavericks",
       "broadcastStart": "2026-12-23T03:30:00Z",
@@ -777,15 +777,15 @@
   },
   "primeAuStats": {
     "eventCards": 26,
-    "matchedFixtures": 0,
+    "matchedFixtures": 11,
     "verifiedAustralianGames": 0,
     "primeIncluded": 0,
     "leaguePass": 0,
-    "unclassified": 0,
+    "unclassified": 11,
     "ambiguousFixtures": 0,
-    "noFixture": 19,
-    "undatedMatches": 0,
-    "providerEvidenceMissing": 0
+    "noFixture": 9,
+    "undatedMatches": 11,
+    "providerEvidenceMissing": 11
   },
   "primeApiStats": {
     "requestedIds": 52,
@@ -796,8 +796,8 @@
     "status": "unavailable (HTTPError: HTTP Error 307: Temporary Redirect)"
   },
   "foxtelStats": {
-    "programsFetched": 287,
-    "liveNbaListings": 12,
+    "programsFetched": 297,
+    "liveNbaListings": 9,
     "matchedListings": 8
   },
   "notes": "ESPN verified through Foxtel AU EPG. Prime Video AU event cards verified only when a matchup uniquely identifies an upcoming fixture and explicit provider branding is present. API enrichment is experimental and never uses account credentials. US/global Prime schedule remains candidates only."
