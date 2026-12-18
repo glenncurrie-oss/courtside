@@ -1,7 +1,7 @@
 {
   "league": "WNBL",
   "season": "2026-27",
-  "updatedAt": "2026-12-17T18:59:32Z",
+  "updatedAt": "2026-12-18T08:12:29Z",
   "source": "https://fixturedownload.azurewebsites.net/feed/json/wnbl-2026",
   "statsSource": "https://schedule.wnbl.com.au/api/calendar/schedule?league=wnbl&limit=500&offset=0&year=2026",
   "games": [
@@ -968,44 +968,6 @@
     }
   ],
   "upcoming": [
-    {
-      "player": "Isobel Borlase",
-      "league": "WNBL",
-      "team": "Bendigo Spirit",
-      "opponent": "Sydney Flames",
-      "home": true,
-      "date": "2026-12-18T08:00:00Z",
-      "status": "Scheduled",
-      "venue": "Gippsland Regional Indoor Sports Stadium",
-      "round": 10,
-      "matchNumber": 5,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
-    {
-      "player": "Jade Melbourne",
-      "league": "WNBL",
-      "team": "Bendigo Spirit",
-      "opponent": "Sydney Flames",
-      "home": true,
-      "date": "2026-12-18T08:00:00Z",
-      "status": "Scheduled",
-      "venue": "Gippsland Regional Indoor Sports Stadium",
-      "round": 10,
-      "matchNumber": 5,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
     {
       "player": "Nyadiew Puoch",
       "league": "WNBL",
