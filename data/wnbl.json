@@ -1,10 +1,41 @@
 {
   "league": "WNBL",
   "season": "2026-27",
-  "updatedAt": "2026-12-19T07:51:53Z",
+  "updatedAt": "2026-12-19T18:23:46Z",
   "source": "https://fixturedownload.azurewebsites.net/feed/json/wnbl-2026",
   "statsSource": "https://schedule.wnbl.com.au/api/calendar/schedule?league=wnbl&limit=500&offset=0&year=2026",
   "games": [
+    {
+      "player": "Nyadiew Puoch",
+      "league": "WNBL",
+      "team": "UC Capitals",
+      "opponent": "Tasmania Jewels",
+      "home": false,
+      "date": "2026-12-19T08:00:00Z",
+      "status": "Final",
+      "venue": "Silverdome",
+      "round": "10",
+      "matchId": "69ff76c6-7351-11f1-8db1-b931eb3681d0",
+      "id": "wnbl:69ff76c6-7351-11f1-8db1-b931eb3681d0:nyadiew-puoch",
+      "homeScore": 84,
+      "awayScore": 88,
+      "teamScore": 88,
+      "opponentScore": 84,
+      "source": "https://schedule.wnbl.com.au/api/calendar/match?match=69ff76c6-7351-11f1-8db1-b931eb3681d0&league=wnbl",
+      "points": 5,
+      "rebounds": 8,
+      "assists": 5,
+      "steals": 0,
+      "blocks": 0,
+      "turnovers": 1,
+      "minutes": "35:28",
+      "fieldGoalsMade": 2,
+      "fieldGoalsAttempted": 15,
+      "threePointsMade": 1,
+      "threePointsAttempted": 6,
+      "freeThrowsMade": 0,
+      "freeThrowsAttempted": 2
+    },
     {
       "player": "Jade Melbourne",
       "league": "WNBL",
@@ -1030,25 +1061,6 @@
     }
   ],
   "upcoming": [
-    {
-      "player": "Nyadiew Puoch",
-      "league": "WNBL",
-      "team": "UC Capitals",
-      "opponent": "Tasmania Jewels",
-      "home": false,
-      "date": "2026-12-19T08:00:00Z",
-      "status": "Scheduled",
-      "venue": "Silverdome",
-      "round": 10,
-      "matchNumber": 7,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
     {
       "player": "Isobel Borlase",
       "league": "WNBL",
