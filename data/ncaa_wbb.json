@@ -1,11 +1,40 @@
 {
   "source": "ESPN NCAA endpoints (unofficial)",
-  "updatedAt": "2026-12-19T11:00:05.350560+00:00",
+  "updatedAt": "2026-12-20T11:09:38.373319+00:00",
   "players": [
     "Monique Bobongie",
     "Dallas Loughridge"
   ],
   "games": [
+    {
+      "id": "401927080",
+      "player": "Monique Bobongie",
+      "league": "NCAA WBB",
+      "date": "2026-12-19T19:00Z",
+      "team": "Michigan State Spartans",
+      "opponent": "Gonzaga Bulldogs",
+      "teamScore": "80",
+      "opponentScore": "68",
+      "home": true,
+      "status": "post",
+      "stats": {
+        "MIN": "32",
+        "PTS": "13",
+        "FG": "5-11",
+        "3PT": "3-8",
+        "FT": "0-0",
+        "REB": "2",
+        "AST": "2",
+        "TO": "5",
+        "STL": "2",
+        "BLK": "1",
+        "OREB": "0",
+        "DREB": "2",
+        "PF": "2"
+      },
+      "athleteId": "5456282",
+      "headshot": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5456282.png"
+    },
     {
       "id": "401913052",
       "player": "Monique Bobongie",
@@ -647,16 +676,6 @@
   ],
   "upcoming": [
     {
-      "id": "401927080",
-      "player": "Monique Bobongie",
-      "league": "NCAA WBB",
-      "date": "2026-12-19T19:00Z",
-      "team": "Michigan State Spartans",
-      "opponent": "Gonzaga Bulldogs",
-      "home": true,
-      "status": "pre"
-    },
-    {
       "id": "401927074",
       "player": "Dallas Loughridge",
       "league": "NCAA WBB",
@@ -813,6 +832,16 @@
       "date": "2027-01-23T22:00Z",
       "team": "Michigan Wolverines",
       "opponent": "Washington Huskies",
+      "home": true,
+      "status": "pre"
+    },
+    {
+      "id": "401922121",
+      "player": "Monique Bobongie",
+      "league": "NCAA WBB",
+      "date": "2027-01-24T19:00Z",
+      "team": "Michigan State Spartans",
+      "opponent": "Indiana Hoosiers",
       "home": true,
       "status": "pre"
     }
