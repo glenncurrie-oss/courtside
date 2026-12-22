@@ -1,7 +1,7 @@
 {
   "league": "WNBL",
   "season": "2026-27",
-  "updatedAt": "2026-12-21T22:03:52Z",
+  "updatedAt": "2026-12-22T08:51:35Z",
   "source": "https://fixturedownload.azurewebsites.net/feed/json/wnbl-2026",
   "statsSource": "https://schedule.wnbl.com.au/api/calendar/schedule?league=wnbl&limit=500&offset=0&year=2026",
   "games": [
@@ -1061,44 +1061,6 @@
     }
   ],
   "upcoming": [
-    {
-      "player": "Isobel Borlase",
-      "league": "WNBL",
-      "team": "Bendigo Spirit",
-      "opponent": "Adelaide Lightning",
-      "home": false,
-      "date": "2026-12-22T08:00:00Z",
-      "status": "Scheduled",
-      "venue": "SA State Basketball Centre",
-      "round": 10,
-      "matchNumber": 10,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
-    {
-      "player": "Jade Melbourne",
-      "league": "WNBL",
-      "team": "Bendigo Spirit",
-      "opponent": "Adelaide Lightning",
-      "home": false,
-      "date": "2026-12-22T08:00:00Z",
-      "status": "Scheduled",
-      "venue": "SA State Basketball Centre",
-      "round": 10,
-      "matchNumber": 10,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
     {
       "player": "Isobel Borlase",
       "league": "WNBL",
