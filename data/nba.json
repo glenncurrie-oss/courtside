@@ -2,7 +2,7 @@
   "source": "ESPN public NBA endpoints (unofficial)",
   "player": "Josh Giddey",
   "team": "Chicago Bulls",
-  "updatedAt": "2026-12-25T23:00:10.565386+00:00",
+  "updatedAt": "2026-12-26T06:03:22.125396+00:00",
   "games": [
     {
       "id": "401910177",
@@ -834,6 +834,17 @@
       "id": "401910302",
       "date": "2027-01-10T01:30Z",
       "opponent": "Golden State Warriors",
+      "home": false,
+      "team": "Chicago Bulls",
+      "league": "NBA",
+      "status": "pre",
+      "teamScore": null,
+      "opponentScore": null
+    },
+    {
+      "id": "401910311",
+      "date": "2027-01-11T00:00Z",
+      "opponent": "Phoenix Suns",
       "home": false,
       "team": "Chicago Bulls",
       "league": "NBA",
