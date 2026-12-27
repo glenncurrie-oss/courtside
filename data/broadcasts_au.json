@@ -1,46 +1,8 @@
 {
   "market": "AU",
   "league": "NBA",
-  "updatedAt": "2026-12-26T22:50:42Z",
+  "updatedAt": "2026-12-27T22:56:47Z",
   "verified": [
-    {
-      "espnEventId": "401910192",
-      "date": "2026-12-27T01:00Z",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Detroit Pistons",
-      "providers": [
-        "ESPN"
-      ],
-      "channel": "ESPN2",
-      "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798290000000&endDate=1798376399999&regionId=8336",
-      "checkedAt": "2026-12-26T22:50:42Z",
-      "programTitle": "Live: NBA Special Edition",
-      "episodeTitle": "Bulls vs. Pistons",
-      "broadcastStart": "2026-12-27T01:00:00Z",
-      "league": "NBA",
-      "market": "AU",
-      "status": "verified",
-      "verificationMethod": "foxtel_epg_team_and_time"
-    },
-    {
-      "espnEventId": "401910194",
-      "date": "2026-12-27T03:30Z",
-      "homeTeam": "LA Clippers",
-      "awayTeam": "Memphis Grizzlies",
-      "providers": [
-        "ESPN"
-      ],
-      "channel": "ESPN2",
-      "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798290000000&endDate=1798376399999&regionId=8336",
-      "checkedAt": "2026-12-26T22:50:42Z",
-      "programTitle": "Live: NBA Special Edition",
-      "episodeTitle": "Clippers vs. Grizzlies",
-      "broadcastStart": "2026-12-27T03:30:00Z",
-      "league": "NBA",
-      "market": "AU",
-      "status": "verified",
-      "verificationMethod": "foxtel_epg_team_and_time"
-    },
     {
       "espnEventId": "401910204",
       "date": "2026-12-28T01:30Z",
@@ -51,7 +13,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798376400000&endDate=1798462799999&regionId=8336",
-      "checkedAt": "2026-12-26T22:50:42Z",
+      "checkedAt": "2026-12-27T22:56:47Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Warriors vs. Timberwolves",
       "broadcastStart": "2026-12-28T01:30:00Z",
@@ -70,7 +32,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798462800000&endDate=1798549199999&regionId=8336",
-      "checkedAt": "2026-12-26T22:50:42Z",
+      "checkedAt": "2026-12-27T22:56:47Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Celtics vs. Cavaliers",
       "broadcastStart": "2026-12-29T01:00:00Z",
@@ -89,7 +51,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798462800000&endDate=1798549199999&regionId=8336",
-      "checkedAt": "2026-12-26T22:50:42Z",
+      "checkedAt": "2026-12-27T22:56:47Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Nuggets vs. Timberwolves",
       "broadcastStart": "2026-12-29T03:30:00Z",
@@ -108,7 +70,7 @@
       ],
       "channel": "ESPN",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1798549200000&endDate=1798635599999&regionId=8336",
-      "checkedAt": "2026-12-26T22:50:42Z",
+      "checkedAt": "2026-12-27T22:56:47Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Mavericks vs. Heat",
       "broadcastStart": "2026-12-30T01:00:00Z",
@@ -127,7 +89,7 @@
       ],
       "channel": "ESPN",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1798549200000&endDate=1798635599999&regionId=8336",
-      "checkedAt": "2026-12-26T22:50:42Z",
+      "checkedAt": "2026-12-27T22:56:47Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Lakers vs. Rockets",
       "broadcastStart": "2026-12-30T03:30:00Z",
@@ -146,7 +108,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798635600000&endDate=1798721999999&regionId=8336",
-      "checkedAt": "2026-12-26T22:50:42Z",
+      "checkedAt": "2026-12-27T22:56:47Z",
       "programTitle": "Live: NBA Wednesday: Bulls vs. Celtics",
       "episodeTitle": "Bulls vs. Celtics",
       "broadcastStart": "2026-12-31T01:00:00Z",
@@ -165,7 +127,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798722000000&endDate=1798808399999&regionId=8336",
-      "checkedAt": "2026-12-26T22:50:42Z",
+      "checkedAt": "2026-12-27T22:56:47Z",
       "programTitle": "Live: NBA Thursday: Suns vs. Knicks",
       "episodeTitle": "Suns vs. Knicks",
       "broadcastStart": "2027-01-01T02:00:00Z",
@@ -184,7 +146,7 @@
       ],
       "channel": "ESPN2",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798808400000&endDate=1798894799999&regionId=8336",
-      "checkedAt": "2026-12-26T22:50:42Z",
+      "checkedAt": "2026-12-27T22:56:47Z",
       "programTitle": "Live: NBA: Bucks vs. 76ers",
       "episodeTitle": "Bucks vs. 76ers",
       "broadcastStart": "2027-01-02T01:00:00Z",
@@ -203,7 +165,7 @@
       ],
       "channel": "ESPN",
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1798894800000&endDate=1798981199999&regionId=8336",
-      "checkedAt": "2026-12-26T22:50:42Z",
+      "checkedAt": "2026-12-27T22:56:47Z",
       "programTitle": "Live: NBA Special Edition",
       "episodeTitle": "Bulls vs. Lakers",
       "broadcastStart": "2027-01-03T01:00:00Z",
@@ -211,104 +173,28 @@
       "market": "AU",
       "status": "verified",
       "verificationMethod": "foxtel_epg_team_and_time"
+    },
+    {
+      "espnEventId": "401910258",
+      "date": "2027-01-04T01:00Z",
+      "homeTeam": "Oklahoma City Thunder",
+      "awayTeam": "Sacramento Kings",
+      "providers": [
+        "ESPN"
+      ],
+      "channel": "ESPN2",
+      "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798981200000&endDate=1799067599999&regionId=8336",
+      "checkedAt": "2026-12-27T22:56:47Z",
+      "programTitle": "Live: NBA Special Edition",
+      "episodeTitle": "Thunder vs. Kings",
+      "broadcastStart": "2027-01-04T01:00:00Z",
+      "league": "NBA",
+      "market": "AU",
+      "status": "verified",
+      "verificationMethod": "foxtel_epg_team_and_time"
     }
   ],
   "candidates": [
-    {
-      "espnEventId": "401910187",
-      "date": "2026-12-26T18:00Z",
-      "homeTeam": "Washington Wizards",
-      "awayTeam": "Portland Trail Blazers",
-      "usBroadcastHints": [
-        "BlazerVision",
-        "KUNP 16",
-        "MNMT",
-        "NBA League Pass"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910188",
-      "date": "2026-12-26T20:30Z",
-      "homeTeam": "Atlanta Hawks",
-      "awayTeam": "Charlotte Hornets",
-      "usBroadcastHints": [
-        "NBA League Pass"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910189",
-      "date": "2026-12-26T22:00Z",
-      "homeTeam": "Utah Jazz",
-      "awayTeam": "Indiana Pacers",
-      "usBroadcastHints": [
-        "DAZN IND",
-        "Jazz+",
-        "KJZZ-TV",
-        "NBA League Pass"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910190",
-      "date": "2026-12-26T23:00Z",
-      "homeTeam": "Brooklyn Nets",
-      "awayTeam": "New Orleans Pelicans",
-      "usBroadcastHints": [
-        "DAZN (YES)",
-        "GCSEN",
-        "NBA League Pass",
-        "Pelicans.com"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910191",
-      "date": "2026-12-27T00:00Z",
-      "homeTeam": "Orlando Magic",
-      "awayTeam": "Toronto Raptors",
-      "usBroadcastHints": [
-        "NBA League Pass"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910192",
-      "date": "2026-12-27T01:00Z",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Detroit Pistons",
-      "usBroadcastHints": [
-        "NBA League Pass"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910193",
-      "date": "2026-12-27T01:00Z",
-      "homeTeam": "Dallas Mavericks",
-      "awayTeam": "Phoenix Suns",
-      "usBroadcastHints": [
-        "Arizona's Family CBS5",
-        "KFAA-TV",
-        "MavsTV",
-        "NBA TV",
-        "Suns Live"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910194",
-      "date": "2026-12-27T03:30Z",
-      "homeTeam": "LA Clippers",
-      "awayTeam": "Memphis Grizzlies",
-      "usBroadcastHints": [
-        "ClipperVision",
-        "DAZN MEM",
-        "NBA League Pass"
-      ],
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
     {
       "espnEventId": "401910195",
       "date": "2026-12-27T20:30Z",
@@ -795,7 +681,8 @@
       "homeTeam": "Toronto Raptors",
       "awayTeam": "LA Clippers",
       "usBroadcastHints": [
-        "ClipperVision"
+        "ClipperVision",
+        "NBA League Pass"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
     },
@@ -806,7 +693,8 @@
       "awayTeam": "Philadelphia 76ers",
       "usBroadcastHints": [
         "Bucks App",
-        "MyMi"
+        "MyMi",
+        "NBA League Pass"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
     },
@@ -817,7 +705,8 @@
       "awayTeam": "Dallas Mavericks",
       "usBroadcastHints": [
         "KFAA-TV",
-        "MavsTV"
+        "MavsTV",
+        "NBA League Pass"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
     },
@@ -828,7 +717,8 @@
       "awayTeam": "Boston Celtics",
       "usBroadcastHints": [
         "Jazz+",
-        "KJZZ-TV"
+        "KJZZ-TV",
+        "NBA League Pass"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
     },
@@ -837,7 +727,9 @@
       "date": "2027-01-02T18:00Z",
       "homeTeam": "Charlotte Hornets",
       "awayTeam": "Cleveland Cavaliers",
-      "usBroadcastHints": [],
+      "usBroadcastHints": [
+        "NBA League Pass"
+      ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
     },
     {
@@ -857,7 +749,8 @@
       "awayTeam": "Minnesota Timberwolves",
       "usBroadcastHints": [
         "DAZN IND",
-        "DAZN MIN"
+        "DAZN MIN",
+        "NBA League Pass"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
     },
@@ -868,6 +761,7 @@
       "awayTeam": "Miami Heat",
       "usBroadcastHints": [
         "GCSEN",
+        "NBA League Pass",
         "Pelicans.com"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
@@ -890,6 +784,7 @@
       "homeTeam": "Chicago Bulls",
       "awayTeam": "Los Angeles Lakers",
       "usBroadcastHints": [
+        "NBA League Pass",
         "Spectrum Sports Net",
         "Spectrum Sports Net +"
       ],
@@ -904,6 +799,7 @@
         "Jazz+",
         "KJZZ-TV",
         "KSBI",
+        "NBA League Pass",
         "Thunder App"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
@@ -914,7 +810,8 @@
       "homeTeam": "Golden State Warriors",
       "awayTeam": "Brooklyn Nets",
       "usBroadcastHints": [
-        "DAZN (YES)"
+        "DAZN (YES)",
+        "NBA League Pass"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
     },
@@ -925,6 +822,7 @@
       "awayTeam": "Sacramento Kings",
       "usBroadcastHints": [
         "Arizona's Family 3TV",
+        "NBA League Pass",
         "Suns Live"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
@@ -938,6 +836,98 @@
         "BlazerVision",
         "KUNP 16",
         "NBA TV"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910251",
+      "date": "2027-01-03T22:00Z",
+      "homeTeam": "Denver Nuggets",
+      "awayTeam": "Detroit Pistons",
+      "usBroadcastHints": [
+        "NBA League Pass"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910252",
+      "date": "2027-01-03T22:30Z",
+      "homeTeam": "Milwaukee Bucks",
+      "awayTeam": "Charlotte Hornets",
+      "usBroadcastHints": [
+        "Bucks App",
+        "MyMi",
+        "NBA League Pass"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910253",
+      "date": "2027-01-03T23:00Z",
+      "homeTeam": "Orlando Magic",
+      "awayTeam": "Memphis Grizzlies",
+      "usBroadcastHints": [
+        "DAZN MEM",
+        "NBA League Pass"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910254",
+      "date": "2027-01-04T00:00Z",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "Los Angeles Lakers",
+      "usBroadcastHints": [
+        "NBA League Pass",
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910255",
+      "date": "2027-01-04T00:00Z",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "LA Clippers",
+      "usBroadcastHints": [
+        "ClipperVision",
+        "MNMT",
+        "NBA League Pass"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910256",
+      "date": "2027-01-04T00:00Z",
+      "homeTeam": "Houston Rockets",
+      "awayTeam": "Cleveland Cavaliers",
+      "usBroadcastHints": [
+        "DAZN CLE",
+        "NBA League Pass"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910257",
+      "date": "2027-01-04T00:00Z",
+      "homeTeam": "Minnesota Timberwolves",
+      "awayTeam": "San Antonio Spurs",
+      "usBroadcastHints": [
+        "DAZN MIN",
+        "DAZN SAS",
+        "NBA TV"
+      ],
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910258",
+      "date": "2027-01-04T01:00Z",
+      "homeTeam": "Oklahoma City Thunder",
+      "awayTeam": "Sacramento Kings",
+      "usBroadcastHints": [
+        "KSBI",
+        "NBA League Pass",
+        "Thunder App"
       ],
       "note": "US-oriented source; NOT Australian broadcast confirmation"
     }
@@ -964,15 +954,15 @@
   },
   "primeAuStats": {
     "eventCards": 26,
-    "matchedFixtures": 14,
+    "matchedFixtures": 12,
     "verifiedAustralianGames": 0,
     "primeIncluded": 0,
     "leaguePass": 0,
-    "unclassified": 14,
+    "unclassified": 12,
     "ambiguousFixtures": 0,
-    "noFixture": 12,
-    "undatedMatches": 14,
-    "providerEvidenceMissing": 14
+    "noFixture": 13,
+    "undatedMatches": 12,
+    "providerEvidenceMissing": 12
   },
   "primeApiStats": {
     "requestedIds": 52,
@@ -983,9 +973,9 @@
     "status": "unavailable (HTTPError: HTTP Error 307: Temporary Redirect)"
   },
   "foxtelStats": {
-    "programsFetched": 300,
-    "liveNbaListings": 11,
-    "matchedListings": 11
+    "programsFetched": 302,
+    "liveNbaListings": 10,
+    "matchedListings": 10
   },
   "notes": "ESPN verified through Foxtel AU EPG. Prime Video AU event cards verified only when a matchup uniquely identifies an upcoming fixture and explicit provider branding is present. API enrichment is experimental and never uses account credentials. US/global Prime schedule remains candidates only."
 }
