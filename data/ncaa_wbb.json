@@ -1,11 +1,69 @@
 {
   "source": "ESPN NCAA endpoints (unofficial)",
-  "updatedAt": "2026-12-29T13:58:49.786393+00:00",
+  "updatedAt": "2026-12-30T13:10:59.630530+00:00",
   "players": [
     "Monique Bobongie",
     "Dallas Loughridge"
   ],
   "games": [
+    {
+      "id": "401921857",
+      "player": "Monique Bobongie",
+      "league": "NCAA WBB",
+      "date": "2026-12-29T23:00Z",
+      "team": "Michigan State Spartans",
+      "opponent": "Michigan Wolverines",
+      "teamScore": "78",
+      "opponentScore": "89",
+      "home": false,
+      "status": "post",
+      "stats": {
+        "MIN": "23",
+        "PTS": "10",
+        "FG": "4-9",
+        "3PT": "2-6",
+        "FT": "0-0",
+        "REB": "5",
+        "AST": "0",
+        "TO": "4",
+        "STL": "1",
+        "BLK": "0",
+        "OREB": "2",
+        "DREB": "3",
+        "PF": "4"
+      },
+      "athleteId": "5456282",
+      "headshot": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5456282.png"
+    },
+    {
+      "id": "401921857",
+      "player": "Dallas Loughridge",
+      "league": "NCAA WBB",
+      "date": "2026-12-29T23:00Z",
+      "team": "Michigan Wolverines",
+      "opponent": "Michigan State Spartans",
+      "teamScore": "89",
+      "opponentScore": "78",
+      "home": true,
+      "status": "post",
+      "stats": {
+        "MIN": "37",
+        "PTS": "6",
+        "FG": "3-7",
+        "3PT": "0-3",
+        "FT": "0-1",
+        "REB": "2",
+        "AST": "3",
+        "TO": "2",
+        "STL": "1",
+        "BLK": "0",
+        "OREB": "0",
+        "DREB": "2",
+        "PF": "3"
+      },
+      "athleteId": "5455230",
+      "headshot": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5455230.png"
+    },
     {
       "id": "401927080",
       "player": "Monique Bobongie",
@@ -675,26 +733,6 @@
     }
   ],
   "upcoming": [
-    {
-      "id": "401921857",
-      "player": "Monique Bobongie",
-      "league": "NCAA WBB",
-      "date": "2026-12-29T23:00Z",
-      "team": "Michigan State Spartans",
-      "opponent": "Michigan Wolverines",
-      "home": false,
-      "status": "pre"
-    },
-    {
-      "id": "401921857",
-      "player": "Dallas Loughridge",
-      "league": "NCAA WBB",
-      "date": "2026-12-29T23:00Z",
-      "team": "Michigan Wolverines",
-      "opponent": "Michigan State Spartans",
-      "home": true,
-      "status": "pre"
-    },
     {
       "id": "401922067",
       "player": "Dallas Loughridge",
