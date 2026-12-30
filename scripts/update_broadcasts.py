@@ -28,8 +28,11 @@ ALLOWED = {'Prime Video', 'ESPN', 'Disney+', 'Foxtel', 'Foxtel Now', 'Kayo Sport
 SYDNEY = ZoneInfo('Australia/Sydney')
 EASTERN = ZoneInfo('America/New_York')
 PRIME_URL = 'https://www.nba.com/news/every-nba-game-on-prime-video-in-2026-27'
-PRIME_AU_URL = 'https://www.primevideo.com/region/fe/tournament/amzn1.dv.icid.cf75b42a-68cd-4a1c-993a-a0b3f0575c5f'
-PRIME_ENRICH_URL = 'https://www.primevideo.com/region/fe/api/enrichItemMetadata'
+SMW_URL = 'https://www.sportsmediawatch.com/tv-schedules/nba-tv-schedule/'
+PRIME_RIGHTS = 'https://www.aboutamazon.com.au/news/entertainment/prime-video-reaches-a-landmark-11-year-streaming-deal-with-the-nba-and-the-wnba'
+LEAGUE_PASS = 'https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide'
+DISNEY_AU = 'https://www.disneyplus.com/en-au/explore/articles/where-to-watch-nba'
+LABELS = ['NBA League Pass', 'ESPN/Disney+', 'Prime Video']
 
 TEAM_ALIASES = {
     'Atlanta Hawks': ['atlanta', 'hawks'], 'Boston Celtics': ['boston', 'celtics'],
@@ -38,8 +41,8 @@ TEAM_ALIASES = {
     'Dallas Mavericks': ['dallas', 'mavericks', 'mavs'], 'Denver Nuggets': ['denver', 'nuggets'],
     'Detroit Pistons': ['detroit', 'pistons'], 'Golden State Warriors': ['golden state', 'warriors'],
     'Houston Rockets': ['houston', 'rockets'], 'Indiana Pacers': ['indiana', 'pacers'],
-    'LA Clippers': ['la clippers', 'los angeles clippers', 'clippers'],
-    'Los Angeles Lakers': ['los angeles lakers', 'la lakers', 'lakers'],
+    'LA Clippers': ['la clippers', 'los angeles clippers', 'clippers', 'los angeles', 'la'],
+    'Los Angeles Lakers': ['los angeles lakers', 'la lakers', 'lakers', 'los angeles'],
     'Memphis Grizzlies': ['memphis', 'grizzlies'], 'Miami Heat': ['miami', 'heat'],
     'Milwaukee Bucks': ['milwaukee', 'bucks'], 'Minnesota Timberwolves': ['minnesota', 'timberwolves', 'wolves'],
     'New Orleans Pelicans': ['new orleans', 'pelicans'], 'New York Knicks': ['new york', 'knicks'],
@@ -71,7 +74,8 @@ def get_day(day):
 
 def parse_date(value):
     try:
-        return datetime.fromisoformat(str(value).replace('Z', '+00:00')).astimezone(timezone.utc)
+        parsed = datetime.fromisoformat(str(value).replace('Z', '+00:00'))
+        return parsed.astimezone(timezone.utc) if parsed.tzinfo else None
     except (ValueError, TypeError):
         return None
 
@@ -83,7 +87,7 @@ def normalise(value):
 def team_mentioned(text, team):
     aliases = TEAM_ALIASES.get(team, [team])
     cleaned = f' {normalise(text)} '
-    return any(f' {normalise(alias)} ' in cleaned for alias in aliases)
+    return bool(team) and any(f' {normalise(alias)} ' in cleaned for alias in aliases if alias not in ('la', 'los angeles'))
 
 
 def is_live_nba_game(event):
@@ -131,6 +135,9 @@ def candidate_from_event(event):
         'homeTeam': home.get('team', {}).get('displayName', ''),
         'awayTeam': away.get('team', {}).get('displayName', ''),
         'usBroadcastHints': sorted(set(us)),
+        'seasonType': (event.get('season') or {}).get('type'),
+        'state': (comp.get('status') or event.get('status') or {}).get('type', {}).get('state'),
+        'statusName': (comp.get('status') or event.get('status') or {}).get('type', {}).get('name'),
         'note': 'US-oriented source; NOT Australian broadcast confirmation',
     }
 
@@ -185,13 +192,21 @@ class ListItems(HTMLParser):
             self.current.append(data)
 
 
-def fetch_prime_listings():
-    req = urllib.request.Request(PRIME_URL, headers={
+def fetch_html(url):
+    req = urllib.request.Request(url, headers={
         'User-Agent': 'Mozilla/5.0 (compatible; Courtside/1.2)',
         'Accept': 'text/html',
     })
     with urllib.request.urlopen(req, timeout=20) as response:
         document = response.read().decode('utf-8', errors='replace')
+    return document
+
+
+def fetch_prime_listings():
+    return parse_prime_listings(fetch_html(PRIME_URL))
+
+
+def parse_prime_listings(document):
     parser = ListItems()
     parser.feed(document)
     # Official schedule uses US Eastern dates and times; convert using DST-aware zone.
@@ -215,314 +230,257 @@ def fetch_prime_listings():
     return listings
 
 
-def prime_matches(listings, candidates):
-    """Conservative exact game matching; source is US/global, not AU verification."""
-    found = {}
-    for listing in listings:
-        matchup = listing['matchup']
-        parts = re.split(r'\s+(?:vs\.?|at|@)\s+', matchup, maxsplit=1, flags=re.I)
-        if len(parts) != 2:
-            continue
-        matching = []
-        for candidate in candidates:
-            start = parse_date(candidate.get('date'))
-            if not start or abs((start - listing['startUtc']).total_seconds()) > 90 * 60:
-                continue
-            home, away = candidate.get('homeTeam', ''), candidate.get('awayTeam', '')
-            if ((team_mentioned(parts[0], home) and team_mentioned(parts[1], away)) or
-                (team_mentioned(parts[1], home) and team_mentioned(parts[0], away))):
-                matching.append(candidate)
-        if len(matching) == 1:
-            candidate = matching[0]
-            found[candidate['espnEventId']] = {
-                'espnEventId': candidate['espnEventId'], 'date': candidate['date'],
-                'homeTeam': candidate['homeTeam'], 'awayTeam': candidate['awayTeam'],
-                'provider': 'Prime Video', 'sourceUrl': PRIME_URL,
-                'sourceMarket': 'US/global', 'market': 'AU', 'status': 'candidate',
-                'note': 'Official Prime Video schedule match; Australian availability NOT independently verified',
-            }
-    return list(found.values())
-
-
-
-class PrimeAUCards(HTMLParser):
-    """Read server-rendered Amazon event cards; ignore unrelated team and promo cards."""
+class SMWTable(HTMLParser):
+    """Read schedule-table rows, machine UTC timestamps and first national network.
+    Ignore navigation, promo cards, local/Canadian networks and affiliate links.
+    """
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.cards = []
-        self.depth = 0
-        self.card = None
+        self.table = False
+        self.row = None
+        self.capture = None
+        self.parts = []
+        self.rows = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        if self.card is None and tag == 'article' and attrs.get('data-card-entity-type') == 'EVENT':
-            self.card = {'title': html.unescape(attrs.get('data-card-title', '')),
-                         'entitlement': attrs.get('data-card-entitlement', ''),
-                         'text': [], 'evidence': [], 'hrefs': [], 'amazonIds': []}
-            self.depth = 1
-        elif self.card is not None:
-            self.depth += 1 if tag == 'article' else 0
-        if self.card is not None:
-            for key in ('alt', 'aria-label', 'title', 'src', 'srcset'):
-                if attrs.get(key):
-                    self.card['evidence'].append(attrs[key])
-            if tag == 'a' and attrs.get('href'):
-                self.card['hrefs'].append(attrs['href'])
-            # Only collect IDs that occur INSIDE this specific card. Never
-            # associate IDs based on their order elsewhere in the page.
-            for value in attrs.values():
-                if isinstance(value, str):
-                    self.card['amazonIds'].extend(re.findall(
-                        r'amzn1\.dv\.gti\.[0-9a-f-]{36}', value, re.I))
-
-    def handle_endtag(self, tag):
-        if self.card is not None and tag == 'article':
-            self.depth -= 1
-            if self.depth == 0:
-                self.card['text'] = ' '.join(' '.join(self.card['text']).split())
-                self.card['evidence'] = ' '.join(self.card['evidence']).lower()
-                self.cards.append(self.card)
-                self.card = None
+        css = set(attrs.get('class', '').split())
+        if tag == 'table':
+            self.table = 'schedule-table' in css
+        if not self.table:
+            return
+        if tag == 'tr':
+            self.row = {'teams': [], 'network': '', 'startUtc': None}
+        if self.row is None or tag != 'span':
+            return
+        if 'local-time' in css:
+            self.row['startUtc'] = parse_date(attrs.get('data-timestamp'))
+        elif 'team-text' in css:
+            self.capture, self.parts = 'team', []
+        elif 'networkfcolor' in css and not self.row['network']:
+            self.capture, self.parts = 'network', []
 
     def handle_data(self, data):
-        if self.card is not None:
-            self.card['text'].append(data)
+        if self.capture:
+            self.parts.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == 'span' and self.capture and self.row is not None:
+            value = ' '.join(' '.join(self.parts).split())
+            if self.capture == 'team':
+                self.row['teams'].append(value)
+            else:
+                self.row['network'] = value
+            self.capture = None
+        if tag == 'tr' and self.row is not None:
+            if self.row['startUtc'] and len(self.row['teams']) == 2 and self.row['network']:
+                self.rows.append(self.row)
+            self.row = None
+            self.capture = None
+        if tag == 'table':
+            self.table = False
 
 
-def fetch_prime_au_cards():
-    req = urllib.request.Request(PRIME_AU_URL, headers={
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36',
-        'Accept': 'text/html,application/xhtml+xml',
-        'Accept-Language': 'en-AU,en;q=0.9',
-    })
-    with urllib.request.urlopen(req, timeout=25) as response:
-        document = response.read().decode('utf-8', errors='replace')
-    parser = PrimeAUCards()
+def parse_smw(document):
+    parser = SMWTable()
     parser.feed(document)
-    if not parser.cards:
-        raise ValueError('No event cards in Amazon AU HTML (possibly geo-blocked or page changed)')
-    return parser.cards
+    if not parser.rows:
+        raise ValueError('No dated Sports Media Watch schedule-table rows parsed')
+    return parser.rows
 
 
-def prime_au_enrich(cards):
-    """Best-effort, unauthenticated Amazon enrichment probe.
-
-    This is an undocumented endpoint. Never send cookies, browser tokens,
-    copied impressionData or credentials. Only use provider data when its
-    response key directly matches an ID attached to the SAME event card.
-    """
-    stats = {'requestedIds': 0, 'returnedIds': 0, 'mappedCards': 0,
-             'primeLabels': 0, 'leaguePassLabels': 0, 'status': 'not attempted'}
-    # Prefer Amazon's global title IDs; some cards expose only detail IDs.
-    card_ids = {}
-    for i, card in enumerate(cards):
-        ids = set(card.get('amazonIds') or [])
-        for href in card.get('hrefs', []):
-            m = re.search(r'/detail/([A-Z0-9]{20,40})', href, re.I)
-            if m:
-                ids.add(m.group(1))
-        if ids:
-            card_ids[i] = ids
-    all_ids = sorted(set().union(*card_ids.values())) if card_ids else []
-    if not all_ids:
-        stats['status'] = 'no card IDs'
-        return stats
-    stats['requestedIds'] = len(all_ids)
-    payload = urllib.parse.urlencode({
-        'metadataToEnrich': json.dumps({
-            'placement': 'HOVER', 'playback': True, 'preroll': True,
-            'trailer': True, 'watchlist': False,
-        }, separators=(',', ':')),
-        'titleIDsToEnrich': json.dumps(all_ids),
-        'journeyIngressContext': '',
-        'currentUrl': PRIME_AU_URL,
-    }).encode('utf-8')
-    request = urllib.request.Request(PRIME_ENRICH_URL, data=payload, headers={
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36',
-        'Accept': 'application/json',
-        'Accept-Language': 'en-AU,en;q=0.9',
-        'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
-        'Origin': 'https://www.primevideo.com',
-        'Referer': PRIME_AU_URL,
-        'X-Requested-With': 'XMLHttpRequest',
-    }, method='POST')
-    try:
-        with urllib.request.urlopen(request, timeout=20) as response:
-            response_json = json.load(response)
-        enrichments = response_json.get('enrichments', {})
-        if not isinstance(enrichments, dict):
-            raise ValueError('missing enrichments object')
-        stats['returnedIds'] = len(enrichments)
-        for i, ids in card_ids.items():
-            matching = [enrichments[k] for k in ids if isinstance(enrichments.get(k), dict)]
-            if not matching:
-                continue
-            labels = set()
-            for record in matching:
-                cues = record.get('entitlementCues') or {}
-                logo = (cues.get('providerLogo') or {}).get('message', '')
-                if normalise(logo) == 'nba league pass':
-                    labels.add('NBA League Pass')
-                elif normalise(logo) == 'prime video' and (
-                    (cues.get('focusMessage') or {}).get('message', '').lower() == 'included with prime'
-                    or cues.get('entitlementType') == 'Entitled'
-                ):
-                    labels.add('Prime Video')
-            if len(labels) == 1:
-                cards[i]['apiProvider'] = next(iter(labels))
-                stats['mappedCards'] += 1
-                if cards[i]['apiProvider'] == 'Prime Video':
-                    stats['primeLabels'] += 1
-                else:
-                    stats['leaguePassLabels'] += 1
-        stats['status'] = 'ok'
-    except Exception as exc:
-        # Expected possibility: Amazon may require signed impressionData.
-        # Never fail the working Foxtel collector because of this probe.
-        stats['status'] = f'unavailable ({type(exc).__name__}: {str(exc)[:100]})'
-    return stats
+def canonical_team(value):
+    name = normalise(value)
+    # Full names only for SMW/scoreboard identities.
+    if name == 'los angeles clippers':
+        name = 'la clippers'
+    return name
 
 
-def prime_au_provider(card):
-    """Require provider-specific evidence; account entitlement by itself is NOT proof."""
-    if card.get('apiProvider') in ('Prime Video', 'NBA League Pass'):
-        return card['apiProvider']
-    evidence = card['evidence']
-    entitlement = card['entitlement'].lower()
-    if 'nba league pass' in evidence or 'nba-league-pass' in evidence:
-        return 'NBA League Pass'
-    # Amazon Prime branding is commonly an image; do not infer Prime solely from Entitled.
-    if entitlement == 'entitled' and re.search(r'prime.video|prime[_/-]logo|/prime/logos|included with prime', evidence):
-        return 'Prime Video'
-    return None
+def side_matches(text, team):
+    canonical = canonical_team(team)
+    aliases = TEAM_ALIASES.get(next((k for k in TEAM_ALIASES if canonical_team(k) == canonical), team), [])
+    return bool(canonical) and normalise(text) in {normalise(x) for x in [team, *aliases]}
 
 
-def prime_au_matches(cards, candidates, now):
-    """Match unique NBA opponents within the upcoming window, without card dates.
-
-    Amazon's server-rendered EVENT cards often omit dates entirely. An undated
-    matchup is safe to associate only when exactly one fixture has those teams
-    within the candidate window. Provider verification still requires explicit
-    provider branding; an account's Entitled flag is insufficient.
-    """
+def match_listing(sides, start, candidates, exact=False):
+    """Both sides separately, same Eastern game date, <=30 minutes, unique ID."""
+    if len(sides) != 2 or not start:
+        return None
     matches = {}
-    stats = {'eventCards': len(cards), 'matchedFixtures': 0, 'verifiedAustralianGames': 0,
-             'primeIncluded': 0, 'leaguePass': 0, 'unclassified': 0,
-             'ambiguousFixtures': 0, 'noFixture': 0, 'undatedMatches': 0,
-             'providerEvidenceMissing': 0}
-    for card in cards:
-        title = card['title']
-        sides = re.split(r'\s+(?:vs\.?|v\.?|at|@)\s+', title, maxsplit=1, flags=re.I)
-        if len(sides) != 2:
+    for c in candidates:
+        dt = parse_date(c.get('date'))
+        if not dt or not c.get('espnEventId') or abs((dt - start).total_seconds()) > 1800:
             continue
-        matching = []
-        for candidate in candidates:
-            start = parse_date(candidate.get('date'))
-            if not start:
-                continue
-            home, away = candidate.get('homeTeam', ''), candidate.get('awayTeam', '')
-            if ((team_mentioned(sides[0], home) and team_mentioned(sides[1], away)) or
-                (team_mentioned(sides[1], home) and team_mentioned(sides[0], away))):
-                matching.append(candidate)
-        # Don't assume which of two rematches the undated Amazon card means.
-        unique = {c['espnEventId']: c for c in matching if c.get('espnEventId')}
-        if not unique:
-            stats['noFixture'] += 1
+        if dt.astimezone(EASTERN).date() != start.astimezone(EASTERN).date():
             continue
-        if len(unique) != 1:
-            stats['ambiguousFixtures'] += 1
+        home, away = c.get('homeTeam', ''), c.get('awayTeam', '')
+        if not home or not away:
             continue
-        stats['matchedFixtures'] += 1
-        stats['undatedMatches'] += 1
-        provider = prime_au_provider(card)
-        if not provider:
-            stats['unclassified'] += 1
-            stats['providerEvidenceMissing'] += 1
-            continue
-        candidate = next(iter(unique.values()))
-        event_id = candidate['espnEventId']
-        url = PRIME_AU_URL
-        for href in card['hrefs']:
-            if '/detail/' in href:
-                url = urllib.parse.urljoin('https://www.primevideo.com', href)
-                break
-        entry = {
-            'espnEventId': event_id, 'date': candidate['date'],
-            'homeTeam': candidate['homeTeam'], 'awayTeam': candidate['awayTeam'],
-            'providers': [provider], 'sourceUrl': url,
-            'checkedAt': now.isoformat(timespec='seconds').replace('+00:00', 'Z'),
-            'league': 'NBA', 'market': 'AU', 'status': 'verified',
-            'verificationMethod': 'prime_au_html_unique_matchup_provider_badge',
-            'primeEntitlement': card['entitlement'],
-        }
-        if event_id in matches:
-            if matches[event_id] is None or matches[event_id]['providers'] != [provider]:
-                matches[event_id] = None
+        if exact:
+            ok = sorted(map(canonical_team, sides)) == sorted(map(canonical_team, [home, away]))
         else:
-            matches[event_id] = entry
-    matches = {key: value for key, value in matches.items() if value is not None}
-    stats['verifiedAustralianGames'] = len(matches)
-    stats['primeIncluded'] = sum('Prime Video' in v['providers'] for v in matches.values())
-    stats['leaguePass'] = sum('NBA League Pass' in v['providers'] for v in matches.values())
-    return list(matches.values()), stats
+            ok = ((side_matches(sides[0], home) and side_matches(sides[1], away)) or
+                  (side_matches(sides[1], home) and side_matches(sides[0], away)))
+        if ok:
+            matches[c['espnEventId']] = c
+    return next(iter(matches.values())) if len(matches) == 1 else None
+
+
+def smw_matches(rows, candidates):
+    result = {}
+    for row in rows:
+        c = match_listing(row['teams'], row['startUtc'], candidates, exact=True)
+        if c:
+            result.setdefault(c['espnEventId'], set()).add(row['network'])
+    return result
+
+
+def prime_matches(listings, candidates, smw):
+    """Official season schedule + Australian global rights; SMW corroborates
+    or vetoes conflicting listings. No Amazon account data or US ESPN inference.
+    """
+    found = {}
+    for listing in listings:
+        sides = re.split(r'\s+(?:vs\.?|at|@)\s+', listing['matchup'], maxsplit=1, flags=re.I)
+        c = match_listing(sides, listing['startUtc'], candidates)
+        if not c:
+            continue
+        # Only named regular-season games in the published 2026-27 package.
+        if c.get('seasonType') not in (2, '2'):
+            continue
+        event_id = c['espnEventId']
+        channels = smw.get(event_id, set())
+        prime = any(normalise(v) in ('prime video', 'amazon prime video') for v in channels)
+        conflict = any(normalise(v) not in ('prime video', 'amazon prime video') for v in channels)
+        # LA/Los Angeles can identify either LA franchise; require SMW corroboration.
+        ambiguous = any(normalise(x) in ('la', 'los angeles') for x in sides)
+        if conflict or (ambiguous and not prime):
+            continue
+        found[event_id] = {
+            **{k: c[k] for k in ('espnEventId', 'date', 'homeTeam', 'awayTeam')},
+            'provider': 'Prime Video', 'sourceUrl': PRIME_URL,
+            'rightsSourceUrl': PRIME_RIGHTS, 'market': 'AU',
+            'status': 'verified', 'smwCorroborated': prime,
+            'verificationMethod': 'official_prime_schedule_global_rights' + ('_smw' if prime else ''),
+            'smwSourceUrl': SMW_URL if prime else None,
+            'note': 'Standard Prime package, not a League Pass add-on; subject to schedule changes.',
+        }
+    return list(found.values())
+
+
+def manual_providers(providers):
+    # Preserve existing manual input file (legacy provider names accepted),
+    # but only expose the three requested provider categories.
+    labels = set()
+    for p in providers:
+        if p in ('ESPN', 'ESPN2', 'Disney+', 'ESPN/Disney+'):
+            labels.add('ESPN/Disney+')
+        elif p in ('Prime Video', 'NBA League Pass'):
+            labels.add(p)
+    return [p for p in LABELS if p in labels]
+
+
+def stamp(now):
+    return now.isoformat(timespec='seconds').replace('+00:00', 'Z')
+
+
+def make_entry(c, provider, url, now, method, **extra):
+    return {**{k: c[k] for k in ('espnEventId', 'date', 'homeTeam', 'awayTeam')},
+            'providers': [provider], 'sourceUrl': url, 'checkedAt': stamp(now),
+            'league': 'NBA', 'market': 'AU', 'status': 'verified',
+            'verificationMethod': method, **extra}
+
+
+def combine_entries(entries):
+    # Merge by actual event ID; manual team/date-only records are matched first
+    # by the caller. Keep evidence per provider and source.
+    merged = {}
+    for entry in entries:
+        key = entry.get('espnEventId') or (entry.get('date'), entry.get('homeTeam'), entry.get('awayTeam'))
+        evidence = {k: v for k, v in entry.items() if k not in ('providers', 'additionalSources')}
+        evidence['providers'] = entry['providers']
+        if key not in merged:
+            merged[key] = {**entry, 'additionalSources': [], 'evidence': []}
+        record = merged[key]
+        record['providers'] = [p for p in LABELS if p in set(record['providers'] + entry['providers'])]
+        record['evidence'].append(evidence)
+        if len(record['evidence']) > 1:
+            record['additionalSources'].append({'provider': entry['providers'][0], 'sourceUrl': entry['sourceUrl'],
+                                                'checkedAt': entry['checkedAt'], 'channel': entry.get('channel')})
+    return list(merged.values())
 
 
 def main():
     now = datetime.now(timezone.utc)
+    local_today = now.astimezone(SYDNEY).date()
+    end = datetime.combine(local_today + timedelta(days=8), datetime.min.time(), SYDNEY)
+    old = read_json(OUT, {})
     manual = read_json(VERIFIED, {'games': []})
     if not isinstance(manual, dict) or not isinstance(manual.get('games'), list):
         raise ValueError('broadcast_verified_au.json must contain a games array')
-    verified = []
+    entries, errors = [], []
+    by_id = {}
+    failed_days = set()
+    # ESPN date queries use Eastern dates; cover all eight Sydney calendar days.
+    first_et = datetime.combine(local_today, datetime.min.time(), SYDNEY).astimezone(EASTERN).date()
+    last_et = end.astimezone(EASTERN).date()
+    for offset in range((last_et - first_et).days + 1):
+        day = first_et + timedelta(days=offset)
+        try:
+            for e in get_day(day):
+                c = candidate_from_event(e)
+                if c and c['espnEventId']:
+                    by_id[c['espnEventId']] = c
+        except Exception as exc:
+            failed_days.add(day)
+            errors.append(f'NBA {day}: {exc}')
+    for c in old.get('candidates', []):
+        dt = parse_date(c.get('date'))
+        if dt and dt.astimezone(EASTERN).date() in failed_days and c.get('espnEventId'):
+            by_id.setdefault(c['espnEventId'], c)
+    if len(failed_days) == (last_et - first_et).days + 1 and not by_id:
+        raise ValueError('NBA fixture source unavailable; existing broadcasts left untouched')
+    candidates = []
+    for c in by_id.values():
+        dt = parse_date(c.get('date'))
+        if dt and now <= dt < end and c.get('homeTeam') and c.get('awayTeam') and c.get('state') in (None, 'pre') and c.get('statusName') not in ('STATUS_POSTPONED', 'STATUS_CANCELED', 'STATUS_CANCELLED', 'STATUS_DELAYED'):
+            candidates.append(c)
+    candidates.sort(key=lambda c: c['date'])
+    # Manual records first: their source takes precedence in the existing UI.
     for record in manual['games']:
         if not isinstance(record, dict):
             raise ValueError('Each verified game must be an object')
         providers = record.get('providers', [])
-        if not isinstance(providers, list) or not providers or any(p not in ALLOWED for p in providers):
+        if not isinstance(providers, list) or not providers or any(p not in ALLOWED | set(LABELS) | {'ESPN2'} for p in providers):
             raise ValueError('Each verified game needs recognised providers')
         if not str(record.get('sourceUrl', '')).startswith('https://') or not record.get('checkedAt'):
             raise ValueError('Verified games require sourceUrl (https) and checkedAt')
         if not (record.get('espnEventId') or (record.get('homeTeam') and record.get('awayTeam') and record.get('date'))):
             raise ValueError('Verified games need espnEventId or both teams and ISO date')
-        verified.append({**record, 'league': 'NBA', 'market': 'AU', 'status': 'verified'})
-
-    candidates, errors = [], []
-    for offset in range(8):
-        day = (now + timedelta(days=offset)).date()
-        try:
-            candidates.extend(c for e in get_day(day) if (c := candidate_from_event(e)))
-        except Exception as exc:
-            errors.append(f'NBA {day}: {exc}')
-    if not candidates and OUT.exists():
-        candidates = read_json(OUT, {}).get('candidates', [])
-
-    prime_listings = []
-    prime_candidates = []
+        labels = manual_providers(providers)
+        if not labels:
+            continue
+        c = next((c for c in candidates if str(record.get('espnEventId', '')) == c['espnEventId']), None)
+        if not c and not record.get('espnEventId'):
+            c = match_listing([record['homeTeam'], record['awayTeam']], parse_date(record['date']), candidates, exact=True)
+        if c:
+            entries.append({**record, **{k:c[k] for k in ('espnEventId','date','homeTeam','awayTeam')},
+                            'providers': labels, 'league': 'NBA', 'market': 'AU', 'status': 'verified'})
+    smw_rows, smw = [], {}
+    try:
+        smw_rows = parse_smw(fetch_html(SMW_URL))
+        smw = smw_matches(smw_rows, candidates)
+    except Exception as exc:
+        errors.append(f'Sports Media Watch: {exc}')
+    prime_listings, prime = [], []
     try:
         prime_listings = fetch_prime_listings()
-        prime_candidates = prime_matches(prime_listings, candidates)
+        prime = prime_matches(prime_listings, candidates, smw)
     except Exception as exc:
         errors.append(f'Prime Video official schedule: {exc}')
-        # Preserve earlier Prime candidates if official page is temporarily unavailable.
-        if OUT.exists():
-            prime_candidates = read_json(OUT, {}).get('primeCandidates', [])
-
-    prime_au_verified = []
-    prime_au_stats = {'eventCards': 0, 'matchedFixtures': 0, 'verifiedAustralianGames': 0,
-                      'primeIncluded': 0, 'leaguePass': 0, 'unclassified': 0,
-                      'ambiguousFixtures': 0, 'noFixture': 0, 'undatedMatches': 0,
-                      'providerEvidenceMissing': 0}
-    prime_api_stats = {'status': 'not attempted'}
-    try:
-        prime_cards = fetch_prime_au_cards()
-        prime_api_stats = prime_au_enrich(prime_cards)
-        prime_au_verified, prime_au_stats = prime_au_matches(prime_cards, candidates, now)
-    except Exception as exc:
-        errors.append(f'Prime Video AU tournament: {exc}')
-
-    foxtel_programs = 0
-    foxtel_live_nba = 0
-    foxtel_matches = {}
-    local_today = now.astimezone(SYDNEY).date()
+    foxtel_programs = foxtel_live_nba = 0
+    fox = {}
     for offset in range(8):
         day = local_today + timedelta(days=offset)
         for tag, channel_name in CHANNELS.items():
@@ -533,58 +491,46 @@ def main():
                     if not is_live_nba_game(event):
                         continue
                     foxtel_live_nba += 1
-                    match = match_foxtel(event, candidates)
-                    if not match:
+                    c = match_foxtel(event, candidates)
+                    if not c:
                         continue
-                    event_id = match['espnEventId']
-                    if not event_id:
-                        continue
-                    key = (event_id, channel_name)
-                    foxtel_matches[key] = {
-                        'espnEventId': event_id, 'date': match['date'],
-                        'homeTeam': match['homeTeam'], 'awayTeam': match['awayTeam'],
-                        'providers': ['ESPN'], 'channel': channel_name,
-                        'sourceUrl': url, 'checkedAt': now.isoformat(timespec='seconds').replace('+00:00', 'Z'),
-                        'programTitle': event.get('programTitle'), 'episodeTitle': event.get('episodeTitle'),
-                        'broadcastStart': datetime.fromtimestamp(event['scheduledDate'] / 1000, tz=timezone.utc).isoformat().replace('+00:00', 'Z'),
-                        'league': 'NBA', 'market': 'AU', 'status': 'verified', 'verificationMethod': 'foxtel_epg_team_and_time',
-                    }
+                    fox[(c['espnEventId'], channel_name)] = make_entry(
+                        c, 'ESPN/Disney+', url, now, 'foxtel_epg_team_and_time',
+                        channel=channel_name, programTitle=event.get('programTitle'), episodeTitle=event.get('episodeTitle'),
+                        broadcastStart=stamp(datetime.fromtimestamp(event['scheduledDate']/1000, timezone.utc)),
+                        disneySourceUrl=DISNEY_AU)
             except Exception as exc:
                 errors.append(f'Foxtel {channel_name} {day}: {exc}')
-
-    # Combine manual and automated evidence; retain manually supplied providers.
-    for entry in list(foxtel_matches.values()) + prime_au_verified:
-        existing = next((r for r in verified if str(r.get('espnEventId', '')) == entry['espnEventId']), None)
-        if existing:
-            existing['providers'] = list(dict.fromkeys(existing['providers'] + entry['providers']))
-            existing.setdefault('additionalSources', []).append({
-                'provider': entry['providers'][0], 'channel': entry.get('channel'),
-                'sourceUrl': entry['sourceUrl'], 'checkedAt': entry['checkedAt'],
-                'programTitle': entry.get('programTitle'),
-            })
-        else:
-            verified.append(entry)
-
+    entries.extend(fox.values())
+    for p in prime:
+        c = by_id[p['espnEventId']]
+        entries.append(make_entry(c, 'Prime Video', p['sourceUrl'], now, p['verificationMethod'],
+                                  rightsSourceUrl=PRIME_RIGHTS, smwSourceUrl=p['smwSourceUrl'],
+                                  smwCorroborated=p['smwCorroborated']))
+    for c in candidates:
+        entries.append(make_entry(c, 'NBA League Pass', LEAGUE_PASS, now, 'nba_international_league_pass_policy'))
+    verified = combine_entries(entries)
+    verified.sort(key=lambda x: x['date'])
     result = {
-        'market': 'AU', 'league': 'NBA',
-        'updatedAt': now.isoformat(timespec='seconds').replace('+00:00', 'Z'),
-        'verified': verified, 'candidates': candidates, 'primeCandidates': prime_candidates, 'errors': errors,
-        'primeStats': {'publishedListings': len(prime_listings), 'matchedCandidates': len(prime_candidates), 'verifiedAustralianGames': len(prime_au_verified)},
-        'primeAuStats': prime_au_stats, 'primeApiStats': prime_api_stats,
-        'foxtelStats': {'programsFetched': foxtel_programs, 'liveNbaListings': foxtel_live_nba,
-                        'matchedListings': len(foxtel_matches)},
-        'notes': 'ESPN verified through Foxtel AU EPG. Prime Video AU event cards verified only when a matchup uniquely identifies an upcoming fixture and explicit provider branding is present. API enrichment is experimental and never uses account credentials. US/global Prime schedule remains candidates only.',
+        'market': 'AU', 'league': 'NBA', 'updatedAt': stamp(now),
+        'verified': verified, 'candidates': candidates, 'primeCandidates': prime, 'errors': errors,
+        'primeStats': {'publishedListings': len(prime_listings), 'matchedCandidates': len(prime),
+                       'verifiedAustralianGames': len(prime), 'smwCorroborated': sum(p['smwCorroborated'] for p in prime)},
+        'smwStats': {'parsedRows': len(smw_rows), 'matchedFixtures': len(smw),
+                     'primeListingsMatched': sum(any(normalise(x) in ('prime video','amazon prime video') for x in v) for v in smw.values())},
+        'foxtelStats': {'programsFetched': foxtel_programs, 'liveNbaListings': foxtel_live_nba, 'matchedListings': len(fox)},
+        'notes': 'AU League Pass policy applies to upcoming NBA fixtures. ESPN/Disney+ requires AU Foxtel live EPG matching or manual evidence. Standard Prime uses NBA published 2026-27 regular-season schedule and Amazon Australia global rights, corroborated by SMW where available; conflicting US listings withheld. No Amazon login or internal API. US ESPN hints are diagnostics only.',
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     temp = OUT.with_suffix('.tmp')
     temp.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     os.replace(temp, OUT)
     print(f'AU broadcasts: {len(verified)} verified games; {len(candidates)} NBA schedule candidates; {len(errors)} fetch warnings')
-    print(f'Foxtel: {foxtel_programs} programmes; {foxtel_live_nba} live NBA listings; {len(foxtel_matches)} matched ESPN channel listings')
-    print(f'Prime Video US: {len(prime_listings)} published listings; {len(prime_candidates)} NBA candidates matched')
-    print(f'Prime Video AU: {prime_au_stats["eventCards"]} event cards; {prime_au_stats["matchedFixtures"]} matched; {prime_au_stats["primeIncluded"]} included with Prime; {prime_au_stats["leaguePass"]} League Pass; {prime_au_stats["unclassified"]} unclassified; {prime_au_stats["ambiguousFixtures"]} ambiguous; {prime_au_stats["noFixture"]} without fixture')
-    print(f'Prime Video API: {prime_api_stats.get("status")}; {prime_api_stats.get("requestedIds", 0)} IDs requested; {prime_api_stats.get("returnedIds", 0)} returned; {prime_api_stats.get("mappedCards", 0)} cards labelled')
-    for error in errors[:5]:
+    print(f'Foxtel: {foxtel_programs} programmes; {foxtel_live_nba} live NBA listings; {len(fox)} matched ESPN channel listings')
+    print(f'Sports Media Watch: {len(smw_rows)} rows; {len(smw)} matched fixtures')
+    print(f'Prime Video: {len(prime_listings)} official listings; {len(prime)} standard Prime fixtures; {sum(p["smwCorroborated"] for p in prime)} corroborated by Sports Media Watch')
+    print(f'NBA League Pass: {len(candidates)} upcoming fixtures')
+    for error in errors[:8]:
         print('Warning:', error, file=sys.stderr)
 
 
