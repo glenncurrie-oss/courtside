@@ -1,0 +1,62 @@
+name: Courtside player registration
+on:
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: Retry ESPN historical seasons for registered players
+        type: boolean
+        default: false
+  schedule:
+    - cron: '43 */6 * * *'
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: courtside-player-registration
+  cancel-in-progress: false
+jobs:
+  register:
+    if: github.event_name != 'issues' || (github.event.issue.user.login == 'glenncurrie-oss' && github.event.issue.author_association == 'OWNER' && github.event.issue.title == '[Courtside] Register players')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Discover Australian players and refresh registered player data
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BACKFILL: ${{ inputs.backfill && '1' || '0' }}
+        run: |
+          if [ "$BACKFILL" = 1 ]; then
+            python scripts/update_registered_players.py --backfill
+          else
+            python scripts/update_registered_players.py
+          fi
+      - name: Commit registration data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/player_registry.json data/registered_players.json data/au_player_directory.json data/au_registration_cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update Courtside registered players'
+            for attempt in 1 2 3; do
+              if git push; then exit 0; fi
+              git pull --rebase origin main
+            done
+            exit 1
+          fi
+      - name: Close accepted owner registration requests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          while IFS= read -r number; do
+            if [[ "$number" =~ ^[0-9]+$ ]]; then
+              gh issue close "$number" --comment "Courtside registered the verified player IDs. Stats will refresh automatically; reload the Courtside page after GitHub Pages updates."
+            fi
+          done < "$RUNNER_TEMP/courtside-closed-issues.txt"
