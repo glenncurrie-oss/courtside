@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Courtside Australian NBA broadcast collector.
+"""Courtside Australian NBA and NCAA broadcast collector.
 
 ESPN scoreboard broadcast names are US hints, NEVER Australian verification.
 Foxtel EPG listings are matched to NBA fixtures by both teams and start time.
@@ -165,6 +165,118 @@ def match_foxtel(event, candidates):
     if len(matches) != 1:
         return None
     return matches[0][1]
+
+
+NCAA_SCOREBOARDS = {
+    'NCAA MBB': 'mens-college-basketball',
+    'NCAA WBB': 'womens-college-basketball',
+}
+
+
+def ncaa_listing_league(event):
+    title = str(event.get('programTitle') or '')
+    if event.get('pashTag') != 'LIVE' and not title.lower().startswith('live:'):
+        return None
+    clean = normalise(title)
+    if re.search(r'\b(replay|highlights|mini|recap|preview|studio|countdown|scoreboard)\b', clean):
+        return None
+    for pattern, league in ((r'\b(?:ncaa|college) women s basketball\b', 'NCAA WBB'),
+                            (r'\b(?:ncaa|college) men s basketball\b', 'NCAA MBB')):
+        if re.search(pattern, clean):
+            return league
+    return None
+
+
+def ncaa_team_name(value):
+    # Strip ranking prefixes only, not numerals in school names (e.g. 49ers).
+    value = re.sub(r'^\s*(?:#\s*\d+|\(\d+\))\s*', '', str(value))
+    return normalise(value)
+
+
+def ncaa_candidates(league, day):
+    slug = NCAA_SCOREBOARDS[league]
+    url = f'https://site.api.espn.com/apis/site/v2/sports/basketball/{slug}/scoreboard?dates={day:%Y%m%d}&groups=50&limit=1000'
+    payload = fetch_json(url)
+    if not isinstance(payload.get('events'), list):
+        raise ValueError('Unexpected NCAA scoreboard response')
+    result = []
+    for event in payload['events']:
+        c = candidate_from_event(event)
+        if not c or not c['espnEventId'] or c['state'] != 'pre' or c['statusName'] in ('STATUS_POSTPONED', 'STATUS_CANCELED', 'STATUS_CANCELLED', 'STATUS_DELAYED'):
+            continue
+        teams = {}
+        for side in event['competitions'][0].get('competitors', []):
+            team = side.get('team') or {}
+            teams[side.get('homeAway')] = {ncaa_team_name(team.get(k, '')) for k in ('displayName','shortDisplayName','location','abbreviation') if team.get(k)}
+        if not teams.get('home') or not teams.get('away'):
+            continue
+        c.update(league=league, homeAliases=teams['home'], awayAliases=teams['away'])
+        result.append(c)
+    return result
+
+
+def match_ncaa_foxtel(event, candidates):
+    league = ncaa_listing_league(event)
+    start_ms = event.get('scheduledDate')
+    if not league or not isinstance(start_ms, (int,float)):
+        return None
+    # The episode title contains the two schools; never match by nickname substrings.
+    episode = str(event.get('episodeTitle') or '')
+    sides = re.split(r'\s+(?:vs\.?|v\.?|at|@)\s+', episode, flags=re.I)
+    if len(sides) != 2:
+        return None
+    a, b = map(ncaa_team_name, sides)
+    start = datetime.fromtimestamp(start_ms/1000, timezone.utc)
+    matches = {}
+    for c in candidates:
+        dt = parse_date(c.get('date'))
+        if c.get('league') != league or not dt or not -120 <= (start-dt).total_seconds()/60 <= 60:
+            continue
+        home, away = c['homeAliases'], c['awayAliases']
+        if (a in home and b in away) or (b in home and a in away):
+            matches[c['espnEventId']] = c
+    return next(iter(matches.values())) if len(matches) == 1 else None
+
+
+def collect_ncaa_foxtel(listings, now, end, errors):
+    cache = {}
+    verified = {}
+    for event, url, channel in listings:
+        league = ncaa_listing_league(event)
+        start_ms = event.get('scheduledDate')
+        if not league or not isinstance(start_ms, (int,float)):
+            continue
+        start = datetime.fromtimestamp(start_ms/1000, timezone.utc)
+        if not now-timedelta(hours=2) <= start < end+timedelta(hours=1):
+            continue
+        # Fetch the Eastern game date(s) covered by the matching time window.
+        first = (start-timedelta(hours=1)).astimezone(EASTERN).date()
+        last = (start+timedelta(hours=2)).astimezone(EASTERN).date()
+        candidates = []
+        for day in {first,last}:
+            key = (league, day)
+            if key not in cache:
+                try:
+                    cache[key] = ncaa_candidates(league, day)
+                except Exception as exc:
+                    errors.append(f'{league} {day}: {exc}')
+                    cache[key] = []
+            candidates.extend(cache[key])
+        c = match_ncaa_foxtel(event, candidates)
+        if not c or not now <= parse_date(c['date']) < end:
+            continue
+        key = (league,c['espnEventId'])
+        if key not in verified:
+            verified[key] = make_entry(c, 'ESPN/Disney+', url, now, 'foxtel_epg_ncaa_team_and_time',
+                league=league, channel=channel, programTitle=event.get('programTitle'),
+                episodeTitle=event.get('episodeTitle'), broadcastStart=stamp(start))
+        else:
+            record = verified[key]
+            if channel != record['channel']:
+                record.setdefault('additionalChannels', [])
+                if channel not in record['additionalChannels']:
+                    record['additionalChannels'].append(channel)
+    return sorted(verified.values(), key=lambda x:x['date'])
 
 
 class ListItems(HTMLParser):
@@ -481,6 +593,7 @@ def main():
         errors.append(f'Prime Video official schedule: {exc}')
     foxtel_programs = foxtel_live_nba = 0
     fox = {}
+    ncaa_listings = []
     for offset in range(8):
         day = local_today + timedelta(days=offset)
         for tag, channel_name in CHANNELS.items():
@@ -488,6 +601,8 @@ def main():
                 events, url = foxtel_events(tag, day)
                 foxtel_programs += len(events)
                 for event in events:
+                    if ncaa_listing_league(event):
+                        ncaa_listings.append((event, url, channel_name))
                     if not is_live_nba_game(event):
                         continue
                     foxtel_live_nba += 1
@@ -501,6 +616,7 @@ def main():
                         disneySourceUrl=DISNEY_AU)
             except Exception as exc:
                 errors.append(f'Foxtel {channel_name} {day}: {exc}')
+    ncaa_verified = collect_ncaa_foxtel(ncaa_listings, now, end, errors)
     entries.extend(fox.values())
     for p in prime:
         c = by_id[p['espnEventId']]
@@ -513,7 +629,7 @@ def main():
     verified.sort(key=lambda x: x['date'])
     result = {
         'market': 'AU', 'league': 'NBA', 'updatedAt': stamp(now),
-        'verified': verified, 'candidates': candidates, 'primeCandidates': prime, 'errors': errors,
+        'verified': verified, 'ncaaVerified': ncaa_verified, 'ncaaStats': {'liveListings': len(ncaa_listings), 'matchedFixtures': len(ncaa_verified)}, 'candidates': candidates, 'primeCandidates': prime, 'errors': errors,
         'primeStats': {'publishedListings': len(prime_listings), 'matchedCandidates': len(prime),
                        'verifiedAustralianGames': len(prime), 'smwCorroborated': sum(p['smwCorroborated'] for p in prime)},
         'smwStats': {'parsedRows': len(smw_rows), 'matchedFixtures': len(smw),
@@ -527,6 +643,7 @@ def main():
     os.replace(temp, OUT)
     print(f'AU broadcasts: {len(verified)} verified games; {len(candidates)} NBA schedule candidates; {len(errors)} fetch warnings')
     print(f'Foxtel: {foxtel_programs} programmes; {foxtel_live_nba} live NBA listings; {len(fox)} matched ESPN channel listings')
+    print(f'NCAA: {len(ncaa_listings)} live AU ESPN/ESPN2 listings; {sum(c["league"] == "NCAA MBB" for c in ncaa_verified)} men’s and {sum(c["league"] == "NCAA WBB" for c in ncaa_verified)} women’s fixtures matched')
     print(f'Sports Media Watch: {len(smw_rows)} rows; {len(smw)} matched fixtures')
     print(f'Prime Video: {len(prime_listings)} official listings; {len(prime)} standard Prime fixtures; {sum(p["smwCorroborated"] for p in prime)} corroborated by Sports Media Watch')
     print(f'NBA League Pass: {len(candidates)} upcoming fixtures')
