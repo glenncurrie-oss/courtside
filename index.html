@@ -68,13 +68,13 @@ function providerLabel(value){
 }
 function uniqueProviders(list,allowed){return [...new Set((list||[]).map(providerLabel).filter(p=>p&&allowed.includes(p)))];}
 function sourceLink(url){try{const parsed=new URL(url);return parsed.protocol==='https:'?parsed.href:null;}catch{return null;}}
-function watchLink(provider){
+function watchLink(provider,overrideUrl){
  const p=WATCH_PLATFORMS[provider];if(!p)return '';
- return `<a class="watch-link ${p.dark?'dark':''} ${p.key==='wnbl'?'wnbl':''}" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" aria-label="Watch on ${esc(provider)} (opens new tab)" title="Watch on ${esc(provider)}"><img class="watch-logo" src="${WATCH_LOGOS[p.key]}" alt="${esc(provider)}" onerror="this.hidden=true"><span class="logo-fallback">${esc(provider)}</span>${p.key==='wnbl'?'<span class="wnbl-label">WNBL</span>':''}</a>`;
+ return `<a class="watch-link ${p.dark?'dark':''} ${p.key==='wnbl'?'wnbl':''}" href="${esc(sourceLink(overrideUrl)||p.url)}" target="_blank" rel="noopener noreferrer" aria-label="Watch on ${esc(provider)} (opens new tab)" title="Watch on ${esc(provider)}"><img class="watch-logo" src="${WATCH_LOGOS[p.key]}" alt="${esc(provider)}" onerror="this.hidden=true"><span class="logo-fallback">${esc(provider)}</span>${p.key==='wnbl'?'<span class="wnbl-label">WNBL</span>':''}</a>`;
 }
-function watchMarkup(providers,source,description,note=''){
+function watchMarkup(providers,source,description,note='',disneyUrl){
  const url=sourceLink(source);
- return `<div class="watch-section"><div class="watch-heading"><strong>${esc(description)}</strong>${url?`<a class="watch-source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Coverage source</a>`:''}</div><div class="watch-links">${providers.map(watchLink).join('')}</div>${note?`<div class="watch-note">${esc(note)}</div>`:''}</div>`;
+ return `<div class="watch-section"><div class="watch-heading"><strong>${esc(description)}</strong>${url?`<a class="watch-source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Coverage source</a>`:''}</div><div class="watch-links">${providers.map(p=>watchLink(p,p==='Disney+'?disneyUrl:undefined)).join('')}</div>${note?`<div class="watch-note">${esc(note)}</div>`:''}</div>`;
 }
 function watchForFixture(g){
  const league=String(g.league||'').toUpperCase();
@@ -97,7 +97,14 @@ function watchForFixture(g){
    if(saturday||verifiedNine)providers.push('9Now');
    return watchMarkup(providers,NBL_WATCH_SOURCE,'Watch in Australia',providers.includes('9Now')?'9Now · free':'Other free-to-air coverage not confirmed');
  }
- // Existing NCAA/WNBA metadata is only indicative, not Australian confirmation.
+ if(league==='NCAA MBB'||league==='NCAA WBB'){
+   const hub=league==='NCAA MBB'?'https://www.disneyplus.com/browse/entity-48dd17a7-6d15-47f6-93d2-5cf032f94611':'https://www.disneyplus.com/browse/entity-c9a9c369-3c46-40f4-9a8a-7dd3205945d6';
+   const eventId=g.espnEventId||g.id;
+   const verified=(auBroadcastData?.ncaaVerified||[]).find(b=>b.league===league&&b.market==='AU'&&b.status==='verified'&&eventId&&String(b.espnEventId)===String(eventId)&&Math.abs(new Date(b.date)-g.dateObj)<=60*60*1000&&uniqueProviders(b.providers,['Disney+']).length);
+   if(verified)return watchMarkup(['Disney+'],verified.sourceUrl,'Watch in Australia',verified.channel?'Confirmed live on '+verified.channel+' (Australia)':'Confirmed Australian ESPN coverage',hub);
+   return `<div class="fixture-meta">Australian ESPN broadcast not confirmed · <a href="${esc(hub)}" target="_blank" rel="noopener noreferrer">Check Disney+</a></div>`;
+ }
+ // Existing WNBA metadata is only indicative, not Australian confirmation.
  return g.providers.length?`<div class="fixture-meta"><strong>Indicative coverage (Australia not confirmed):</strong> ${esc(g.providers.join(' · '))}</div>`:'<div class="fixture-meta">Australian broadcast not confirmed</div>';
 }
 
