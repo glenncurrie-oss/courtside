@@ -1,7 +1,7 @@
 {
   "league": "WNBL",
   "season": "2026-27",
-  "updatedAt": "2026-12-30T20:46:14Z",
+  "updatedAt": "2026-12-31T09:23:39Z",
   "source": "https://fixturedownload.azurewebsites.net/feed/json/wnbl-2026",
   "statsSource": "https://schedule.wnbl.com.au/api/calendar/schedule?league=wnbl&limit=500&offset=0&year=2026",
   "games": [
@@ -1216,44 +1216,6 @@
     }
   ],
   "upcoming": [
-    {
-      "player": "Isobel Borlase",
-      "league": "WNBL",
-      "team": "Bendigo Spirit",
-      "opponent": "Townsville Fire",
-      "home": false,
-      "date": "2026-12-31T08:00:00Z",
-      "status": "Scheduled",
-      "venue": "Townsville Entertainment & Convention Centre",
-      "round": 12,
-      "matchNumber": 17,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
-    {
-      "player": "Jade Melbourne",
-      "league": "WNBL",
-      "team": "Bendigo Spirit",
-      "opponent": "Townsville Fire",
-      "home": false,
-      "date": "2026-12-31T08:00:00Z",
-      "status": "Scheduled",
-      "venue": "Townsville Entertainment & Convention Centre",
-      "round": 12,
-      "matchNumber": 17,
-      "broadcast": {
-        "providers": [
-          "9Now",
-          "Disney+"
-        ],
-        "note": "League-wide Australian coverage; verify specific stream"
-      }
-    },
     {
       "player": "Isobel Borlase",
       "league": "WNBL",
