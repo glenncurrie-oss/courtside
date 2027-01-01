@@ -7,18 +7,14 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: '43 */6 * * *'
-  issues:
-    types: [opened]
+    - cron: '13,43 * * * *'
 permissions:
   contents: write
-  issues: write
 concurrency:
   group: courtside-player-registration
   cancel-in-progress: false
 jobs:
   register:
-    if: github.event_name != 'issues' || (github.event.issue.user.login == 'glenncurrie-oss' && github.event.issue.author_association == 'OWNER' && github.event.issue.title == '[Courtside] Register players')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -28,13 +24,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Discover Australian players and refresh registered player data
+      - name: Refresh cloud registrations and registered player data
         env:
-          GH_TOKEN: ${{ github.token }}
+          COURTSIDE_SYNC_CONFIG: ${{ secrets.COURTSIDE_SYNC_CONFIG }}
           BACKFILL: ${{ inputs.backfill && '1' || '0' }}
+          RUN_EVENT: ${{ github.event_name }}
         run: |
           if [ "$BACKFILL" = 1 ]; then
             python scripts/update_registered_players.py --backfill
+          elif [ "$RUN_EVENT" = workflow_dispatch ]; then
+            python scripts/update_registered_players.py --force
           else
             python scripts/update_registered_players.py
           fi
@@ -42,7 +41,9 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/player_registry.json data/registered_players.json data/au_player_directory.json data/au_registration_cache.json
+          for f in data/player_registry.json data/registered_players.json data/au_player_directory.json data/au_registration_cache.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if ! git diff --cached --quiet; then
             git commit -m 'Update Courtside registered players'
             for attempt in 1 2 3; do
@@ -51,12 +52,3 @@ jobs:
             done
             exit 1
           fi
-      - name: Close accepted owner registration requests
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          while IFS= read -r number; do
-            if [[ "$number" =~ ^[0-9]+$ ]]; then
-              gh issue close "$number" --comment "Courtside registered the verified player IDs. Stats will refresh automatically; reload the Courtside page after GitHub Pages updates."
-            fi
-          done < "$RUNNER_TEMP/courtside-closed-issues.txt"
