@@ -1,16 +1,16 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1522"><title>Courtside · Player Tracker</title><style>:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#edf4ff;background:#09131f}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#183450,#09131f 55%);min-height:100vh}.shell{max-width:900px;margin:auto;padding:22px 16px 60px}header,.brand,.summary,nav,.playerhead,.actions,.row{display:flex;align-items:center;gap:12px}header{justify-content:space-between;margin-bottom:25px}.ball{background:#ff9a42;color:#132030;border-radius:13px;padding:10px;font-size:25px}.brand h1{font-size:24px;letter-spacing:1.5px;margin:0}.brand small{font-size:10px;letter-spacing:1px;color:#a2b6cb}.tag{font-size:10px;border:1px solid #56667a;border-radius:30px;padding:6px 9px;color:#b9c6d5}.summary{margin-bottom:20px}.summary>div{background:#1c2b3b;padding:17px;flex:1;border-radius:13px;min-width:0}.summary small{display:block;color:#a9b7c6;font-size:10px;margin-bottom:8px}.summary strong{font-size:23px}.summary .status{font-size:13px;color:#f8b476}nav{gap:6px;margin-bottom:20px}button{font:inherit;cursor:pointer;border:0;border-radius:9px;padding:11px 14px;background:#24364a;color:#e6f1fd}nav button{flex:1;font-size:13px;padding:13px 5px}button.active,button.primary{background:#f59b47;color:#142132;font-weight:700}button:hover{filter:brightness(1.12)}h2{font-size:19px;margin:0 0 16px}.card{background:#1b2b3b;border:1px solid #2c4358;border-radius:14px;padding:17px;margin:10px 0}.playerhead{justify-content:space-between}.playerhead h3{margin:0 0 5px;font-size:17px}.muted{color:#9eb1c6;font-size:13px}.pill{font-size:11px;border:1px solid #56677b;padding:5px 8px;border-radius:50px;color:#b9c8d8}.empty{border:1px dashed #506278;border-radius:14px;padding:26px 20px;color:#a7bacf;line-height:1.6}.actions{margin-top:13px;flex-wrap:wrap}.row{justify-content:space-between;align-items:center}.listbutton{width:100%;text-align:left;background:transparent;padding:0}.danger{background:#49333c;color:#ffc1b7}input,textarea,select{font:inherit;width:100%;padding:13px;background:#0e1c2b;color:#fff;border:1px solid #4b5f75;border-radius:9px;margin:8px 0 13px}textarea{min-height:160px;resize:vertical}label{font-size:13px;color:#b9c9da}.notice{font-size:12px;color:#b8c7d6;line-height:1.6}.entry{display:flex;gap:9px;align-items:center}.entry input{flex:1}.entry select{width:145px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}.stats div{background:#102031;border-radius:9px;padding:11px;text-align:center}.stats b{display:block;font-size:19px}.stats small{color:#91a7bb}.section{margin-top:22px}footer{color:#8096aa;font-size:11px;margin-top:35px;line-height:1.5}.avatar{width:48px;height:48px;border-radius:50%;object-fit:cover;background:#30445a;flex-shrink:0}.avatar.big{width:86px;height:86px}.identity{display:flex;gap:12px;align-items:center}.identity h3{margin:0 0 4px}.hidden{display:none}@media(max-width:520px){.tag{font-size:8px}.summary>div{padding:12px 8px}.summary strong{font-size:18px}.brand h1{font-size:20px}.entry{flex-wrap:wrap}.entry select{width:100%}nav button{font-size:11px}}
-.profile-panel{margin:18px 0}.profile-panel h3{margin:0 0 12px;font-size:16px}.form-row{display:grid;grid-template-columns:62px 1fr 38px;gap:10px;align-items:center;margin:10px 0;font-size:12px}.form-track{height:12px;background:#102031;border-radius:10px;overflow:hidden}.form-fill{height:100%;background:#f59b47;border-radius:10px}.form-date{color:#a7bacf;font-size:11px}.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.detail-grid>div{background:#102031;border-radius:9px;padding:12px;text-align:center}.detail-grid strong{display:block;font-size:20px}.detail-grid small{color:#91a7bb}.history details{border-top:1px solid #34495e;padding:10px 0}.history summary{cursor:pointer;line-height:1.6}.history summary:hover{color:#f59b47}.history .muted{margin:7px 0}.profile-note{font-size:12px;color:#a7bacf;line-height:1.5}.season-summary{margin-top:20px}.season-summary+.season-summary{border-top:1px solid #334a60;padding-top:18px}.season-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}.season-heading h3{margin:0}.season-summary>.muted{margin:8px 0 12px}.schedule-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0 18px}.schedule-tools>div{flex:1;min-width:140px}.schedule-tools select{margin:5px 0 0}.schedule-day{margin:25px 0 9px;font-size:17px;border-bottom:1px solid #34495e;padding-bottom:9px}.schedule-day small{color:#9eb1c6;font-size:12px;font-weight:400;margin-left:8px}.fixture-card{display:grid;grid-template-columns:90px 1fr;gap:14px;align-items:start}.fixture-time{font-weight:750;color:#ffad65;font-size:17px}.fixture-time small{display:block;color:#a9b9c9;font-size:11px;font-weight:400;margin-top:4px}.fixture-match{font-weight:750;font-size:15px}.fixture-players{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}.fixture-players span{font-size:11px;padding:5px 8px;background:#102031;border:1px solid #34495e;border-radius:20px}.fixture-meta{margin-top:8px;color:#a7bacf;font-size:12px;line-height:1.6}.schedule-empty{margin-top:18px}@media(max-width:520px){.fixture-card{grid-template-columns:70px 1fr;gap:9px}.fixture-time{font-size:14px}.fixture-match{font-size:13px}}.watch-section{margin-top:12px}.watch-heading{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:7px;color:#c4d3e0;font-size:12px}.watch-heading strong{color:#dce7f0}.watch-source{color:#9dbad4!important;font-size:11px;text-decoration:underline;text-underline-offset:2px}.watch-links{display:flex;flex-wrap:wrap;gap:7px;align-items:stretch}.watch-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;width:106px;max-width:100%;padding:7px 9px;border-radius:7px;background:#f7f9fc;border:1px solid #b9c5d3;text-decoration:none;color:#102031;box-sizing:border-box;transition:border-color .15s,transform .15s}.watch-link.dark{background:#0c1828;border-color:#475c72;color:#f7f9fc}.watch-link:hover{border-color:#ffad65;transform:translateY(-1px)}.watch-link:focus-visible{outline:2px solid #ffad65;outline-offset:2px}.watch-logo{display:block;width:100%;height:27px;object-fit:contain}.watch-link.wnbl{gap:5px}.watch-link.wnbl .watch-logo{width:25px;height:30px}.watch-link.wnbl span{font-weight:750;font-size:11px}.watch-note{font-size:11px;color:#a7bacf;margin-top:6px}.watch-link .logo-fallback{font-size:11px;font-weight:700;text-align:center}.watch-link img+ .logo-fallback{display:none}.watch-link img[hidden]+ .logo-fallback{display:inline}.watch-link img[hidden]{display:none}.watch-link.wnbl img[hidden]~.wnbl-label{display:none}@media(max-width:520px){.watch-link{width:93px;padding:6px 8px}.watch-logo{height:23px}.watch-links{gap:5px}}.reg-button{display:inline-block;background:#f59b47;color:#142132;padding:12px 16px;border-radius:9px;font-weight:700;text-decoration:none}.reg-result{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid #33485d}.reg-result:first-of-type{border-top:0}.reg-result button:disabled{opacity:.55;cursor:default}.reg-initials{display:grid;place-items:center;background:#2b4055}.registration-notice h3{margin:0 0 8px}.registration-notice p{line-height:1.6}@media(max-width:480px){.reg-result{align-items:flex-start}.reg-result .identity{min-width:0}.reg-result button{flex-shrink:0}}</style></head><body><div class="shell"><header><div class="brand"><span class="ball">●</span><div><h1>COURTSIDE</h1><small>YOUR PLAYERS. EVERY LEAGUE.</small></div></div><span class="tag">NBA · WNBA · NCAA · WNBL</span></header><section class="summary"><div><small>FOLLOWING</small><strong id="count">0</strong></div><div><small>LEAGUES</small><strong id="leagues">—</strong></div><div><small>DATA STATUS</small><strong class="status">Checking…</strong></div></section><nav><button data-tab="recent" class="active">Recent</button><button data-tab="schedule">Schedule</button><button data-tab="players">Players</button><button data-tab="add">Add players</button></nav><main id="view"></main><footer>NBA, WNBA and NCAA statistics are sourced from unofficial ESPN endpoints when available. WNBL player box scores are collected from the official WNBL Game Centre when available. No invented scores.</footer></div><script>let nbaData=null, wnbaData=null, ncaaMbbData=null, ncaaWbbData=null, wnblData=null, nblData=null, auBroadcastData=null;
+.profile-panel{margin:18px 0}.profile-panel h3{margin:0 0 12px;font-size:16px}.form-row{display:grid;grid-template-columns:62px 1fr 38px;gap:10px;align-items:center;margin:10px 0;font-size:12px}.form-track{height:12px;background:#102031;border-radius:10px;overflow:hidden}.form-fill{height:100%;background:#f59b47;border-radius:10px}.form-date{color:#a7bacf;font-size:11px}.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.detail-grid>div{background:#102031;border-radius:9px;padding:12px;text-align:center}.detail-grid strong{display:block;font-size:20px}.detail-grid small{color:#91a7bb}.history details{border-top:1px solid #34495e;padding:10px 0}.history summary{cursor:pointer;line-height:1.6}.history summary:hover{color:#f59b47}.history .muted{margin:7px 0}.profile-note{font-size:12px;color:#a7bacf;line-height:1.5}.season-summary{margin-top:20px}.season-summary+.season-summary{border-top:1px solid #334a60;padding-top:18px}.season-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}.season-heading h3{margin:0}.season-summary>.muted{margin:8px 0 12px}.schedule-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0 18px}.schedule-tools>div{flex:1;min-width:140px}.schedule-tools select{margin:5px 0 0}.schedule-day{margin:25px 0 9px;font-size:17px;border-bottom:1px solid #34495e;padding-bottom:9px}.schedule-day small{color:#9eb1c6;font-size:12px;font-weight:400;margin-left:8px}.fixture-card{display:grid;grid-template-columns:90px 1fr;gap:14px;align-items:start}.fixture-time{font-weight:750;color:#ffad65;font-size:17px}.fixture-time small{display:block;color:#a9b9c9;font-size:11px;font-weight:400;margin-top:4px}.fixture-match{font-weight:750;font-size:15px}.fixture-players{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}.fixture-players span{font-size:11px;padding:5px 8px;background:#102031;border:1px solid #34495e;border-radius:20px}.fixture-meta{margin-top:8px;color:#a7bacf;font-size:12px;line-height:1.6}.schedule-empty{margin-top:18px}@media(max-width:520px){.fixture-card{grid-template-columns:70px 1fr;gap:9px}.fixture-time{font-size:14px}.fixture-match{font-size:13px}}.watch-section{margin-top:12px}.watch-heading{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:7px;color:#c4d3e0;font-size:12px}.watch-heading strong{color:#dce7f0}.watch-source{color:#9dbad4!important;font-size:11px;text-decoration:underline;text-underline-offset:2px}.watch-links{display:flex;flex-wrap:wrap;gap:7px;align-items:stretch}.watch-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;width:106px;max-width:100%;padding:7px 9px;border-radius:7px;background:#f7f9fc;border:1px solid #b9c5d3;text-decoration:none;color:#102031;box-sizing:border-box;transition:border-color .15s,transform .15s}.watch-link.dark{background:#0c1828;border-color:#475c72;color:#f7f9fc}.watch-link:hover{border-color:#ffad65;transform:translateY(-1px)}.watch-link:focus-visible{outline:2px solid #ffad65;outline-offset:2px}.watch-logo{display:block;width:100%;height:27px;object-fit:contain}.watch-link.wnbl{gap:5px}.watch-link.wnbl .watch-logo{width:25px;height:30px}.watch-link.wnbl span{font-weight:750;font-size:11px}.watch-note{font-size:11px;color:#a7bacf;margin-top:6px}.watch-link .logo-fallback{font-size:11px;font-weight:700;text-align:center}.watch-link img+ .logo-fallback{display:none}.watch-link img[hidden]+ .logo-fallback{display:inline}.watch-link img[hidden]{display:none}.watch-link.wnbl img[hidden]~.wnbl-label{display:none}@media(max-width:520px){.watch-link{width:93px;padding:6px 8px}.watch-logo{height:23px}.watch-links{gap:5px}}.reg-button{display:inline-block;background:#f59b47;color:#142132;padding:12px 16px;border-radius:9px;font-weight:700;text-decoration:none}.reg-result{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid #33485d}.reg-result:first-of-type{border-top:0}.reg-result button:disabled{opacity:.55;cursor:default}.reg-initials{display:grid;place-items:center;background:#2b4055}.registration-notice h3{margin:0 0 8px}.registration-notice p{line-height:1.6}@media(max-width:480px){.reg-result{align-items:flex-start}.reg-result .identity{min-width:0}.reg-result button{flex-shrink:0}}.cloud-panel h3{margin:0 0 8px}.cloud-panel .row{justify-content:space-between}.cloud-panel input{margin-bottom:10px}</style></head><body><div class="shell"><header><div class="brand"><span class="ball">●</span><div><h1>COURTSIDE</h1><small>YOUR PLAYERS. EVERY LEAGUE.</small></div></div><span class="tag">NBA · WNBA · NCAA · WNBL</span></header><section class="summary"><div><small>FOLLOWING</small><strong id="count">0</strong></div><div><small>LEAGUES</small><strong id="leagues">—</strong></div><div><small>DATA STATUS</small><strong class="status">Checking…</strong></div></section><nav><button data-tab="recent" class="active">Recent</button><button data-tab="schedule">Schedule</button><button data-tab="players">Players</button><button data-tab="add">Add players</button></nav><main id="view"></main><footer>NBA, WNBA and NCAA statistics are sourced from unofficial ESPN endpoints when available. WNBL player box scores are collected from the official WNBL Game Centre when available. No invented scores.</footer></div><script>let nbaData=null, wnbaData=null, ncaaMbbData=null, ncaaWbbData=null, wnblData=null, nblData=null, auBroadcastData=null;
 let registrationData=null,auDirectory=null;
 const KEY='courtside-watchlist-v1';
 const starter=['Isobel Borlase','Josh Giddey','Jade Melbourne','Nyadiew Puoch','Dallas Loughridge','Monique Bobongie'];
 let players=load(),tab='recent',selected=null;
 function load(){try{const data=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(data))return data.filter(x=>typeof x.name==='string').map(x=>({id:x.id||crypto.randomUUID(),name:x.name.trim(),team:x.team||'',league:x.league||'',sourceId:x.sourceId||null,registrations:Array.isArray(x.registrations)?x.registrations:[]}));}catch{}return starter.map(name=>({id:crypto.randomUUID(),name,team:'',league:'',sourceId:null}));}
-function save(){localStorage.setItem(KEY,JSON.stringify(players));}
+function save(){localStorage.setItem(KEY,JSON.stringify(players));scheduleCloudSync();}
 const el=document.getElementById('view');
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function playerGames(name){return combinedGames().filter(g=>g.player?.toLowerCase()===name.toLowerCase());}
 function playerInfo(name){const gs=playerGames(name), newest=gs.find(g=>g.team);const regs=localProfile(name), profile=registeredProfileFor(name,newest?.league), local=players.find(p=>p.name.toLowerCase()===name.toLowerCase())?.registrations?.[0];const leagues=[...new Set([...(newest?.league?[newest.league]:[]),...regs.map(x=>x.league),...gs.map(g=>g.league),...(local?[local.league]:[])].filter(Boolean))];const image=profile?.headshot||gs.find(g=>g.headshot)?.headshot||local?.headshot||null;return {team:profile?.team||newest?.team||local?.team||'',leagues,headshot:image,games:gs};}
-function avatar(name,big=false){const url=playerInfo(name).headshot;const initials=esc(name.split(/\s+/).map(x=>x[0]).slice(0,2).join(''));const cls='avatar'+(big?' big':'');if(!url||!/^https:\/\//.test(url))return `<span class="${cls}" style="display:grid;place-items:center;font-weight:700;color:#d5e5f4">${initials}</span>`;return `<img class="${cls}" src="${esc(url)}" alt="${esc(name)} headshot" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'${cls}',textContent:'${initials}'}))">`;}
+function avatar(name,big=false){const url=playerInfo(name).headshot;const initials=esc(name.split(/\s+/).map(x=>x[0]).slice(0,2).join(''));const cls='avatar'+(big?' big':'');if(!url||!/^https:\/\//.test(url))return `<span class="${cls}" style="display:grid;place-items:center;font-weight:700;color:#d5e5f4">${initials}</span>`;return `<img class="${cls}" src="${esc(url)}" alt="${esc(name)} headshot" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true">`;}
 function minutesNumber(value){if(typeof value==='number')return Number.isFinite(value)?value:null;if(typeof value==='string'&&/^\d+:\d{2}$/.test(value)){const [m,sec]=value.split(':').map(Number);return m+sec/60;}const n=Number(value);return value!==null&&value!==undefined&&value!==''&&Number.isFinite(n)?n:null;}
 function normaliseWnbl(g){
   const stats={...(g.stats||{})};
@@ -143,7 +143,7 @@ function schedule(){
  document.getElementById('scheduleLeague').onchange=e=>{scheduleLeague=e.target.value;schedule()};
  document.getElementById('scheduleWindow').onchange=e=>{scheduleWindow=e.target.value;schedule()};
 }
-function list(){el.innerHTML=`<div class="row"><h2>Following (${players.length})</h2><button class="primary" id="addBtn">+ Add</button></div>${registrationNotice()}${players.length?players.map(p=>`<div class="card"><div class="playerhead"><button class="listbutton" data-open="${esc(p.id)}"><div class="identity">${avatar(p.name)}<div><h3>${esc(p.name)}</h3><div class="muted">${esc([playerInfo(p.name).team||p.team,...(playerInfo(p.name).leagues.length?playerInfo(p.name).leagues:[p.league])].filter(Boolean).join(' · ')||'Team / league not verified')}</div><div class="notice">${playerInfo(p.name).games.length?'Latest recorded team · '+playerInfo(p.name).games.length+' games':'No connected game records'}</div></div></div></button><span class="pill">${esc(connectionStatus(p))}</span></div><div class="actions"><button data-find="${esc(p.id)}">Find profile</button><button data-edit="${esc(p.id)}">Edit details</button><button class="danger" data-remove="${esc(p.id)}">Remove</button></div></div>`).join(''):'<div class="empty">No players followed.</div>'}<div class="actions"><button id="export">Export watchlist JSON</button><button id="import">Import watchlist JSON</button><input type="file" accept=".json,application/json" id="file" class="hidden"></div>`;document.getElementById('addBtn').onclick=()=>switchTab('add');el.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{selected=players.find(p=>p.id===b.dataset.open);selectedProfileGroup=null;render()});el.querySelectorAll('[data-find]').forEach(b=>b.onclick=()=>{const p=players.find(x=>x.id===b.dataset.find);addState.query=p.name;switchTab('add');runSearch([p.name])});el.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>edit(b.dataset.edit));el.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{const p=players.find(x=>x.id===b.dataset.remove);if(confirm(`Remove ${p.name} from your watchlist?`)){players=players.filter(x=>x.id!==p.id);save();render()}});document.getElementById('export').onclick=()=>{const blob=new Blob([JSON.stringify(players,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='courtside-watchlist.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};document.getElementById('import').onclick=()=>document.getElementById('file').click();document.getElementById('file').onchange=async e=>{try{const arr=JSON.parse(await e.target.files[0].text());if(!Array.isArray(arr)||arr.some(x=>typeof x.name!=='string'))throw Error('Invalid watchlist');for(const x of arr){addPlayer(x.name,x.team,x.league);const p=players.find(p=>p.name.toLowerCase()===x.name.trim().toLowerCase());if(p&&Array.isArray(x.registrations)){const m=new Map((p.registrations||[]).map(r=>[registrationKey(r),r]));for(const r of x.registrations.filter(validRegistration))if(![...m.values()].some(v=>v.league===r.league&&v.sourceId!==r.sourceId))m.set(registrationKey(r),r);p.registrations=[...m.values()]}}save();render()}catch(err){alert(err.message)}};}
+function list(){el.innerHTML=`<div class="row"><h2>Following (${players.length})</h2><button class="primary" id="addBtn">+ Add</button></div>${cloudPanel()}${registrationNotice()}${players.length?players.map(p=>`<div class="card"><div class="playerhead"><button class="listbutton" data-open="${esc(p.id)}"><div class="identity">${avatar(p.name)}<div><h3>${esc(p.name)}</h3><div class="muted">${esc([playerInfo(p.name).team||p.team,...(playerInfo(p.name).leagues.length?playerInfo(p.name).leagues:[p.league])].filter(Boolean).join(' · ')||'Team / league not verified')}</div><div class="notice">${playerInfo(p.name).games.length?'Latest recorded team · '+playerInfo(p.name).games.length+' games':'No connected game records'}</div></div></div></button><span class="pill">${esc(connectionStatus(p))}</span></div><div class="actions"><button data-find="${esc(p.id)}">Find profile</button><button data-edit="${esc(p.id)}">Edit details</button><button class="danger" data-remove="${esc(p.id)}">Remove</button></div></div>`).join(''):'<div class="empty">No players followed.</div>'}<div class="actions"><button id="export">Export watchlist JSON</button><button id="import">Import watchlist JSON</button><input type="file" accept=".json,application/json" id="file" class="hidden"></div>`;bindCloudPanel();const go=document.getElementById('go-cloud');if(go)go.onclick=()=>document.querySelector('.cloud-panel')?.scrollIntoView({behavior:'smooth'});document.getElementById('addBtn').onclick=()=>switchTab('add');el.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{selected=players.find(p=>p.id===b.dataset.open);selectedProfileGroup=null;render()});el.querySelectorAll('[data-find]').forEach(b=>b.onclick=()=>{const p=players.find(x=>x.id===b.dataset.find);addState.query=p.name;switchTab('add');runSearch([p.name])});el.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>edit(b.dataset.edit));el.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{const p=players.find(x=>x.id===b.dataset.remove);if(confirm(`Remove ${p.name} from your watchlist?`)){players=players.filter(x=>x.id!==p.id);save();render()}});document.getElementById('export').onclick=()=>{const blob=new Blob([JSON.stringify(players,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='courtside-watchlist.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};document.getElementById('import').onclick=()=>document.getElementById('file').click();document.getElementById('file').onchange=async e=>{try{const arr=JSON.parse(await e.target.files[0].text());if(!Array.isArray(arr)||arr.some(x=>typeof x.name!=='string'))throw Error('Invalid watchlist');for(const x of arr){addPlayer(x.name,x.team,x.league);const p=players.find(p=>p.name.toLowerCase()===x.name.trim().toLowerCase());if(p&&Array.isArray(x.registrations)){const m=new Map((p.registrations||[]).map(r=>[registrationKey(r),r]));for(const r of x.registrations.filter(validRegistration))if(![...m.values()].some(v=>v.league===r.league&&v.sourceId!==r.sourceId))m.set(registrationKey(r),r);p.registrations=[...m.values()]}}save();render()}catch(err){alert(err.message)}};}
 function edit(id){const p=players.find(x=>x.id===id);const team=prompt('Team (optional)',p.team);if(team===null)return;const league=prompt('League (optional)',p.league);if(league===null)return;p.team=team.trim();p.league=league.trim();save();render();}
 function statNum(g,k){const value=g.stats?.[k];if(value===null||value===undefined||value==='')return null;const n=k==='MIN'?minutesNumber(value):Number(value);return Number.isFinite(n)?n:null;}
 function meanStat(gs,k){const values=gs.map(g=>statNum(g,k)).filter(v=>v!==null);return values.length?(values.reduce((a,b)=>a+b,0)/values.length).toFixed(1):'—';}
@@ -212,14 +212,10 @@ function pendingRegistrations(){
  for(const p of players)for(const r of (p.registrations||[]))if(validRegistration(r)&&!connected.has(registrationKey(r)))pending.set(registrationKey(r),r);
  return [...pending.values()];
 }
-function registrationUrl(rows){
- const safe=rows.filter(validRegistration).slice(0,15).map(({league,sourceId})=>({league,sourceId}));
- return 'https://github.com/glenncurrie-oss/courtside/issues/new?'+new URLSearchParams({title:'[Courtside] Register players',body:JSON.stringify({version:1,players:safe},null,2)});
-}
 function connectionStatus(p){
  const selected=p.registrations||[];
  const registered=(registrationData?.players||[]).filter(r=>selected.some(s=>registrationKey(s)===registrationKey(r)));
- if(selected.some(s=>!registered.some(r=>registrationKey(s)===registrationKey(r))))return 'Registration pending';
+ if(selected.some(s=>!registered.some(r=>registrationKey(s)===registrationKey(r))))return cloudState?'Awaiting automatic stats':'Connect cloud to register';
  if(registered.some(x=>x.syncStatus==='retrying'))return 'Update retrying';
  if(registered.length)return 'Auto-tracking';
  return playerInfo(p.name).games.length?'Tracking':'Not connected';
@@ -227,7 +223,8 @@ function connectionStatus(p){
 function registrationNotice(){
  const pending=pendingRegistrations();
  if(!pending.length)return '';
- return `<div class="card registration-notice"><h3>${pending.length} player connection${pending.length===1?'':'s'} pending</h3><p class="muted">Submit the prefilled request on GitHub once to activate automatic updates. Keep your GitHub account signed in; the request contains public player IDs and is visible in the public repository.</p><a class="reg-button" href="${esc(registrationUrl(pending))}" target="_blank" rel="noopener noreferrer">Register ${Math.min(pending.length,15)} player${pending.length===1?'':'s'} on GitHub ↗</a>${pending.length>15?'<p class="muted">Submit up to 15 at a time; refresh after the action completes before submitting the next group.</p>':''}</div>`;
+ if(!cloudState)return `<div class="card registration-notice"><h3>${pending.length} player connection${pending.length===1?'':'s'} pending</h3><p class="muted">Connect your cloud watchlist in the Players tab once. Your selected player IDs will then be registered automatically.</p><button class="primary" id="go-cloud">Connect cloud watchlist</button></div>`;
+ return `<div class="card registration-notice"><h3>${pending.length} player connection${pending.length===1?'':'s'} awaiting stats</h3><p class="muted">${cloudStatus==='Synced'?'Saved to your cloud watchlist. New registrations are checked approximately every 30 minutes; first collection and publishing may take longer.':'Your selections are saved locally and will register when cloud sync succeeds.'}</p></div>`;
 }
 function mergeRegisteredGames(base,extra){
  const result=new Map();
@@ -305,7 +302,7 @@ function chooseCandidate(p){
  if(other){alert('A different profile with this name is already selected for this competition. Courtside cannot safely combine them.');return;}
  if(!player.registrations.some(x=>registrationKey(x)===registrationKey(p)))player.registrations.push({league:p.league,sourceId:p.sourceId,name:p.name,team:p.team||'',headshot:sourceLink(p.headshot),teamBasis:p.teamBasis||''});
  if(!player.team)player.team=p.team||'';if(!player.league)player.league=p.league;
- save();addState.message=p.name+' added to your watchlist. Submit the registration request to enable background updates.';add();
+ save();addState.message=p.name+' added to your watchlist. '+(cloudState?'The cloud collector will pick up your registration automatically.':'Connect cloud sync once to activate automatic collection.');add();
 }
 function candidateMarkup(p){
  const src=sourceLink(p.headshot);
@@ -322,9 +319,154 @@ function add(){
  document.getElementById('searchBulk').onclick=()=>runSearch([...new Set(document.getElementById('bulk').value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean))].slice(0,15));
  document.getElementById('one').onclick=()=>{rememberAdd();if(!addPlayer(addState.query,addState.team,addState.league)){alert('Enter a new player name.');return;}save();switchTab('players')};
  document.getElementById('many').onclick=()=>{rememberAdd();let added=0;for(const name of addState.bulk.split(/\r?\n/).map(s=>s.trim()).filter(Boolean))if(addPlayer(name))added++;save();alert(added+' names added. Search for their profiles to enable automatic statistics.');switchTab('players')};
+ const go=document.getElementById('go-cloud');if(go)go.onclick=()=>switchTab('players');
  const candidates=new Map(addState.groups.flatMap(g=>g.candidates).map(p=>[registrationKey(p),p]));
  el.querySelectorAll('[data-connect]').forEach(b=>b.onclick=()=>chooseCandidate(candidates.get(b.dataset.connect)));
 }
+const CLOUD_KEY='courtside-cloud-v1';
+const CLOUD_BACKUP='courtside-watchlist-before-cloud-v1';
+let cloudState=null,cloudStatus='',cloudBusy=false,cloudAgain=false,cloudTimer=null,cloudDraftUrl='',cloudDraftKey='';
+function cloneRows(rows){return JSON.parse(JSON.stringify(rows));}
+function configuredWorker(value){
+ try{const u=new URL(String(value).trim());if(u.protocol==='https:'&&u.hostname.endsWith('.workers.dev')&&!u.username&&!u.password&&!u.port&&(!u.pathname||u.pathname==='/')&&!u.search&&!u.hash)return u.origin;}catch{}
+ return null;
+}
+function loadCloudState(){
+ try{
+  const v=JSON.parse(localStorage.getItem(CLOUD_KEY));
+  if(v&&configuredWorker(v.url)&&typeof v.key==='string'&&v.key.length>=32&&Number.isSafeInteger(v.revision)&&Array.isArray(v.base))return v;
+ }catch{}
+ return null;
+}
+cloudState=loadCloudState();
+cloudStatus=cloudState?'Ready to sync':'Not connected';
+function saveCloudState(){if(cloudState)localStorage.setItem(CLOUD_KEY,JSON.stringify(cloudState));else localStorage.removeItem(CLOUD_KEY);}
+function cloudApiError(response){const e=Error(response.status===401?'Pairing key rejected':response.status===503?'Cloudflare service not configured or unavailable':response.status===400?'Watchlist cannot be accepted; check names and profile limits':'Cloud sync returned HTTP '+response.status);e.status=response.status;return e;}
+async function cloudApi(connection,method,data){
+ const url=configuredWorker(connection.url);if(!url)throw Error('Invalid Worker URL');
+ const r=await fetch(url+'/api/watchlist',{method,headers:{Authorization:'Bearer '+connection.key,...(data?{'Content-Type':'application/json'}:{})},body:data?JSON.stringify(data):undefined,credentials:'omit',cache:'no-store',redirect:'error',signal:typeof AbortSignal!=='undefined'&&AbortSignal.timeout?AbortSignal.timeout(15000):undefined});
+ if(!r.ok&&r.status!==409)throw cloudApiError(r);
+ const s=await r.json();if(!Number.isSafeInteger(s.revision)||s.revision<0||!Array.isArray(s.players))throw Error('Invalid cloud response');
+ return {...s,conflict:r.status===409};
+}
+function sameRows(a,b){return JSON.stringify(a)===JSON.stringify(b);}
+function mergeProfileRegistrations(a,b){
+ const regs=new Map();
+ for(const r of [...(a||[]),...(b||[])])if(validRegistration(r)&&!regs.has(r.league))regs.set(r.league,r);
+ return [...regs.values()];
+}
+// Apply only local changes since the last known cloud snapshot to the current
+// remote state. Unchanged local rows never resurrect remotely removed players.
+function applyCloudDelta(base,local,remote){
+ const b=new Map(base.map(p=>[p.id,p])),l=new Map(local.map(p=>[p.id,p])),r=new Map(remote.map(p=>[p.id,cloneRows(p)]));
+ for(const id of b.keys())if(!l.has(id))r.delete(id);
+ for(const [id,p] of l){
+   if(b.has(id)&&sameRows(b.get(id),p))continue;
+   const duplicate=[...r.values()].find(x=>x.id!==id&&x.name.trim().toLowerCase()===p.name.trim().toLowerCase());
+   if(duplicate){
+     r.set(duplicate.id,{...duplicate,team:p.team||duplicate.team,league:p.league||duplicate.league,registrations:mergeProfileRegistrations(duplicate.registrations,p.registrations)});
+   }else{
+     const existing=r.get(id),prior=b.get(id);
+     // Concurrent edits to different registration leagues are combined. Local
+     // explicitly removed registrations stay removed, even on a concurrent edit.
+     if(existing&&prior){
+       const orig=new Map((prior.registrations||[]).map(x=>[registrationKey(x),x]));
+       const cur=new Map((p.registrations||[]).map(x=>[registrationKey(x),x]));
+       const other=new Map((existing.registrations||[]).map(x=>[registrationKey(x),x]));
+       for(const k of orig.keys())if(!cur.has(k))other.delete(k);
+       for(const [k,v] of cur)if(!orig.has(k)||!sameRows(orig.get(k),v)){for(const [ok,ov] of other)if(ov.league===v.league&&ok!==k)other.delete(ok);other.set(k,v);}
+       const merged={...existing};
+       for(const field of ['name','team','league','sourceId'])if(!sameRows(prior[field],p[field]))merged[field]=p[field];
+       r.set(id,{...merged,registrations:[...other.values()]});
+     }else r.set(id,cloneRows(p));
+   }
+ }
+ return [...r.values()];
+}
+function setLocalCloudRows(rows){
+ players=cloneRows(rows);
+ localStorage.setItem(KEY,JSON.stringify(players));
+ if(selected){
+  selected=players.find(p=>p.id===selected.id)||null;
+  if(!selected){selectedProfileGroup=null;tab='players';}
+ }
+}
+function refreshCloudUI(){if(tab==='players'||tab==='add'||selected)render();else summary();}
+function scheduleCloudSync(){
+ if(!cloudState)return;
+ if(!sameRows(cloudState.base,players))cloudStatus='Changes pending';
+ if(cloudBusy){cloudAgain=true;return;}
+ clearTimeout(cloudTimer);cloudTimer=setTimeout(syncCloud,400);
+}
+async function syncCloud(){
+ if(!cloudState)return;
+ if(cloudBusy){cloudAgain=true;return;}
+ cloudBusy=true;const connection=cloudState;const snapshot=cloneRows(players),base=cloneRows(connection.base);
+ let previousStatus=cloudStatus,changed=false;cloudStatus='Syncing…';
+ try{
+  let remote=await cloudApi(connection,'GET');
+  if(cloudState!==connection)return;
+  for(let i=0;i<3;i++){
+   const merged=applyCloudDelta(base,snapshot,remote.players);
+   if(sameRows(merged,remote.players))break;
+   const next=await cloudApi(connection,'PUT',{revision:remote.revision,players:merged});
+   if(cloudState!==connection)return;
+   remote=next;if(!next.conflict)break;
+   if(i===2)throw Error('Another device changed the watchlist; retrying shortly');
+  }
+  // A user may edit the watchlist while network I/O is in progress.
+  // Preserve those edits, then schedule another sync for them.
+  const current=applyCloudDelta(snapshot,players,remote.players);
+  changed=!sameRows(players,current);
+  connection.revision=remote.revision;connection.base=cloneRows(remote.players);
+  cloudStatus=sameRows(current,remote.players)?'Synced':'Changes pending';saveCloudState();
+  if(changed)setLocalCloudRows(current);
+  if(!sameRows(current,remote.players))cloudAgain=true;
+ }catch(error){cloudStatus='Offline / '+error.message;console.warn('Courtside cloud sync could not complete');}
+ finally{
+  cloudBusy=false;
+  if(cloudState===connection&&(changed||previousStatus!==cloudStatus))refreshCloudUI();
+  if(cloudAgain){cloudAgain=false;if(!cloudStatus.startsWith('Offline'))scheduleCloudSync();}
+ }
+}
+async function connectCloud(){
+ if(cloudBusy)return;
+ const url=configuredWorker(cloudDraftUrl),key=cloudDraftKey.trim();
+ if(!url||key.length<32){alert('Enter the full Cloudflare Worker URL and your private APP_KEY.');return;}
+ cloudBusy=true;cloudStatus='Connecting…';refreshCloudUI();
+ const connection={url,key,revision:0,base:[]};
+ try{
+  let remote=await cloudApi(connection,'GET');let snapshot=cloneRows(players);
+  if(remote.revision===0){
+    if(!confirm('Create your shared cloud watchlist from this device’s existing watchlist?')){cloudStatus='Not connected';return;}
+    remote=await cloudApi(connection,'PUT',{revision:remote.revision,players:snapshot});
+    if(remote.conflict)throw Error('Another device has just created the watchlist. Please connect again.');
+  }else{
+    if(!sameRows(snapshot,remote.players)&&!confirm('Load the existing cloud watchlist on this device? A copy of your previous local watchlist will be kept in this browser.')){cloudStatus='Not connected';return;}
+  }
+  localStorage.setItem(CLOUD_BACKUP,JSON.stringify(snapshot));
+  const current=applyCloudDelta(snapshot,players,remote.players);
+  connection.revision=remote.revision;connection.base=cloneRows(remote.players);cloudState=connection;saveCloudState();cloudDraftKey='';cloudDraftUrl='';
+  setLocalCloudRows(current);cloudStatus='Synced';if(!sameRows(current,remote.players))cloudAgain=true;
+ }catch(e){cloudStatus=e.message;alert('Unable to connect: '+e.message);}
+ finally{cloudBusy=false;refreshCloudUI();if(cloudState&&cloudAgain){cloudAgain=false;scheduleCloudSync();}}
+}
+function disconnectCloud(){
+ if(cloudBusy){alert('Please wait for the current sync to finish.');return;}
+ if(!confirm('Disconnect cloud sync on this device? Your local watchlist will remain and the shared cloud watchlist will not be deleted.'))return;
+ clearTimeout(cloudTimer);cloudState=null;saveCloudState();cloudStatus='Not connected';cloudAgain=false;refreshCloudUI();
+}
+function cloudPanel(){
+ if(cloudState)return `<div class="card cloud-panel"><div class="row"><div><h3>Cloud watchlist</h3><div class="muted">${esc(cloudStatus)} · Shared across paired devices</div></div><span class="pill">${cloudStatus==='Synced'?'Connected':'Sync status'}</span></div><div class="actions"><button id="cloud-refresh" ${cloudBusy?'disabled':''}>Sync now</button><button id="cloud-disconnect" ${cloudBusy?'disabled':''}>Disconnect this device</button></div></div>`;
+ return `<div class="card cloud-panel"><h3>Connect your cloud watchlist</h3><p class="muted">Pair this device once. Your player selections will then be saved to Cloudflare and picked up automatically by the collector.</p><label for="cloud-url">Cloudflare Worker URL</label><input id="cloud-url" value="${esc(cloudDraftUrl)}" placeholder="https://courtside-sync.your-subdomain.workers.dev" autocomplete="off"><label for="cloud-key">Private pairing key (APP_KEY)</label><input id="cloud-key" type="password" value="${esc(cloudDraftKey)}" placeholder="Paste your APP_KEY" autocomplete="off"><button id="cloud-connect" class="primary" ${cloudBusy?'disabled':''}>${cloudBusy?'Connecting…':'Connect & sync'}</button><p class="notice">${esc(cloudStatus)} · Your pairing key stays in this browser; it is never added to GitHub.</p></div>`;
+}
+function bindCloudPanel(){
+ const url=document.getElementById('cloud-url'),key=document.getElementById('cloud-key');
+ if(url)url.oninput=()=>cloudDraftUrl=url.value;if(key)key.oninput=()=>cloudDraftKey=key.value;
+ const connect=document.getElementById('cloud-connect'),refresh=document.getElementById('cloud-refresh'),disconnect=document.getElementById('cloud-disconnect');
+ if(connect)connect.onclick=connectCloud;if(refresh)refresh.onclick=syncCloud;if(disconnect)disconnect.onclick=disconnectCloud;
+}
+
 function switchTab(next){tab=next;selected=null;selectedProfileGroup=null;render();}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));render();
 async function loadNba(){try{const r=await fetch('data/nba.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);nbaData=await r.json();document.querySelector('.status').textContent=nbaData.updatedAt?'NBA linked':'Awaiting first sync';}catch(e){document.querySelector('.status').textContent='Offline / no data';}render();}
@@ -345,4 +487,9 @@ async function loadRegistration(){
  render();
 }
 loadRegistration();
+if(cloudState)scheduleCloudSync();
+setInterval(()=>{if(!document.hidden&&cloudState)syncCloud();},60000);
+setInterval(()=>{if(!document.hidden)loadRegistration();},300000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&cloudState)scheduleCloudSync();});
+window.addEventListener('online',()=>{if(cloudState)scheduleCloudSync();});
 </script></body></html>
