@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Courtside opt-in player registration. Public data, owner-approved GitHub issues only."""
+"""Courtside cloud watchlist registry, public basketball data and scheduled collection."""
 import argparse, concurrent.futures, datetime as dt, json, os, re, sys, urllib.parse, urllib.request
 from pathlib import Path
 
@@ -11,8 +11,6 @@ DIRECTORY = DATA / 'au_player_directory.json'
 CACHE = DATA / 'au_registration_cache.json'
 ESPN = {'NBA':'nba','WNBA':'wnba','NCAA MBB':'mens-college-basketball','NCAA WBB':'womens-college-basketball'}
 AU = {'NBL':'nbl','WNBL':'wnbl'}
-TITLE = '[Courtside] Register players'
-OWNER = 'glenncurrie-oss'
 MAX_PLAYERS = 100
 UTC = dt.timezone.utc
 FIELDS = {'MIN':'minutes','PTS':'points','REB':'rebounds','AST':'assists','STL':'steals','BLK':'blocks','TO':'turnovers'}
@@ -45,15 +43,11 @@ def date(value):
 def key(row):
     return row['league']+':'+str(row['sourceId'])
 
-def validate_request(body):
-    """No arbitrary URLs, shell text, names or executable input can enter registry."""
-    if not isinstance(body,str) or len(body)>10000:raise ValueError('Invalid request size')
-    obj=json.loads(body)
-    if not isinstance(obj,dict) or obj.get('version')!=1 or not isinstance(obj.get('players'),list) or not 1<=len(obj['players'])<=15:
-        raise ValueError('Expected 1–15 selected player IDs')
+def validate_registry(rows):
+    if not isinstance(rows,list) or len(rows)>MAX_PLAYERS:raise ValueError('Invalid cloud registry size')
     out={}
-    for p in obj['players']:
-        if not isinstance(p,dict):raise ValueError('Malformed player')
+    for p in rows:
+        if not isinstance(p,dict):raise ValueError('Malformed registration')
         league=p.get('league'); ident=p.get('sourceId')
         if not isinstance(league,str) or not isinstance(ident,str):raise ValueError('Invalid player ID')
         if league in ESPN:
@@ -62,23 +56,31 @@ def validate_request(body):
             if not UUID.fullmatch(ident):raise ValueError('Invalid Australian athlete ID')
         else:raise ValueError('Unsupported league')
         out[league+':'+ident]={'league':league,'sourceId':ident}
-    return list(out.values())
+    return out
 
-def owner_issue(issue):
-    return isinstance(issue,dict) and issue.get('title')==TITLE and (issue.get('user') or {}).get('login','').lower()==OWNER and issue.get('author_association')=='OWNER' and 'pull_request' not in issue
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,*args,**kwargs):
+        return None
 
-def open_requests():
-    token=os.environ.get('GH_TOKEN')
-    if not token:return []
-    repo=os.environ.get('GITHUB_REPOSITORY','')
-    if repo.lower()!=OWNER+'/courtside':raise ValueError('Unexpected repository')
-    all_issues=[]
-    for page in range(1,6):
-        rows=fetch(f'https://api.github.com/repos/{repo}/issues?state=open&per_page=100&page={page}',token)
-        if not isinstance(rows,list):raise ValueError('Issue list unavailable')
-        all_issues.extend(x for x in rows if owner_issue(x))
-        if len(rows)<100:break
-    return all_issues
+def fetch_cloud_registry():
+    """The separate collector key is read-only; never print it or use redirects."""
+    try:
+        cfg=json.loads(os.environ.get('COURTSIDE_SYNC_CONFIG',''))
+        u=urllib.parse.urlsplit(cfg['url']); secret=cfg['key']
+        if u.scheme!='https' or not u.hostname or not u.hostname.endswith('.workers.dev') or u.username or u.password or u.port or u.path not in ('','/') or u.query or u.fragment or not isinstance(secret,str) or not 32<=len(secret)<=256 or any(c.isspace() for c in secret):
+            raise ValueError()
+    except Exception:
+        raise ValueError('Configure the COURTSIDE_SYNC_CONFIG Actions secret with your Worker URL and read-only key') from None
+    url=f'https://{u.hostname}/api/registry'
+    request=urllib.request.Request(url,headers={'Authorization':'Bearer '+secret,'User-Agent':'Courtside-collector/2.0','Accept':'application/json'})
+    try:
+        with urllib.request.build_opener(NoRedirect()).open(request,timeout=20) as response:
+            data=json.load(response)
+        if not isinstance(data,dict) or type(data.get('revision')) is not int or data['revision']<0:
+            raise ValueError()
+        return validate_registry(data.get('players')),data['revision']
+    except Exception:
+        raise RuntimeError('Cloud registry unavailable or invalid; previous data left untouched. Check Worker URL, D1 binding and sync key.') from None
 
 def espn_profile(row):
     slug=ESPN[row['league']]
@@ -287,9 +289,21 @@ def merge_games(old,new):
     return list({(g['league'],str(g.get('sourcePlayerId')),str(g.get('matchId') or g['id'])):g for g in old+new}.values())
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--backfill',action='store_true');ap.add_argument('--no-issues',action='store_true');args=ap.parse_args()
+    ap=argparse.ArgumentParser()
+    ap.add_argument('--backfill',action='store_true')
+    ap.add_argument('--force',action='store_true')
+    args=ap.parse_args()
     now=dt.datetime.now(UTC); year=au_year(now); errors=[]
-    old=read(FEED,{'players':[],'games':[],'upcoming':[]}); registry={key(p):p for p in read(REGISTRY,{'players':[]})['players']}
+    registry, revision=fetch_cloud_registry()
+    old=read(FEED,{'players':[],'games':[],'upcoming':[]})
+    previous_registry={key(p):p for p in read(REGISTRY,{'players':[]})['players']}
+    # Check registrations every 30 minutes; refresh unchanged data at most every 6 hours.
+    last=date(old.get('updatedAt'))
+    if not (args.force or args.backfill or set(registry)!=set(previous_registry) or not last or now-last>=dt.timedelta(hours=6)):
+        retrying=any(p.get('syncStatus')=='retrying' for p in old['players']) or any(pk not in {key(p) for p in old['players']} for pk in registry)
+        if not retrying:
+            print(f'Cloud registry checked (revision {revision}): {len(registry)} active profiles, no changes; next regular refresh within six hours.')
+            return
     cache=read(CACHE,{'matches':{}})['matches']
     # Keep current and previous season cache only; verified registered history stays in FEED.
     cache={k:v for k,v in cache.items() if v and date(v[0].get('lastSeen')) and au_year(date(v[0]['lastSeen']))>=year-1}
@@ -301,34 +315,19 @@ def main():
             directory.update(au_catalog(cache,league,year))
         except Exception as e:
             errors.append(f'{league} directory: {e}')
-            # Keep the last good directory, but never use a stale schedule as fresh.
             directory.update({key(p):p for p in read(DIRECTORY,{'players':[]})['players'] if p['league']==league})
-    profiles={key(p):p for p in old['players']}; closed=[]
-    if not args.no_issues:
-        for issue in open_requests():
-            try:
-                requested=validate_request(issue['body'])
-                if len(set(registry)|{key(r) for r in requested})>MAX_PLAYERS:raise ValueError('Registry limit reached')
-                verified=[]
-                for row in requested:
-                    if key(row) in registry:continue
-                    profile=espn_profile(row) if row['league'] in ESPN else directory.get(key(row))
-                    if not profile:raise ValueError('Player ID not found in official directory')
-                    # Existing UI is name based: reject same-name different IDs in one league.
-                    if any(p['league']==profile['league'] and p['name'].casefold()==profile['name'].casefold() and key(p)!=key(profile) for p in list(profiles.values())+verified):
-                        raise ValueError('Ambiguous duplicate name; needs manual review')
-                    verified.append(profile)
-                for p in verified:
-                    registry[key(p)]={'league':p['league'],'sourceId':p['sourceId']}
-                    profiles[key(p)]=p
-                closed.append(int(issue['number']))
-            except Exception as e:errors.append(f'Registration issue #{issue.get("number")}: {e}')
-    games=old['games']; fixtures=[]; schedule_cache={}; previous={key(p):p for p in old['players']}
+    previous={key(p):p for p in old['players']}
+    profiles={pk:p for pk,p in previous.items() if pk in registry}
+    games=old['games']; fixtures=[]; schedule_cache={}
     for pk,row in registry.items():
-        prev=previous.get(pk); profile=profiles.get(pk)
+        prev=previous.get(pk)
+        profile=profiles.get(pk)
         try:
-            profile=espn_profile(row) if row['league'] in ESPN else directory.get(pk)
-            if not profile:raise ValueError('Verified current-season player entry unavailable')
+            verified=espn_profile(row) if row['league'] in ESPN else directory.get(pk)
+            if not verified:raise ValueError('Verified current-season player entry unavailable')
+            if any(p['league']==verified['league'] and p['name'].casefold()==verified['name'].casefold() and key(p)!=pk for p in profiles.values()):
+                raise ValueError('Identical player names need manual review')
+            profile=verified
             if row['league'] in ESPN:
                 g,f=espn_collect(profile,prev,now,schedule_cache,errors,args.backfill)
             else:
@@ -341,12 +340,10 @@ def main():
             errors.append(f'{pk}: {e}')
             if profile:profiles[pk]={**profile,'syncStatus':'retrying'}
         fixtures.extend(g for g in old['upcoming'] if g['league']==row['league'] and str(g.get('sourcePlayerId'))==row['sourceId'] and date(g.get('date')) and date(g['date'])>=now)
-    # New backfilled Australian matches may reveal more players.
     for league in schedules:directory.update(au_catalog(cache,league,year))
     write(CACHE,{'matches':cache});write(DIRECTORY,{'updatedAt':nowstr(now),'players':sorted(directory.values(),key=lambda p:(p['league'],p['name']))})
-    write(REGISTRY,{'players':list(registry.values())})
+    write(REGISTRY,{'players':list(registry.values()),'cloudRevision':revision})
     write(FEED,{'updatedAt':nowstr(now),'players':list(profiles.values()),'games':sorted(games,key=lambda g:g['date'],reverse=True),'upcoming':sorted(fixtures,key=lambda g:g['date']),'warnings':errors[:100]})
-    Path(os.environ.get('RUNNER_TEMP','/tmp'),'courtside-closed-issues.txt').write_text(''.join(str(n)+'\n' for n in closed))
-    print(f'Registration: {len(registry)} players; {len(directory)} Australian directory entries; {len(games)} game logs; {len(fixtures)} upcoming; {len(errors)} warnings')
+    print(f'Cloud registry revision {revision}: {len(registry)} active profiles; {len(directory)} Australian directory entries; {len(games)} stored game logs; {len(fixtures)} upcoming; {len(errors)} warnings')
     for e in errors[:15]:print('Warning:',e)
 if __name__=='__main__':main()
