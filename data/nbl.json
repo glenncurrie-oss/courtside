@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updatedAt": "2026-12-31T00:53:58Z",
+  "updatedAt": "2027-01-01T01:40:31Z",
   "source": "https://schedule.nbl.com.au/api/calendar/schedule?league=nbl&limit=500&offset=0&year=2026",
   "playerProfiles": [
     {
