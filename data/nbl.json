@@ -1,7 +1,7 @@
 {
   "league": "NBL",
   "season": "2026-27",
-  "updatedAt": "2027-01-01T01:40:31Z",
+  "updatedAt": "2027-01-02T01:42:05Z",
   "source": "https://schedule.nbl.com.au/api/calendar/schedule?league=nbl&limit=500&offset=0&year=2026",
   "playerProfiles": [
     {
@@ -18,6 +18,58 @@
     }
   ],
   "games": [
+    {
+      "player": "Joshua Bannan",
+      "league": "NBL",
+      "team": "Tasmania JackJumpers",
+      "opponent": "Perth Wildcats",
+      "home": true,
+      "date": "2027-01-01T08:30:00Z",
+      "status": "Final",
+      "venue": "MyState Bank Arena",
+      "round": "15",
+      "season": "2026-27",
+      "matchId": "378eac70-58ad-11f1-89d4-c958368c756f",
+      "id": "nbl:378eac70-58ad-11f1-89d4-c958368c756f:joshua-bannan",
+      "broadcast": {
+        "providers": [
+          "Disney+",
+          "9Now"
+        ],
+        "market": "AU",
+        "status": "verified",
+        "sourceUrl": "https://schedule.nbl.com.au/api/calendar/schedule?league=nbl&limit=500&offset=0&year=2026",
+        "note": "Official NBL game-specific listings; team fixtures do not guarantee participation."
+      },
+      "teamScore": 69,
+      "opponentScore": 96,
+      "stats": {
+        "PTS": 10,
+        "REB": 4,
+        "AST": 1,
+        "MIN": "19:24",
+        "STL": 0,
+        "BLK": 0,
+        "TO": 1,
+        "FGM": 3,
+        "FGA": 9,
+        "3PM": 1,
+        "3PA": 2,
+        "FTM": 3,
+        "FTA": 4
+      },
+      "fieldGoalsMade": 3,
+      "fieldGoalsAttempted": 9,
+      "threePointsMade": 1,
+      "threePointsAttempted": 2,
+      "freeThrowsMade": 3,
+      "freeThrowsAttempted": 4,
+      "headshot": "https://images.dc.connect.sportradar.com/b1sjj/5359c23ff63740f0b1bdc0c62fb37385?size=800&format=webp",
+      "source": "https://schedule.nbl.com.au/api/calendar/match?match=378eac70-58ad-11f1-89d4-c958368c756f&league=nbl",
+      "sourcePlayerId": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+      "officialPlayerName": "Josh Bannan",
+      "seasonType": "regular"
+    },
     {
       "player": "Joshua Bannan",
       "league": "NBL",
@@ -4876,30 +4928,6 @@
       "player": "Joshua Bannan",
       "league": "NBL",
       "team": "Tasmania JackJumpers",
-      "opponent": "Perth Wildcats",
-      "home": true,
-      "date": "2027-01-01T08:30:00Z",
-      "status": "Scheduled",
-      "venue": "MyState Bank Arena",
-      "round": "15",
-      "season": "2026-27",
-      "matchId": "378eac70-58ad-11f1-89d4-c958368c756f",
-      "id": "nbl:378eac70-58ad-11f1-89d4-c958368c756f:joshua-bannan",
-      "broadcast": {
-        "providers": [
-          "Disney+",
-          "9Now"
-        ],
-        "market": "AU",
-        "status": "verified",
-        "sourceUrl": "https://schedule.nbl.com.au/api/calendar/schedule?league=nbl&limit=500&offset=0&year=2026",
-        "note": "Official NBL game-specific listings; team fixtures do not guarantee participation."
-      }
-    },
-    {
-      "player": "Joshua Bannan",
-      "league": "NBL",
-      "team": "Tasmania JackJumpers",
       "opponent": "Sydney Kings",
       "home": false,
       "date": "2027-01-04T08:30:00Z",
@@ -5218,6 +5246,7 @@
     "3763a871-58ad-11f1-bb01-15ea51636534",
     "37726ee0-58ad-11f1-8d86-85bf0639ac6b",
     "37754382-58ad-11f1-a2bf-754528413e51",
+    "378eac70-58ad-11f1-89d4-c958368c756f",
     "37c8878a-a503-11f1-949b-c5f9a40c90fb",
     "3d09795f-58a7-11f1-aed3-b7a799a5060e",
     "3f222054-4114-11f0-92a2-13101ae268c9",
