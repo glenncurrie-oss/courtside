@@ -1,11 +1,69 @@
 {
   "source": "ESPN NCAA endpoints (unofficial)",
-  "updatedAt": "2027-01-01T13:57:39.825954+00:00",
+  "updatedAt": "2027-01-02T12:38:15.837476+00:00",
   "players": [
     "Monique Bobongie",
     "Dallas Loughridge"
   ],
   "games": [
+    {
+      "id": "401922066",
+      "player": "Monique Bobongie",
+      "league": "NCAA WBB",
+      "date": "2027-01-01T19:00Z",
+      "team": "Michigan State Spartans",
+      "opponent": "Iowa Hawkeyes",
+      "teamScore": "67",
+      "opponentScore": "75",
+      "home": true,
+      "status": "post",
+      "stats": {
+        "MIN": "21",
+        "PTS": "6",
+        "FG": "2-10",
+        "3PT": "2-7",
+        "FT": "0-0",
+        "REB": "2",
+        "AST": "1",
+        "TO": "1",
+        "STL": "1",
+        "BLK": "1",
+        "OREB": "1",
+        "DREB": "1",
+        "PF": "2"
+      },
+      "athleteId": "5456282",
+      "headshot": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5456282.png"
+    },
+    {
+      "id": "401922067",
+      "player": "Dallas Loughridge",
+      "league": "NCAA WBB",
+      "date": "2027-01-01T17:00Z",
+      "team": "Michigan Wolverines",
+      "opponent": "Purdue Boilermakers",
+      "teamScore": "81",
+      "opponentScore": "53",
+      "home": false,
+      "status": "post",
+      "stats": {
+        "MIN": "39",
+        "PTS": "14",
+        "FG": "6-12",
+        "3PT": "2-7",
+        "FT": "0-0",
+        "REB": "3",
+        "AST": "3",
+        "TO": "3",
+        "STL": "4",
+        "BLK": "0",
+        "OREB": "1",
+        "DREB": "2",
+        "PF": "2"
+      },
+      "athleteId": "5455230",
+      "headshot": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5455230.png"
+    },
     {
       "id": "401921857",
       "player": "Monique Bobongie",
@@ -733,26 +791,6 @@
     }
   ],
   "upcoming": [
-    {
-      "id": "401922067",
-      "player": "Dallas Loughridge",
-      "league": "NCAA WBB",
-      "date": "2027-01-01T17:00Z",
-      "team": "Michigan Wolverines",
-      "opponent": "Purdue Boilermakers",
-      "home": false,
-      "status": "pre"
-    },
-    {
-      "id": "401922066",
-      "player": "Monique Bobongie",
-      "league": "NCAA WBB",
-      "date": "2027-01-01T19:00Z",
-      "team": "Michigan State Spartans",
-      "opponent": "Iowa Hawkeyes",
-      "home": true,
-      "status": "pre"
-    },
     {
       "id": "401922082",
       "player": "Dallas Loughridge",
