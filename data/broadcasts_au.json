@@ -1,239 +1,8 @@
 {
   "market": "AU",
   "league": "NBA",
-  "updatedAt": "2027-01-01T00:47:03Z",
+  "updatedAt": "2027-01-02T00:47:38Z",
   "verified": [
-    {
-      "espnEventId": "401910232",
-      "date": "2027-01-01T01:00Z",
-      "homeTeam": "New Orleans Pelicans",
-      "awayTeam": "Los Angeles Lakers",
-      "providers": [
-        "NBA League Pass"
-      ],
-      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
-      "league": "NBA",
-      "market": "AU",
-      "status": "verified",
-      "verificationMethod": "nba_international_league_pass_policy",
-      "additionalSources": [],
-      "evidence": [
-        {
-          "espnEventId": "401910232",
-          "date": "2027-01-01T01:00Z",
-          "homeTeam": "New Orleans Pelicans",
-          "awayTeam": "Los Angeles Lakers",
-          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
-          "league": "NBA",
-          "market": "AU",
-          "status": "verified",
-          "verificationMethod": "nba_international_league_pass_policy",
-          "providers": [
-            "NBA League Pass"
-          ]
-        }
-      ]
-    },
-    {
-      "espnEventId": "401910233",
-      "date": "2027-01-01T01:00Z",
-      "homeTeam": "Oklahoma City Thunder",
-      "awayTeam": "Miami Heat",
-      "providers": [
-        "NBA League Pass"
-      ],
-      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
-      "league": "NBA",
-      "market": "AU",
-      "status": "verified",
-      "verificationMethod": "nba_international_league_pass_policy",
-      "additionalSources": [],
-      "evidence": [
-        {
-          "espnEventId": "401910233",
-          "date": "2027-01-01T01:00Z",
-          "homeTeam": "Oklahoma City Thunder",
-          "awayTeam": "Miami Heat",
-          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
-          "league": "NBA",
-          "market": "AU",
-          "status": "verified",
-          "verificationMethod": "nba_international_league_pass_policy",
-          "providers": [
-            "NBA League Pass"
-          ]
-        }
-      ]
-    },
-    {
-      "espnEventId": "401910234",
-      "date": "2027-01-01T02:00Z",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "New York Knicks",
-      "providers": [
-        "NBA League Pass",
-        "ESPN/Disney+"
-      ],
-      "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798722000000&endDate=1798808399999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
-      "league": "NBA",
-      "market": "AU",
-      "status": "verified",
-      "verificationMethod": "foxtel_epg_team_and_time",
-      "channel": "ESPN2",
-      "programTitle": "Live: NBA Thursday: Suns vs. Knicks",
-      "episodeTitle": "Suns vs. Knicks",
-      "broadcastStart": "2027-01-01T02:00:00Z",
-      "disneySourceUrl": "https://www.disneyplus.com/en-au/explore/articles/where-to-watch-nba",
-      "additionalSources": [
-        {
-          "provider": "NBA League Pass",
-          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
-          "channel": null
-        }
-      ],
-      "evidence": [
-        {
-          "espnEventId": "401910234",
-          "date": "2027-01-01T02:00Z",
-          "homeTeam": "Phoenix Suns",
-          "awayTeam": "New York Knicks",
-          "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798722000000&endDate=1798808399999&regionId=8336",
-          "checkedAt": "2027-01-01T00:47:03Z",
-          "league": "NBA",
-          "market": "AU",
-          "status": "verified",
-          "verificationMethod": "foxtel_epg_team_and_time",
-          "channel": "ESPN2",
-          "programTitle": "Live: NBA Thursday: Suns vs. Knicks",
-          "episodeTitle": "Suns vs. Knicks",
-          "broadcastStart": "2027-01-01T02:00:00Z",
-          "disneySourceUrl": "https://www.disneyplus.com/en-au/explore/articles/where-to-watch-nba",
-          "providers": [
-            "ESPN/Disney+"
-          ]
-        },
-        {
-          "espnEventId": "401910234",
-          "date": "2027-01-01T02:00Z",
-          "homeTeam": "Phoenix Suns",
-          "awayTeam": "New York Knicks",
-          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
-          "league": "NBA",
-          "market": "AU",
-          "status": "verified",
-          "verificationMethod": "nba_international_league_pass_policy",
-          "providers": [
-            "NBA League Pass"
-          ]
-        }
-      ]
-    },
-    {
-      "espnEventId": "401910235",
-      "date": "2027-01-01T22:00Z",
-      "homeTeam": "Washington Wizards",
-      "awayTeam": "San Antonio Spurs",
-      "providers": [
-        "NBA League Pass"
-      ],
-      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
-      "league": "NBA",
-      "market": "AU",
-      "status": "verified",
-      "verificationMethod": "nba_international_league_pass_policy",
-      "additionalSources": [],
-      "evidence": [
-        {
-          "espnEventId": "401910235",
-          "date": "2027-01-01T22:00Z",
-          "homeTeam": "Washington Wizards",
-          "awayTeam": "San Antonio Spurs",
-          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
-          "league": "NBA",
-          "market": "AU",
-          "status": "verified",
-          "verificationMethod": "nba_international_league_pass_policy",
-          "providers": [
-            "NBA League Pass"
-          ]
-        }
-      ]
-    },
-    {
-      "espnEventId": "401910236",
-      "date": "2027-01-02T00:30Z",
-      "homeTeam": "Detroit Pistons",
-      "awayTeam": "Orlando Magic",
-      "providers": [
-        "NBA League Pass"
-      ],
-      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
-      "league": "NBA",
-      "market": "AU",
-      "status": "verified",
-      "verificationMethod": "nba_international_league_pass_policy",
-      "additionalSources": [],
-      "evidence": [
-        {
-          "espnEventId": "401910236",
-          "date": "2027-01-02T00:30Z",
-          "homeTeam": "Detroit Pistons",
-          "awayTeam": "Orlando Magic",
-          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
-          "league": "NBA",
-          "market": "AU",
-          "status": "verified",
-          "verificationMethod": "nba_international_league_pass_policy",
-          "providers": [
-            "NBA League Pass"
-          ]
-        }
-      ]
-    },
-    {
-      "espnEventId": "401910237",
-      "date": "2027-01-02T00:30Z",
-      "homeTeam": "Toronto Raptors",
-      "awayTeam": "LA Clippers",
-      "providers": [
-        "NBA League Pass"
-      ],
-      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
-      "league": "NBA",
-      "market": "AU",
-      "status": "verified",
-      "verificationMethod": "nba_international_league_pass_policy",
-      "additionalSources": [],
-      "evidence": [
-        {
-          "espnEventId": "401910237",
-          "date": "2027-01-02T00:30Z",
-          "homeTeam": "Toronto Raptors",
-          "awayTeam": "LA Clippers",
-          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
-          "league": "NBA",
-          "market": "AU",
-          "status": "verified",
-          "verificationMethod": "nba_international_league_pass_policy",
-          "providers": [
-            "NBA League Pass"
-          ]
-        }
-      ]
-    },
     {
       "espnEventId": "401910238",
       "date": "2027-01-02T01:00Z",
@@ -244,7 +13,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798808400000&endDate=1798894799999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -258,7 +27,7 @@
         {
           "provider": "NBA League Pass",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "channel": null
         }
       ],
@@ -269,7 +38,7 @@
           "homeTeam": "Milwaukee Bucks",
           "awayTeam": "Philadelphia 76ers",
           "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798808400000&endDate=1798894799999&regionId=8336",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -289,7 +58,7 @@
           "homeTeam": "Milwaukee Bucks",
           "awayTeam": "Philadelphia 76ers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -309,7 +78,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -322,7 +91,7 @@
           "homeTeam": "Houston Rockets",
           "awayTeam": "Dallas Mavericks",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -342,7 +111,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -355,7 +124,7 @@
           "homeTeam": "Utah Jazz",
           "awayTeam": "Boston Celtics",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -375,7 +144,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -388,7 +157,7 @@
           "homeTeam": "Charlotte Hornets",
           "awayTeam": "Cleveland Cavaliers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -408,7 +177,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -421,7 +190,7 @@
           "homeTeam": "Denver Nuggets",
           "awayTeam": "New York Knicks",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -441,7 +210,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -454,7 +223,7 @@
           "homeTeam": "Indiana Pacers",
           "awayTeam": "Minnesota Timberwolves",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -474,7 +243,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -487,7 +256,7 @@
           "homeTeam": "New Orleans Pelicans",
           "awayTeam": "Miami Heat",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -507,7 +276,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -520,7 +289,7 @@
           "homeTeam": "Atlanta Hawks",
           "awayTeam": "Dallas Mavericks",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -541,7 +310,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1798894800000&endDate=1798981199999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -555,7 +324,7 @@
         {
           "provider": "NBA League Pass",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "channel": null
         }
       ],
@@ -566,7 +335,7 @@
           "homeTeam": "Chicago Bulls",
           "awayTeam": "Los Angeles Lakers",
           "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1798894800000&endDate=1798981199999&regionId=8336",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -586,7 +355,7 @@
           "homeTeam": "Chicago Bulls",
           "awayTeam": "Los Angeles Lakers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -606,7 +375,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -619,7 +388,7 @@
           "homeTeam": "Oklahoma City Thunder",
           "awayTeam": "Utah Jazz",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -639,7 +408,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -652,7 +421,7 @@
           "homeTeam": "Golden State Warriors",
           "awayTeam": "Brooklyn Nets",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -672,7 +441,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -685,7 +454,7 @@
           "homeTeam": "Phoenix Suns",
           "awayTeam": "Sacramento Kings",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -705,7 +474,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -718,7 +487,7 @@
           "homeTeam": "Portland Trail Blazers",
           "awayTeam": "Boston Celtics",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -738,7 +507,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -751,7 +520,7 @@
           "homeTeam": "Denver Nuggets",
           "awayTeam": "Detroit Pistons",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -771,7 +540,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -784,7 +553,7 @@
           "homeTeam": "Milwaukee Bucks",
           "awayTeam": "Charlotte Hornets",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -804,7 +573,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -817,7 +586,7 @@
           "homeTeam": "Orlando Magic",
           "awayTeam": "Memphis Grizzlies",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -837,7 +606,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -850,7 +619,7 @@
           "homeTeam": "Toronto Raptors",
           "awayTeam": "Los Angeles Lakers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -870,7 +639,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -883,7 +652,7 @@
           "homeTeam": "Washington Wizards",
           "awayTeam": "LA Clippers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -903,7 +672,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -916,7 +685,7 @@
           "homeTeam": "Houston Rockets",
           "awayTeam": "Cleveland Cavaliers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -936,7 +705,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -949,7 +718,7 @@
           "homeTeam": "Minnesota Timberwolves",
           "awayTeam": "San Antonio Spurs",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -970,7 +739,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798981200000&endDate=1799067599999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -984,7 +753,7 @@
         {
           "provider": "NBA League Pass",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "channel": null
         }
       ],
@@ -995,7 +764,7 @@
           "homeTeam": "Oklahoma City Thunder",
           "awayTeam": "Sacramento Kings",
           "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798981200000&endDate=1799067599999&regionId=8336",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1015,7 +784,7 @@
           "homeTeam": "Oklahoma City Thunder",
           "awayTeam": "Sacramento Kings",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1036,7 +805,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799067600000&endDate=1799153999999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1050,7 +819,7 @@
         {
           "provider": "NBA League Pass",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "channel": null
         }
       ],
@@ -1061,7 +830,7 @@
           "homeTeam": "Indiana Pacers",
           "awayTeam": "Chicago Bulls",
           "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799067600000&endDate=1799153999999&regionId=8336",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1081,7 +850,7 @@
           "homeTeam": "Indiana Pacers",
           "awayTeam": "Chicago Bulls",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1101,7 +870,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1114,7 +883,7 @@
           "homeTeam": "Philadelphia 76ers",
           "awayTeam": "Atlanta Hawks",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1134,7 +903,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1147,7 +916,7 @@
           "homeTeam": "New Orleans Pelicans",
           "awayTeam": "Dallas Mavericks",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1167,7 +936,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1180,7 +949,7 @@
           "homeTeam": "Phoenix Suns",
           "awayTeam": "Boston Celtics",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1200,7 +969,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1213,7 +982,7 @@
           "homeTeam": "Utah Jazz",
           "awayTeam": "Brooklyn Nets",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1234,7 +1003,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799067600000&endDate=1799153999999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1248,7 +1017,7 @@
         {
           "provider": "NBA League Pass",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "channel": null
         }
       ],
@@ -1259,7 +1028,7 @@
           "homeTeam": "Portland Trail Blazers",
           "awayTeam": "New York Knicks",
           "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799067600000&endDate=1799153999999&regionId=8336",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1279,7 +1048,7 @@
           "homeTeam": "Portland Trail Blazers",
           "awayTeam": "New York Knicks",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1299,7 +1068,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1312,7 +1081,7 @@
           "homeTeam": "Charlotte Hornets",
           "awayTeam": "Atlanta Hawks",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1332,7 +1101,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1345,7 +1114,7 @@
           "homeTeam": "Cleveland Cavaliers",
           "awayTeam": "Toronto Raptors",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1365,7 +1134,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1378,7 +1147,7 @@
           "homeTeam": "Orlando Magic",
           "awayTeam": "LA Clippers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1398,7 +1167,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1411,7 +1180,7 @@
           "homeTeam": "Washington Wizards",
           "awayTeam": "Los Angeles Lakers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1431,7 +1200,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1444,7 +1213,7 @@
           "homeTeam": "Miami Heat",
           "awayTeam": "Memphis Grizzlies",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1465,7 +1234,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1799154000000&endDate=1799240399999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1479,7 +1248,7 @@
         {
           "provider": "NBA League Pass",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "channel": null
         }
       ],
@@ -1490,7 +1259,7 @@
           "homeTeam": "Houston Rockets",
           "awayTeam": "Minnesota Timberwolves",
           "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1799154000000&endDate=1799240399999&regionId=8336",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1510,7 +1279,7 @@
           "homeTeam": "Houston Rockets",
           "awayTeam": "Minnesota Timberwolves",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1530,7 +1299,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1543,7 +1312,7 @@
           "homeTeam": "Chicago Bulls",
           "awayTeam": "Milwaukee Bucks",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1564,7 +1333,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799154000000&endDate=1799240399999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1578,7 +1347,7 @@
         {
           "provider": "NBA League Pass",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "channel": null
         }
       ],
@@ -1589,7 +1358,7 @@
           "homeTeam": "Denver Nuggets",
           "awayTeam": "Phoenix Suns",
           "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799154000000&endDate=1799240399999&regionId=8336",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1609,7 +1378,7 @@
           "homeTeam": "Denver Nuggets",
           "awayTeam": "Phoenix Suns",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1629,7 +1398,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1642,7 +1411,7 @@
           "homeTeam": "Sacramento Kings",
           "awayTeam": "Detroit Pistons",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1663,7 +1432,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1799240400000&endDate=1799326799999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1677,7 +1446,7 @@
         {
           "provider": "NBA League Pass",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "channel": null
         }
       ],
@@ -1688,7 +1457,7 @@
           "homeTeam": "Philadelphia 76ers",
           "awayTeam": "Oklahoma City Thunder",
           "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1799240400000&endDate=1799326799999&regionId=8336",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1708,7 +1477,7 @@
           "homeTeam": "Philadelphia 76ers",
           "awayTeam": "Oklahoma City Thunder",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1728,7 +1497,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1741,7 +1510,7 @@
           "homeTeam": "Brooklyn Nets",
           "awayTeam": "Utah Jazz",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1761,7 +1530,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1774,7 +1543,7 @@
           "homeTeam": "New Orleans Pelicans",
           "awayTeam": "Portland Trail Blazers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1794,7 +1563,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1807,7 +1576,7 @@
           "homeTeam": "San Antonio Spurs",
           "awayTeam": "Indiana Pacers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1828,7 +1597,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1799240400000&endDate=1799326799999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1842,7 +1611,7 @@
         {
           "provider": "NBA League Pass",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "channel": null
         }
       ],
@@ -1853,7 +1622,7 @@
           "homeTeam": "Golden State Warriors",
           "awayTeam": "New York Knicks",
           "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1799240400000&endDate=1799326799999&regionId=8336",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1873,7 +1642,7 @@
           "homeTeam": "Golden State Warriors",
           "awayTeam": "New York Knicks",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1893,7 +1662,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1906,7 +1675,7 @@
           "homeTeam": "Atlanta Hawks",
           "awayTeam": "Indiana Pacers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1926,7 +1695,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1939,7 +1708,7 @@
           "homeTeam": "Charlotte Hornets",
           "awayTeam": "Denver Nuggets",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1959,7 +1728,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -1972,7 +1741,7 @@
           "homeTeam": "Orlando Magic",
           "awayTeam": "Cleveland Cavaliers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -1992,7 +1761,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -2005,7 +1774,7 @@
           "homeTeam": "Washington Wizards",
           "awayTeam": "Oklahoma City Thunder",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -2026,19 +1795,19 @@
         "Prime Video"
       ],
       "sourceUrl": "https://www.nba.com/news/every-nba-game-on-prime-video-in-2026-27",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
-      "verificationMethod": "official_prime_schedule_global_rights",
+      "verificationMethod": "official_prime_schedule_global_rights_smw",
       "rightsSourceUrl": "https://www.aboutamazon.com.au/news/entertainment/prime-video-reaches-a-landmark-11-year-streaming-deal-with-the-nba-and-the-wnba",
-      "smwSourceUrl": null,
-      "smwCorroborated": false,
+      "smwSourceUrl": "https://www.sportsmediawatch.com/tv-schedules/nba-tv-schedule/",
+      "smwCorroborated": true,
       "additionalSources": [
         {
           "provider": "NBA League Pass",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "channel": null
         }
       ],
@@ -2049,14 +1818,14 @@
           "homeTeam": "Toronto Raptors",
           "awayTeam": "Minnesota Timberwolves",
           "sourceUrl": "https://www.nba.com/news/every-nba-game-on-prime-video-in-2026-27",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
-          "verificationMethod": "official_prime_schedule_global_rights",
+          "verificationMethod": "official_prime_schedule_global_rights_smw",
           "rightsSourceUrl": "https://www.aboutamazon.com.au/news/entertainment/prime-video-reaches-a-landmark-11-year-streaming-deal-with-the-nba-and-the-wnba",
-          "smwSourceUrl": null,
-          "smwCorroborated": false,
+          "smwSourceUrl": "https://www.sportsmediawatch.com/tv-schedules/nba-tv-schedule/",
+          "smwCorroborated": true,
           "providers": [
             "Prime Video"
           ]
@@ -2067,7 +1836,7 @@
           "homeTeam": "Toronto Raptors",
           "awayTeam": "Minnesota Timberwolves",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -2087,7 +1856,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -2100,7 +1869,7 @@
           "homeTeam": "Brooklyn Nets",
           "awayTeam": "Miami Heat",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -2120,7 +1889,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -2133,7 +1902,7 @@
           "homeTeam": "Dallas Mavericks",
           "awayTeam": "Portland Trail Blazers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -2153,7 +1922,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -2166,7 +1935,7 @@
           "homeTeam": "Milwaukee Bucks",
           "awayTeam": "LA Clippers",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -2186,7 +1955,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -2199,7 +1968,69 @@
           "homeTeam": "Houston Rockets",
           "awayTeam": "Memphis Grizzlies",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "league": "NBA",
+          "market": "AU",
+          "status": "verified",
+          "verificationMethod": "nba_international_league_pass_policy",
+          "providers": [
+            "NBA League Pass"
+          ]
+        }
+      ]
+    },
+    {
+      "espnEventId": "401910289",
+      "date": "2027-01-08T03:00Z",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Boston Celtics",
+      "providers": [
+        "NBA League Pass",
+        "Prime Video"
+      ],
+      "sourceUrl": "https://www.nba.com/news/every-nba-game-on-prime-video-in-2026-27",
+      "checkedAt": "2027-01-02T00:47:38Z",
+      "league": "NBA",
+      "market": "AU",
+      "status": "verified",
+      "verificationMethod": "official_prime_schedule_global_rights_smw",
+      "rightsSourceUrl": "https://www.aboutamazon.com.au/news/entertainment/prime-video-reaches-a-landmark-11-year-streaming-deal-with-the-nba-and-the-wnba",
+      "smwSourceUrl": "https://www.sportsmediawatch.com/tv-schedules/nba-tv-schedule/",
+      "smwCorroborated": true,
+      "additionalSources": [
+        {
+          "provider": "NBA League Pass",
+          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "channel": null
+        }
+      ],
+      "evidence": [
+        {
+          "espnEventId": "401910289",
+          "date": "2027-01-08T03:00Z",
+          "homeTeam": "Los Angeles Lakers",
+          "awayTeam": "Boston Celtics",
+          "sourceUrl": "https://www.nba.com/news/every-nba-game-on-prime-video-in-2026-27",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "league": "NBA",
+          "market": "AU",
+          "status": "verified",
+          "verificationMethod": "official_prime_schedule_global_rights_smw",
+          "rightsSourceUrl": "https://www.aboutamazon.com.au/news/entertainment/prime-video-reaches-a-landmark-11-year-streaming-deal-with-the-nba-and-the-wnba",
+          "smwSourceUrl": "https://www.sportsmediawatch.com/tv-schedules/nba-tv-schedule/",
+          "smwCorroborated": true,
+          "providers": [
+            "Prime Video"
+          ]
+        },
+        {
+          "espnEventId": "401910289",
+          "date": "2027-01-08T03:00Z",
+          "homeTeam": "Los Angeles Lakers",
+          "awayTeam": "Boston Celtics",
+          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -2219,7 +2050,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -2232,40 +2063,7 @@
           "homeTeam": "Golden State Warriors",
           "awayTeam": "Detroit Pistons",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
-          "league": "NBA",
-          "market": "AU",
-          "status": "verified",
-          "verificationMethod": "nba_international_league_pass_policy",
-          "providers": [
-            "NBA League Pass"
-          ]
-        }
-      ]
-    },
-    {
-      "espnEventId": "401910289",
-      "date": "2027-01-08T03:00Z",
-      "homeTeam": "Los Angeles Lakers",
-      "awayTeam": "Boston Celtics",
-      "providers": [
-        "NBA League Pass"
-      ],
-      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
-      "league": "NBA",
-      "market": "AU",
-      "status": "verified",
-      "verificationMethod": "nba_international_league_pass_policy",
-      "additionalSources": [],
-      "evidence": [
-        {
-          "espnEventId": "401910289",
-          "date": "2027-01-08T03:00Z",
-          "homeTeam": "Los Angeles Lakers",
-          "awayTeam": "Boston Celtics",
-          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -2285,7 +2083,7 @@
         "NBA League Pass"
       ],
       "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NBA",
       "market": "AU",
       "status": "verified",
@@ -2298,7 +2096,304 @@
           "homeTeam": "Sacramento Kings",
           "awayTeam": "Chicago Bulls",
           "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
-          "checkedAt": "2027-01-01T00:47:03Z",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "league": "NBA",
+          "market": "AU",
+          "status": "verified",
+          "verificationMethod": "nba_international_league_pass_policy",
+          "providers": [
+            "NBA League Pass"
+          ]
+        }
+      ]
+    },
+    {
+      "espnEventId": "401910291",
+      "date": "2027-01-09T00:00Z",
+      "homeTeam": "Philadelphia 76ers",
+      "awayTeam": "Miami Heat",
+      "providers": [
+        "NBA League Pass"
+      ],
+      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+      "checkedAt": "2027-01-02T00:47:38Z",
+      "league": "NBA",
+      "market": "AU",
+      "status": "verified",
+      "verificationMethod": "nba_international_league_pass_policy",
+      "additionalSources": [],
+      "evidence": [
+        {
+          "espnEventId": "401910291",
+          "date": "2027-01-09T00:00Z",
+          "homeTeam": "Philadelphia 76ers",
+          "awayTeam": "Miami Heat",
+          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "league": "NBA",
+          "market": "AU",
+          "status": "verified",
+          "verificationMethod": "nba_international_league_pass_policy",
+          "providers": [
+            "NBA League Pass"
+          ]
+        }
+      ]
+    },
+    {
+      "espnEventId": "401910292",
+      "date": "2027-01-09T00:00Z",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "Minnesota Timberwolves",
+      "providers": [
+        "NBA League Pass"
+      ],
+      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+      "checkedAt": "2027-01-02T00:47:38Z",
+      "league": "NBA",
+      "market": "AU",
+      "status": "verified",
+      "verificationMethod": "nba_international_league_pass_policy",
+      "additionalSources": [],
+      "evidence": [
+        {
+          "espnEventId": "401910292",
+          "date": "2027-01-09T00:00Z",
+          "homeTeam": "Washington Wizards",
+          "awayTeam": "Minnesota Timberwolves",
+          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "league": "NBA",
+          "market": "AU",
+          "status": "verified",
+          "verificationMethod": "nba_international_league_pass_policy",
+          "providers": [
+            "NBA League Pass"
+          ]
+        }
+      ]
+    },
+    {
+      "espnEventId": "401910293",
+      "date": "2027-01-09T00:30Z",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "Utah Jazz",
+      "providers": [
+        "NBA League Pass"
+      ],
+      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+      "checkedAt": "2027-01-02T00:47:38Z",
+      "league": "NBA",
+      "market": "AU",
+      "status": "verified",
+      "verificationMethod": "nba_international_league_pass_policy",
+      "additionalSources": [],
+      "evidence": [
+        {
+          "espnEventId": "401910293",
+          "date": "2027-01-09T00:30Z",
+          "homeTeam": "Toronto Raptors",
+          "awayTeam": "Utah Jazz",
+          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "league": "NBA",
+          "market": "AU",
+          "status": "verified",
+          "verificationMethod": "nba_international_league_pass_policy",
+          "providers": [
+            "NBA League Pass"
+          ]
+        }
+      ]
+    },
+    {
+      "espnEventId": "401910294",
+      "date": "2027-01-09T01:00Z",
+      "homeTeam": "New Orleans Pelicans",
+      "awayTeam": "Orlando Magic",
+      "providers": [
+        "NBA League Pass"
+      ],
+      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+      "checkedAt": "2027-01-02T00:47:38Z",
+      "league": "NBA",
+      "market": "AU",
+      "status": "verified",
+      "verificationMethod": "nba_international_league_pass_policy",
+      "additionalSources": [],
+      "evidence": [
+        {
+          "espnEventId": "401910294",
+          "date": "2027-01-09T01:00Z",
+          "homeTeam": "New Orleans Pelicans",
+          "awayTeam": "Orlando Magic",
+          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "league": "NBA",
+          "market": "AU",
+          "status": "verified",
+          "verificationMethod": "nba_international_league_pass_policy",
+          "providers": [
+            "NBA League Pass"
+          ]
+        }
+      ]
+    },
+    {
+      "espnEventId": "401910295",
+      "date": "2027-01-09T01:00Z",
+      "homeTeam": "San Antonio Spurs",
+      "awayTeam": "Memphis Grizzlies",
+      "providers": [
+        "NBA League Pass"
+      ],
+      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+      "checkedAt": "2027-01-02T00:47:38Z",
+      "league": "NBA",
+      "market": "AU",
+      "status": "verified",
+      "verificationMethod": "nba_international_league_pass_policy",
+      "additionalSources": [],
+      "evidence": [
+        {
+          "espnEventId": "401910295",
+          "date": "2027-01-09T01:00Z",
+          "homeTeam": "San Antonio Spurs",
+          "awayTeam": "Memphis Grizzlies",
+          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "league": "NBA",
+          "market": "AU",
+          "status": "verified",
+          "verificationMethod": "nba_international_league_pass_policy",
+          "providers": [
+            "NBA League Pass"
+          ]
+        }
+      ]
+    },
+    {
+      "espnEventId": "401910296",
+      "date": "2027-01-09T02:30Z",
+      "homeTeam": "Dallas Mavericks",
+      "awayTeam": "Phoenix Suns",
+      "providers": [
+        "NBA League Pass",
+        "ESPN/Disney+"
+      ],
+      "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1799413200000&endDate=1799499599999&regionId=8336",
+      "checkedAt": "2027-01-02T00:47:38Z",
+      "league": "NBA",
+      "market": "AU",
+      "status": "verified",
+      "verificationMethod": "foxtel_epg_team_and_time",
+      "channel": "ESPN",
+      "programTitle": "Live: NBA: Mavericks vs. Suns",
+      "episodeTitle": "Mavericks vs. Suns",
+      "broadcastStart": "2027-01-09T02:35:00Z",
+      "disneySourceUrl": "https://www.disneyplus.com/en-au/explore/articles/where-to-watch-nba",
+      "additionalSources": [
+        {
+          "provider": "NBA League Pass",
+          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "channel": null
+        }
+      ],
+      "evidence": [
+        {
+          "espnEventId": "401910296",
+          "date": "2027-01-09T02:30Z",
+          "homeTeam": "Dallas Mavericks",
+          "awayTeam": "Phoenix Suns",
+          "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ESP/events?movieHeight=110&tvShowHeight=90&startDate=1799413200000&endDate=1799499599999&regionId=8336",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "league": "NBA",
+          "market": "AU",
+          "status": "verified",
+          "verificationMethod": "foxtel_epg_team_and_time",
+          "channel": "ESPN",
+          "programTitle": "Live: NBA: Mavericks vs. Suns",
+          "episodeTitle": "Mavericks vs. Suns",
+          "broadcastStart": "2027-01-09T02:35:00Z",
+          "disneySourceUrl": "https://www.disneyplus.com/en-au/explore/articles/where-to-watch-nba",
+          "providers": [
+            "ESPN/Disney+"
+          ]
+        },
+        {
+          "espnEventId": "401910296",
+          "date": "2027-01-09T02:30Z",
+          "homeTeam": "Dallas Mavericks",
+          "awayTeam": "Phoenix Suns",
+          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "league": "NBA",
+          "market": "AU",
+          "status": "verified",
+          "verificationMethod": "nba_international_league_pass_policy",
+          "providers": [
+            "NBA League Pass"
+          ]
+        }
+      ]
+    },
+    {
+      "espnEventId": "401910297",
+      "date": "2027-01-09T03:00Z",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Detroit Pistons",
+      "providers": [
+        "NBA League Pass"
+      ],
+      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+      "checkedAt": "2027-01-02T00:47:38Z",
+      "league": "NBA",
+      "market": "AU",
+      "status": "verified",
+      "verificationMethod": "nba_international_league_pass_policy",
+      "additionalSources": [],
+      "evidence": [
+        {
+          "espnEventId": "401910297",
+          "date": "2027-01-09T03:00Z",
+          "homeTeam": "Los Angeles Lakers",
+          "awayTeam": "Detroit Pistons",
+          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+          "checkedAt": "2027-01-02T00:47:38Z",
+          "league": "NBA",
+          "market": "AU",
+          "status": "verified",
+          "verificationMethod": "nba_international_league_pass_policy",
+          "providers": [
+            "NBA League Pass"
+          ]
+        }
+      ]
+    },
+    {
+      "espnEventId": "401910298",
+      "date": "2027-01-09T03:00Z",
+      "homeTeam": "Sacramento Kings",
+      "awayTeam": "New York Knicks",
+      "providers": [
+        "NBA League Pass"
+      ],
+      "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+      "checkedAt": "2027-01-02T00:47:38Z",
+      "league": "NBA",
+      "market": "AU",
+      "status": "verified",
+      "verificationMethod": "nba_international_league_pass_policy",
+      "additionalSources": [],
+      "evidence": [
+        {
+          "espnEventId": "401910298",
+          "date": "2027-01-09T03:00Z",
+          "homeTeam": "Sacramento Kings",
+          "awayTeam": "New York Knicks",
+          "sourceUrl": "https://support.watch.nba.com/hc/en-us/articles/115002481154-League-Pass-Blackout-Guide",
+          "checkedAt": "2027-01-02T00:47:38Z",
           "league": "NBA",
           "market": "AU",
           "status": "verified",
@@ -2312,6 +2407,25 @@
   ],
   "ncaaVerified": [
     {
+      "espnEventId": "401922769",
+      "date": "2027-01-02T17:00Z",
+      "homeTeam": "Iowa State Cyclones",
+      "awayTeam": "Arizona Wildcats",
+      "providers": [
+        "ESPN/Disney+"
+      ],
+      "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798894800000&endDate=1798981199999&regionId=8336",
+      "checkedAt": "2027-01-02T00:47:38Z",
+      "league": "NCAA MBB",
+      "market": "AU",
+      "status": "verified",
+      "verificationMethod": "foxtel_epg_ncaa_team_and_time",
+      "channel": "ESPN2",
+      "programTitle": "Live: NCAA Men's Basketball: Iowa Sta...",
+      "episodeTitle": "Iowa State vs. Arizona",
+      "broadcastStart": "2027-01-02T17:00:00Z"
+    },
+    {
       "espnEventId": "401902310",
       "date": "2027-01-02T23:00Z",
       "homeTeam": "Texas Longhorns",
@@ -2320,7 +2434,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798894800000&endDate=1798981199999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NCAA MBB",
       "market": "AU",
       "status": "verified",
@@ -2339,7 +2453,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1798981200000&endDate=1799067599999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NCAA WBB",
       "market": "AU",
       "status": "verified",
@@ -2358,7 +2472,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799154000000&endDate=1799240399999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NCAA MBB",
       "market": "AU",
       "status": "verified",
@@ -2377,7 +2491,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799240400000&endDate=1799326799999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NCAA MBB",
       "market": "AU",
       "status": "verified",
@@ -2396,7 +2510,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799240400000&endDate=1799326799999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NCAA MBB",
       "market": "AU",
       "status": "verified",
@@ -2415,7 +2529,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799240400000&endDate=1799326799999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NCAA MBB",
       "market": "AU",
       "status": "verified",
@@ -2434,7 +2548,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799326800000&endDate=1799413199999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NCAA WBB",
       "market": "AU",
       "status": "verified",
@@ -2453,7 +2567,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799326800000&endDate=1799413199999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NCAA MBB",
       "market": "AU",
       "status": "verified",
@@ -2472,7 +2586,7 @@
         "ESPN/Disney+"
       ],
       "sourceUrl": "https://www.foxtel.com.au/webepg/ws/foxtel/channel/ES2/events?movieHeight=110&tvShowHeight=90&startDate=1799326800000&endDate=1799413199999&regionId=8336",
-      "checkedAt": "2027-01-01T00:47:03Z",
+      "checkedAt": "2027-01-02T00:47:38Z",
       "league": "NCAA MBB",
       "market": "AU",
       "status": "verified",
@@ -2485,96 +2599,9 @@
   ],
   "ncaaStats": {
     "liveListings": 10,
-    "matchedFixtures": 9
+    "matchedFixtures": 10
   },
   "candidates": [
-    {
-      "espnEventId": "401910232",
-      "date": "2027-01-01T01:00Z",
-      "homeTeam": "New Orleans Pelicans",
-      "awayTeam": "Los Angeles Lakers",
-      "usBroadcastHints": [
-        "GCSEN",
-        "NBA League Pass",
-        "Pelicans.com",
-        "Spectrum Sports Net",
-        "Spectrum Sports Net +"
-      ],
-      "seasonType": 2,
-      "state": "pre",
-      "statusName": "STATUS_SCHEDULED",
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910233",
-      "date": "2027-01-01T01:00Z",
-      "homeTeam": "Oklahoma City Thunder",
-      "awayTeam": "Miami Heat",
-      "usBroadcastHints": [
-        "KSBI",
-        "NBA League Pass",
-        "Thunder App"
-      ],
-      "seasonType": 2,
-      "state": "pre",
-      "statusName": "STATUS_SCHEDULED",
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910234",
-      "date": "2027-01-01T02:00Z",
-      "homeTeam": "Phoenix Suns",
-      "awayTeam": "New York Knicks",
-      "usBroadcastHints": [
-        "Arizona's Family 3TV",
-        "NBA TV",
-        "Suns Live"
-      ],
-      "seasonType": 2,
-      "state": "pre",
-      "statusName": "STATUS_SCHEDULED",
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910235",
-      "date": "2027-01-01T22:00Z",
-      "homeTeam": "Washington Wizards",
-      "awayTeam": "San Antonio Spurs",
-      "usBroadcastHints": [
-        "DAZN SAS",
-        "MNMT",
-        "NBA TV"
-      ],
-      "seasonType": 2,
-      "state": "pre",
-      "statusName": "STATUS_SCHEDULED",
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910236",
-      "date": "2027-01-02T00:30Z",
-      "homeTeam": "Detroit Pistons",
-      "awayTeam": "Orlando Magic",
-      "usBroadcastHints": [],
-      "seasonType": 2,
-      "state": "pre",
-      "statusName": "STATUS_SCHEDULED",
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
-    {
-      "espnEventId": "401910237",
-      "date": "2027-01-02T00:30Z",
-      "homeTeam": "Toronto Raptors",
-      "awayTeam": "LA Clippers",
-      "usBroadcastHints": [
-        "ClipperVision",
-        "NBA League Pass"
-      ],
-      "seasonType": 2,
-      "state": "pre",
-      "statusName": "STATUS_SCHEDULED",
-      "note": "US-oriented source; NOT Australian broadcast confirmation"
-    },
     {
       "espnEventId": "401910238",
       "date": "2027-01-02T01:00Z",
@@ -3326,6 +3353,117 @@
       "state": "pre",
       "statusName": "STATUS_SCHEDULED",
       "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910291",
+      "date": "2027-01-09T00:00Z",
+      "homeTeam": "Philadelphia 76ers",
+      "awayTeam": "Miami Heat",
+      "usBroadcastHints": [
+        "ESPN"
+      ],
+      "seasonType": 2,
+      "state": "pre",
+      "statusName": "STATUS_SCHEDULED",
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910292",
+      "date": "2027-01-09T00:00Z",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "Minnesota Timberwolves",
+      "usBroadcastHints": [
+        "DAZN MIN",
+        "MNMT"
+      ],
+      "seasonType": 2,
+      "state": "pre",
+      "statusName": "STATUS_SCHEDULED",
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910293",
+      "date": "2027-01-09T00:30Z",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "Utah Jazz",
+      "usBroadcastHints": [
+        "Jazz+",
+        "KJZZ-TV"
+      ],
+      "seasonType": 2,
+      "state": "pre",
+      "statusName": "STATUS_SCHEDULED",
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910294",
+      "date": "2027-01-09T01:00Z",
+      "homeTeam": "New Orleans Pelicans",
+      "awayTeam": "Orlando Magic",
+      "usBroadcastHints": [
+        "GCSEN",
+        "Pelicans.com"
+      ],
+      "seasonType": 2,
+      "state": "pre",
+      "statusName": "STATUS_SCHEDULED",
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910295",
+      "date": "2027-01-09T01:00Z",
+      "homeTeam": "San Antonio Spurs",
+      "awayTeam": "Memphis Grizzlies",
+      "usBroadcastHints": [
+        "DAZN MEM",
+        "DAZN SAS"
+      ],
+      "seasonType": 2,
+      "state": "pre",
+      "statusName": "STATUS_SCHEDULED",
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910296",
+      "date": "2027-01-09T02:30Z",
+      "homeTeam": "Dallas Mavericks",
+      "awayTeam": "Phoenix Suns",
+      "usBroadcastHints": [
+        "Arizona's Family 3TV",
+        "ESPN",
+        "KFAA-TV",
+        "MavsTV",
+        "Suns Live"
+      ],
+      "seasonType": 2,
+      "state": "pre",
+      "statusName": "STATUS_SCHEDULED",
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910297",
+      "date": "2027-01-09T03:00Z",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Detroit Pistons",
+      "usBroadcastHints": [
+        "Spectrum Sports Net",
+        "Spectrum Sports Net +"
+      ],
+      "seasonType": 2,
+      "state": "pre",
+      "statusName": "STATUS_SCHEDULED",
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
+    },
+    {
+      "espnEventId": "401910298",
+      "date": "2027-01-09T03:00Z",
+      "homeTeam": "Sacramento Kings",
+      "awayTeam": "New York Knicks",
+      "usBroadcastHints": [],
+      "seasonType": 2,
+      "state": "pre",
+      "statusName": "STATUS_SCHEDULED",
+      "note": "US-oriented source; NOT Australian broadcast confirmation"
     }
   ],
   "primeCandidates": [
@@ -3339,27 +3477,42 @@
       "rightsSourceUrl": "https://www.aboutamazon.com.au/news/entertainment/prime-video-reaches-a-landmark-11-year-streaming-deal-with-the-nba-and-the-wnba",
       "market": "AU",
       "status": "verified",
-      "smwCorroborated": false,
-      "verificationMethod": "official_prime_schedule_global_rights",
-      "smwSourceUrl": null,
+      "smwCorroborated": true,
+      "verificationMethod": "official_prime_schedule_global_rights_smw",
+      "smwSourceUrl": "https://www.sportsmediawatch.com/tv-schedules/nba-tv-schedule/",
+      "note": "Standard Prime package, not a League Pass add-on; subject to schedule changes."
+    },
+    {
+      "espnEventId": "401910289",
+      "date": "2027-01-08T03:00Z",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Boston Celtics",
+      "provider": "Prime Video",
+      "sourceUrl": "https://www.nba.com/news/every-nba-game-on-prime-video-in-2026-27",
+      "rightsSourceUrl": "https://www.aboutamazon.com.au/news/entertainment/prime-video-reaches-a-landmark-11-year-streaming-deal-with-the-nba-and-the-wnba",
+      "market": "AU",
+      "status": "verified",
+      "smwCorroborated": true,
+      "verificationMethod": "official_prime_schedule_global_rights_smw",
+      "smwSourceUrl": "https://www.sportsmediawatch.com/tv-schedules/nba-tv-schedule/",
       "note": "Standard Prime package, not a League Pass add-on; subject to schedule changes."
     }
   ],
   "errors": [],
   "primeStats": {
     "publishedListings": 60,
-    "matchedCandidates": 1,
-    "verifiedAustralianGames": 1,
-    "smwCorroborated": 0
+    "matchedCandidates": 2,
+    "verifiedAustralianGames": 2,
+    "smwCorroborated": 2
   },
   "smwStats": {
-    "parsedRows": 53,
-    "matchedFixtures": 47,
-    "primeListingsMatched": 0
+    "parsedRows": 56,
+    "matchedFixtures": 53,
+    "primeListingsMatched": 2
   },
   "foxtelStats": {
-    "programsFetched": 317,
-    "liveNbaListings": 13,
+    "programsFetched": 320,
+    "liveNbaListings": 17,
     "matchedListings": 10
   },
   "notes": "AU League Pass policy applies to upcoming NBA fixtures. ESPN/Disney+ requires AU Foxtel live EPG matching or manual evidence. Standard Prime uses NBA published 2026-27 regular-season schedule and Amazon Australia global rights, corroborated by SMW where available; conflicting US listings withheld. No Amazon login or internal API. US ESPN hints are diagnostics only."
